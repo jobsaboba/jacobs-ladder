@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T19:30:19+00:00",
+  "generated": "2026-11-28T20:30:25+00:00",
   "score": {
     "picks": 12,
     "settled": 12,
@@ -339,9 +339,9 @@
     }
   ],
   "strings": {
-    "settled": 10,
-    "win_pct": "10%",
-    "place_pct": "30%"
+    "settled": 11,
+    "win_pct": "9%",
+    "place_pct": "27%"
   },
   "outsiders": [
     {
@@ -519,14 +519,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Alligator Alley",
       "stake": 0.81,
-      "ret": null,
-      "bank_after": 80.67
+      "ret": 0.0,
+      "bank_after": 79.86
     },
     {
       "time": "20:30",
@@ -536,14 +536,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
+      "sp": "16/1",
+      "sp_dec": 17.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Orchard Keeper",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 80.67
+      "bank_after": 79.86
     },
     {
       "time": "20:30",
@@ -553,26 +553,26 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
+      "sp": "20/1",
+      "sp_dec": 21.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Orchard Keeper",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 80.67
+      "bank_after": 79.86
     }
   ],
   "outsider_score": {
     "strings": 13,
-    "settled": 10,
+    "settled": 11,
     "won": 1,
     "placed": 2,
-    "unplaced": 7,
+    "unplaced": 8,
     "nr": 0,
-    "pending": 3,
-    "win_pct": 10,
-    "place_pct": 30
+    "pending": 2,
+    "win_pct": 9,
+    "place_pct": 27
   },
   "super6": [
     {
@@ -634,8 +634,8 @@
       "trainer": "R Varian",
       "stars": 2,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
+      "sp": "16/1",
+      "sp_dec": 17.0,
       "pos": 0,
       "res": "?",
       "score": 6
@@ -651,9 +651,9 @@
   },
   "bank": {
     "start": 74.15,
-    "end": 80.67,
-    "next_stake": 0.81,
+    "end": 79.86,
+    "next_stake": 0.8,
     "season_start": 10.0,
-    "season_end": 80.67
+    "season_end": 79.86
   }
 }
