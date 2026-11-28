@@ -1,17 +1,17 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T19:00:17+00:00",
+  "generated": "2026-11-28T19:30:19+00:00",
   "score": {
     "picks": 12,
-    "settled": 11,
+    "settled": 12,
     "won": 5,
     "placed": 3,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
     "void": 0,
-    "pending": 1,
-    "win_pct": 45,
-    "place_pct": 73
+    "pending": 0,
+    "win_pct": 42,
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -76,15 +76,24 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Roger Varian",
+      "w14": "60.0%",
+      "p14": "80.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 5,
+      "n": 6,
       "w": 2,
-      "win_pct": "40%",
-      "place_pct": "80%"
+      "win_pct": "33%",
+      "place_pct": "67%"
     },
     {
       "stars": 4,
@@ -111,10 +120,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 4,
+      "n": 5,
       "w": 2,
-      "win_pct": "50%",
-      "place_pct": "50%"
+      "win_pct": "40%",
+      "place_pct": "40%"
     },
     {
       "label": "10/1+",
@@ -134,10 +143,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "67%"
+      "win_pct": "25%",
+      "place_pct": "50%"
     },
     {
       "label": "big (13+)",
@@ -320,19 +329,19 @@
       "trainer": "R Varian",
       "stars": 5,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 0.77,
-      "ret": null,
-      "bank_after": 76.75
+      "ret": 0.0,
+      "bank_after": 75.98
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "0%",
-    "place_pct": "29%"
+    "settled": 10,
+    "win_pct": "10%",
+    "place_pct": "30%"
   },
   "outsiders": [
     {
@@ -459,14 +468,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/8",
+      "sp_dec": 2.875,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Palms Oasis",
       "stake": 0.77,
-      "ret": null,
-      "bank_after": 76.75
+      "ret": 0.0,
+      "bank_after": 80.67
     },
     {
       "time": "19:00",
@@ -478,12 +487,12 @@
       "odds": "6/1",
       "sp": "6/1",
       "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Palms Oasis",
       "stake": 0.77,
-      "ret": null,
-      "bank_after": 76.75
+      "ret": 7.0,
+      "bank_after": 81.44
     },
     {
       "time": "19:00",
@@ -493,14 +502,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "28/1",
+      "sp_dec": 29.0,
+      "pos": 9,
+      "res": "UNPL",
       "lost_to": "Palms Oasis",
       "stake": 0.77,
-      "ret": null,
-      "bank_after": 76.75
+      "ret": 0.0,
+      "bank_after": 75.21
     },
     {
       "time": "20:00",
@@ -515,9 +524,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alligator Alley",
-      "stake": 0.77,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 76.75
+      "bank_after": 80.67
     },
     {
       "time": "20:30",
@@ -532,9 +541,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Orchard Keeper",
-      "stake": 0.77,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 76.75
+      "bank_after": 80.67
     },
     {
       "time": "20:30",
@@ -549,21 +558,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Orchard Keeper",
-      "stake": 0.77,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 76.75
+      "bank_after": 80.67
     }
   ],
   "outsider_score": {
     "strings": 13,
-    "settled": 7,
-    "won": 0,
+    "settled": 10,
+    "won": 1,
     "placed": 2,
-    "unplaced": 5,
+    "unplaced": 7,
     "nr": 0,
-    "pending": 6,
-    "win_pct": 0,
-    "place_pct": 29
+    "pending": 3,
+    "win_pct": 10,
+    "place_pct": 30
   },
   "super6": [
     {
@@ -612,10 +621,10 @@
       "trainer": "K P De Foy",
       "stars": 4,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/8",
+      "sp_dec": 2.875,
+      "pos": 6,
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -634,17 +643,17 @@
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 25
   },
   "bank": {
     "start": 74.15,
-    "end": 76.75,
-    "next_stake": 0.77,
+    "end": 80.67,
+    "next_stake": 0.81,
     "season_start": 10.0,
-    "season_end": 76.75
+    "season_end": 80.67
   }
 }
