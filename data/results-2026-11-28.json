@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T20:30:25+00:00",
+  "generated": "2026-11-28T21:00:18+00:00",
   "score": {
     "picks": 12,
     "settled": 12,
@@ -339,9 +339,9 @@
     }
   ],
   "strings": {
-    "settled": 11,
-    "win_pct": "9%",
-    "place_pct": "27%"
+    "settled": 13,
+    "win_pct": "8%",
+    "place_pct": "23%"
   },
   "outsiders": [
     {
@@ -538,12 +538,12 @@
       "odds": "8/1",
       "sp": "16/1",
       "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Orchard Keeper",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 79.86
+      "ret": 0.0,
+      "bank_after": 78.26
     },
     {
       "time": "20:30",
@@ -555,24 +555,24 @@
       "odds": "25/1",
       "sp": "20/1",
       "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Orchard Keeper",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 79.86
+      "ret": 0.0,
+      "bank_after": 79.06
     }
   ],
   "outsider_score": {
     "strings": 13,
-    "settled": 11,
+    "settled": 13,
     "won": 1,
     "placed": 2,
-    "unplaced": 8,
+    "unplaced": 10,
     "nr": 0,
-    "pending": 2,
-    "win_pct": 9,
-    "place_pct": 27
+    "pending": 0,
+    "win_pct": 8,
+    "place_pct": 23
   },
   "super6": [
     {
@@ -636,24 +636,24 @@
       "odds": "8/1",
       "sp": "16/1",
       "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 4,
+      "res": "UNPL",
       "score": 6
     }
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 20
   },
   "bank": {
     "start": 74.15,
-    "end": 79.86,
-    "next_stake": 0.8,
+    "end": 78.26,
+    "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 79.86
+    "season_end": 78.26
   }
 }
