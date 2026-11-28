@@ -1,17 +1,17 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T18:00:19+00:00",
+  "generated": "2026-11-28T19:00:17+00:00",
   "score": {
     "picks": 12,
-    "settled": 10,
+    "settled": 11,
     "won": 5,
-    "placed": 2,
+    "placed": 3,
     "unplaced": 3,
     "nr": 0,
     "void": 0,
-    "pending": 2,
-    "win_pct": 50,
-    "place_pct": 70
+    "pending": 1,
+    "win_pct": 45,
+    "place_pct": 73
   },
   "trainers": [
     {
@@ -67,15 +67,24 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Simon Crisford",
+      "w14": "50.0%",
+      "p14": "80.0%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 4,
+      "n": 5,
       "w": 2,
-      "win_pct": "50%",
-      "place_pct": "75%"
+      "win_pct": "40%",
+      "place_pct": "80%"
     },
     {
       "stars": 4,
@@ -95,9 +104,9 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 4,
+      "n": 5,
       "w": 3,
-      "win_pct": "75%",
+      "win_pct": "60%",
       "place_pct": "100%"
     },
     {
@@ -118,10 +127,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
+      "n": 7,
       "w": 3,
-      "win_pct": "50%",
-      "place_pct": "67%"
+      "win_pct": "43%",
+      "place_pct": "71%"
     },
     {
       "label": "mid (9–12)",
@@ -296,13 +305,13 @@
       "trainer": "S Crisford",
       "stars": 5,
       "odds": "9/2",
-      "sp": "9/2",
-      "sp_dec": 5.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "13/8",
+      "sp_dec": 2.625,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.78,
-      "ret": null,
-      "bank_after": 77.53
+      "ret": 0.0,
+      "bank_after": 76.75
     },
     {
       "time": "19:00",
@@ -315,9 +324,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.53
+      "bank_after": 76.75
     }
   ],
   "strings": {
@@ -455,9 +464,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Palms Oasis",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.53
+      "bank_after": 76.75
     },
     {
       "time": "19:00",
@@ -472,9 +481,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Palms Oasis",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.53
+      "bank_after": 76.75
     },
     {
       "time": "19:00",
@@ -489,9 +498,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Palms Oasis",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.53
+      "bank_after": 76.75
     },
     {
       "time": "20:00",
@@ -506,9 +515,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alligator Alley",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.53
+      "bank_after": 76.75
     },
     {
       "time": "20:30",
@@ -523,9 +532,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Orchard Keeper",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.53
+      "bank_after": 76.75
     },
     {
       "time": "20:30",
@@ -540,9 +549,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Orchard Keeper",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.53
+      "bank_after": 76.75
     }
   ],
   "outsider_score": {
@@ -633,9 +642,9 @@
   },
   "bank": {
     "start": 74.15,
-    "end": 77.53,
-    "next_stake": 0.78,
+    "end": 76.75,
+    "next_stake": 0.77,
     "season_start": 10.0,
-    "season_end": 77.53
+    "season_end": 76.75
   }
 }
