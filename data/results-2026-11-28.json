@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated": "2026-11-28T17:30:20+00:00",
+  "generated": "2026-11-28T18:00:19+00:00",
   "score": {
     "picks": 12,
     "settled": 10,
@@ -302,7 +302,7 @@
       "res": "?",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.31
+      "bank_after": 77.53
     },
     {
       "time": "19:00",
@@ -317,13 +317,13 @@
       "res": "?",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.31
+      "bank_after": 77.53
     }
   ],
   "strings": {
-    "settled": 6,
+    "settled": 7,
     "win_pct": "0%",
-    "place_pct": "33%"
+    "place_pct": "29%"
   },
   "outsiders": [
     {
@@ -433,14 +433,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "28/1",
+      "sp_dec": 29.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Electric Avenue",
       "stake": 0.78,
-      "ret": null,
-      "bank_after": 78.31
+      "ret": 0.0,
+      "bank_after": 77.53
     },
     {
       "time": "19:00",
@@ -457,7 +457,7 @@
       "lost_to": "Palms Oasis",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.31
+      "bank_after": 77.53
     },
     {
       "time": "19:00",
@@ -474,7 +474,7 @@
       "lost_to": "Palms Oasis",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.31
+      "bank_after": 77.53
     },
     {
       "time": "19:00",
@@ -491,7 +491,7 @@
       "lost_to": "Palms Oasis",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.31
+      "bank_after": 77.53
     },
     {
       "time": "20:00",
@@ -508,7 +508,7 @@
       "lost_to": "Alligator Alley",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.31
+      "bank_after": 77.53
     },
     {
       "time": "20:30",
@@ -525,7 +525,7 @@
       "lost_to": "Orchard Keeper",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.31
+      "bank_after": 77.53
     },
     {
       "time": "20:30",
@@ -542,19 +542,19 @@
       "lost_to": "Orchard Keeper",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.31
+      "bank_after": 77.53
     }
   ],
   "outsider_score": {
     "strings": 13,
-    "settled": 6,
+    "settled": 7,
     "won": 0,
     "placed": 2,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 7,
+    "pending": 6,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 29
   },
   "super6": [
     {
@@ -633,9 +633,9 @@
   },
   "bank": {
     "start": 74.15,
-    "end": 78.31,
+    "end": 77.53,
     "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 78.31
+    "season_end": 77.53
   }
 }
