@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T14:00:11+00:00",
+  "generated": "2026-11-30T14:30:12+00:00",
   "score": {
     "picks": 8,
     "settled": 1,
@@ -86,8 +86,8 @@
       "trainer": "W Greatrex",
       "stars": 3,
       "odds": "7/2",
-      "sp": "7/2",
-      "sp_dec": 4.5,
+      "sp": "5/1",
+      "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
       "stake": 0.96,
