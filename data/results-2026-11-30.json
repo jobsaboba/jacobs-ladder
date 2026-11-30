@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated": "2026-11-30T16:30:11+00:00",
+  "generated": "2026-11-30T17:00:12+00:00",
   "score": {
     "picks": 8,
     "settled": 3,
@@ -178,9 +178,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.93,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.39
+      "bank_after": 92.46
     },
     {
       "time": "19:00",
@@ -205,15 +205,15 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.93,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.39
+      "bank_after": 92.46
     }
   ],
   "strings": {
-    "settled": 5,
+    "settled": 6,
     "win_pct": "0%",
-    "place_pct": "20%"
+    "place_pct": "17%"
   },
   "outsiders": [
     {
@@ -306,14 +306,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "66/1",
+      "sp_dec": 67.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Glamorous Wild",
       "stake": 0.93,
-      "ret": null,
-      "bank_after": 93.39
+      "ret": 0.0,
+      "bank_after": 92.46
     },
     {
       "time": "18:30",
@@ -328,9 +328,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Moonlight Mirage",
-      "stake": 0.93,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.39
+      "bank_after": 92.46
     },
     {
       "time": "19:30",
@@ -345,21 +345,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beaming Light",
-      "stake": 0.93,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.39
+      "bank_after": 92.46
     }
   ],
   "outsider_score": {
     "strings": 8,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
     "placed": 1,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 20
+    "place_pct": 17
   },
   "super6": [
     {
@@ -399,9 +399,9 @@
   },
   "bank": {
     "start": 98.5,
-    "end": 93.39,
-    "next_stake": 0.93,
+    "end": 92.46,
+    "next_stake": 0.92,
     "season_start": 10.0,
-    "season_end": 93.39
+    "season_end": 92.46
   }
 }
