@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T15:00:20+00:00",
+  "generated": "2026-12-01T16:00:13+00:00",
   "score": {
     "picks": 8,
     "settled": 3,
@@ -171,9 +171,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.09
+      "bank_after": 80.28
     },
     {
       "time": "17:15",
@@ -186,9 +186,9 @@
       "sp_dec": 1.8,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.09
+      "bank_after": 80.28
     },
     {
       "time": "17:30",
@@ -201,15 +201,15 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.09
+      "bank_after": 80.28
     }
   ],
   "strings": {
-    "settled": 6,
+    "settled": 7,
     "win_pct": "0%",
-    "place_pct": "33%"
+    "place_pct": "43%"
   },
   "outsiders": [
     {
@@ -322,14 +322,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "33/1",
+      "sp_dec": 34.0,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Good Bye Girl",
       "stake": 0.81,
-      "ret": null,
-      "bank_after": 81.09
+      "ret": 0.0,
+      "bank_after": 80.28
     },
     {
       "time": "16:30",
@@ -344,9 +344,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sayidah Iffraaj",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.09
+      "bank_after": 80.28
     },
     {
       "time": "16:45",
@@ -361,9 +361,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ventura Power",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.09
+      "bank_after": 80.28
     },
     {
       "time": "17:00",
@@ -378,9 +378,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Back At One",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.09
+      "bank_after": 80.28
     },
     {
       "time": "19:45",
@@ -395,21 +395,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Silent City",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.09
+      "bank_after": 80.28
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 6,
+    "settled": 7,
     "won": 0,
-    "placed": 2,
+    "placed": 3,
     "unplaced": 4,
     "nr": 0,
-    "pending": 5,
+    "pending": 4,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 43
   },
   "super6": [
     {
@@ -501,9 +501,9 @@
   },
   "bank": {
     "start": 88.8,
-    "end": 81.09,
-    "next_stake": 0.81,
+    "end": 80.28,
+    "next_stake": 0.8,
     "season_start": 10.0,
-    "season_end": 81.09
+    "season_end": 80.28
   }
 }
