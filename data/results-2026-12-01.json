@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T18:00:13+00:00",
+  "generated": "2026-12-01T20:00:17+00:00",
   "score": {
     "picks": 8,
     "settled": 6,
@@ -230,9 +230,9 @@
     }
   ],
   "strings": {
-    "settled": 10,
+    "settled": 11,
     "win_pct": "0%",
-    "place_pct": "30%"
+    "place_pct": "27%"
   },
   "outsiders": [
     {
@@ -413,26 +413,26 @@
       "string": "1st",
       "stars": 3,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "17/2",
+      "sp_dec": 9.5,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Silent City",
       "stake": 0.79,
-      "ret": null,
-      "bank_after": 78.96
+      "ret": 0.0,
+      "bank_after": 78.17
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 10,
+    "settled": 11,
     "won": 0,
     "placed": 3,
-    "unplaced": 7,
+    "unplaced": 8,
     "nr": 0,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 0,
-    "place_pct": 30
+    "place_pct": 27
   },
   "super6": [
     {
@@ -507,26 +507,26 @@
       "trainer": "R Varian",
       "stars": 3,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "17/2",
+      "sp_dec": 9.5,
+      "pos": 5,
+      "res": "UNPL",
       "score": 8
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 20
+    "place_pct": 17
   },
   "bank": {
     "start": 88.8,
-    "end": 78.96,
-    "next_stake": 0.79,
+    "end": 78.17,
+    "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 78.96
+    "season_end": 78.17
   }
 }
