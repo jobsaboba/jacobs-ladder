@@ -1,17 +1,17 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T17:00:14+00:00",
+  "generated": "2026-12-01T17:30:12+00:00",
   "score": {
     "picks": 8,
-    "settled": 4,
-    "won": 0,
+    "settled": 5,
+    "won": 1,
     "placed": 2,
     "unplaced": 2,
     "nr": 2,
     "void": 0,
-    "pending": 2,
-    "win_pct": 0,
-    "place_pct": 50
+    "pending": 1,
+    "win_pct": 20,
+    "place_pct": 60
   },
   "trainers": [
     {
@@ -40,9 +40,25 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Simon Crisford",
+      "w14": "38.5%",
+      "p14": "76.9%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
+    {
+      "stars": 5,
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "stars": 4,
       "n": 2,
@@ -59,6 +75,13 @@
     }
   ],
   "odds": [
+    {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "label": "2/1–5/1",
       "n": 1,
@@ -77,10 +100,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "67%"
+      "n": 4,
+      "w": 1,
+      "win_pct": "25%",
+      "place_pct": "75%"
     },
     {
       "label": "mid (9–12)",
@@ -182,13 +205,13 @@
       "trainer": "S Crisford",
       "stars": 5,
       "odds": "4/5",
-      "sp": "4/5",
-      "sp_dec": 1.8,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.78,
-      "ret": null,
-      "bank_after": 77.89
+      "sp": "2/5",
+      "sp_dec": 1.4,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.77,
+      "ret": 1.4,
+      "bank_after": 77.74
     },
     {
       "time": "17:30",
@@ -203,13 +226,13 @@
       "res": "?",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 77.89
+      "bank_after": 77.74
     }
   ],
   "strings": {
-    "settled": 9,
+    "settled": 10,
     "win_pct": "0%",
-    "place_pct": "33%"
+    "place_pct": "30%"
   },
   "outsiders": [
     {
@@ -373,14 +396,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "66/1",
+      "sp_dec": 67.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Back At One",
       "stake": 0.78,
-      "ret": null,
-      "bank_after": 77.89
+      "ret": 0.0,
+      "bank_after": 77.11
     },
     {
       "time": "19:45",
@@ -397,19 +420,19 @@
       "lost_to": "Silent City",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 77.89
+      "bank_after": 77.74
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 9,
+    "settled": 10,
     "won": 0,
     "placed": 3,
-    "unplaced": 6,
+    "unplaced": 7,
     "nr": 0,
-    "pending": 2,
+    "pending": 1,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 30
   },
   "super6": [
     {
@@ -501,9 +524,9 @@
   },
   "bank": {
     "start": 88.8,
-    "end": 77.89,
+    "end": 77.74,
     "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 77.89
+    "season_end": 77.74
   }
 }
