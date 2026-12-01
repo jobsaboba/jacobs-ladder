@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T14:00:14+00:00",
+  "generated": "2026-12-01T14:30:14+00:00",
   "score": {
     "picks": 8,
     "settled": 2,
@@ -128,9 +128,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "15:54",
@@ -155,9 +155,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "17:15",
@@ -170,9 +170,9 @@
       "sp_dec": 1.8,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "17:30",
@@ -185,15 +185,15 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     }
   ],
   "strings": {
-    "settled": 2,
+    "settled": 3,
     "win_pct": "0%",
-    "place_pct": "50%"
+    "place_pct": "67%"
   },
   "outsiders": [
     {
@@ -238,14 +238,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "5/2",
-      "sp": "5/2",
-      "sp_dec": 3.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/6",
+      "sp_dec": 1.8333333333333335,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Ancient Poet",
       "stake": 0.85,
-      "ret": null,
-      "bank_after": 85.28
+      "ret": 0.0,
+      "bank_after": 84.43
     },
     {
       "time": "14:44",
@@ -260,9 +260,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Tribe",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "14:44",
@@ -277,9 +277,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Tribe",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "14:50",
@@ -294,9 +294,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "I Spy A Diva",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "15:54",
@@ -311,9 +311,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Good Bye Girl",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "16:30",
@@ -328,9 +328,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sayidah Iffraaj",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "16:45",
@@ -345,9 +345,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ventura Power",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "17:00",
@@ -362,9 +362,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Back At One",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     },
     {
       "time": "19:45",
@@ -379,21 +379,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Silent City",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.28
+      "bank_after": 84.43
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
-    "placed": 1,
+    "placed": 2,
     "unplaced": 1,
     "nr": 0,
-    "pending": 9,
+    "pending": 8,
     "win_pct": 0,
-    "place_pct": 50
+    "place_pct": 67
   },
   "super6": [
     {
@@ -416,10 +416,10 @@
       "trainer": "S Crisford",
       "stars": 4,
       "odds": "5/2",
-      "sp": "5/2",
-      "sp_dec": 3.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/6",
+      "sp_dec": 1.8333333333333335,
+      "pos": 2,
+      "res": "PLACE",
       "score": 8
     },
     {
@@ -477,17 +477,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 50
   },
   "bank": {
     "start": 88.8,
-    "end": 85.28,
-    "next_stake": 0.85,
+    "end": 84.43,
+    "next_stake": 0.84,
     "season_start": 10.0,
-    "season_end": 85.28
+    "season_end": 84.43
   }
 }
