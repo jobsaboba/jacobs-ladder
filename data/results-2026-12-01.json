@@ -1,15 +1,15 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T13:00:14+00:00",
+  "generated": "2026-12-01T14:00:14+00:00",
   "score": {
     "picks": 8,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 0,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 2,
     "void": 0,
-    "pending": 5,
+    "pending": 4,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -22,18 +22,34 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Warren Greatrex",
+      "w14": "25.0%",
+      "p14": "33.3%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 3,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
     }
   ],
   "odds": [
+    {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
     {
       "label": "5/1–10/1",
       "n": 1,
@@ -45,6 +61,13 @@
   "fields": [
     {
       "label": "small (≤8)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
+    {
+      "label": "mid (9–12)",
       "n": 1,
       "w": 0,
       "win_pct": "0%",
@@ -74,13 +97,13 @@
       "trainer": "W Greatrex",
       "stars": 3,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 0.87,
-      "ret": null,
-      "bank_after": 87.02
+      "ret": 0.0,
+      "bank_after": 86.15
     },
     {
       "time": "14:09",
@@ -105,9 +128,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "15:54",
@@ -132,9 +155,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "17:15",
@@ -147,9 +170,9 @@
       "sp_dec": 1.8,
       "pos": 0,
       "res": "?",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "17:30",
@@ -162,15 +185,15 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     }
   ],
   "strings": {
-    "settled": 1,
+    "settled": 2,
     "win_pct": "0%",
-    "place_pct": "100%"
+    "place_pct": "50%"
   },
   "outsiders": [
     {
@@ -198,14 +221,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 8,
+      "res": "UNPL",
       "lost_to": "Custodium",
       "stake": 0.87,
-      "ret": null,
-      "bank_after": 87.02
+      "ret": 0.0,
+      "bank_after": 85.28
     },
     {
       "time": "14:09",
@@ -220,9 +243,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ancient Poet",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "14:44",
@@ -237,9 +260,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Tribe",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "14:44",
@@ -254,9 +277,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Tribe",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "14:50",
@@ -271,9 +294,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "I Spy A Diva",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "15:54",
@@ -288,9 +311,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Good Bye Girl",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "16:30",
@@ -305,9 +328,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sayidah Iffraaj",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "16:45",
@@ -322,9 +345,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ventura Power",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "17:00",
@@ -339,9 +362,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Back At One",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     },
     {
       "time": "19:45",
@@ -356,21 +379,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Silent City",
-      "stake": 0.87,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 87.02
+      "bank_after": 85.28
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 1,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
-    "pending": 10,
+    "pending": 9,
     "win_pct": 0,
-    "place_pct": 100
+    "place_pct": 50
   },
   "super6": [
     {
@@ -380,10 +403,10 @@
       "trainer": "Jamie & Josh Moore",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 8,
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -452,12 +475,19 @@
       "score": 8
     }
   ],
-  "super6_score": null,
+  "super6_score": {
+    "listed": 6,
+    "settled": 1,
+    "won": 0,
+    "placed": 0,
+    "win_pct": 0,
+    "place_pct": 0
+  },
   "bank": {
     "start": 88.8,
-    "end": 87.02,
-    "next_stake": 0.87,
+    "end": 85.28,
+    "next_stake": 0.85,
     "season_start": 10.0,
-    "season_end": 87.02
+    "season_end": 85.28
   }
 }
