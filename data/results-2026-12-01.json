@@ -1,19 +1,28 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T16:00:13+00:00",
+  "generated": "2026-12-01T17:00:14+00:00",
   "score": {
     "picks": 8,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
-    "placed": 1,
+    "placed": 2,
     "unplaced": 2,
     "nr": 2,
     "void": 0,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 50
   },
   "trainers": [
+    {
+      "name": "George Boughey",
+      "w14": "25.9%",
+      "p14": "48.1%",
+      "w": 0,
+      "p": 2,
+      "u": 0,
+      "n": 2
+    },
     {
       "name": "Kim Bailey",
       "w14": "33.3%",
@@ -31,21 +40,12 @@
       "p": 0,
       "u": 1,
       "n": 1
-    },
-    {
-      "name": "George Boughey",
-      "w14": "25.9%",
-      "p14": "48.1%",
-      "w": 0,
-      "p": 1,
-      "u": 0,
-      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
@@ -68,19 +68,19 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "67%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "67%"
     },
     {
       "label": "mid (9–12)",
@@ -167,13 +167,13 @@
       "trainer": "G Boughey",
       "stars": 4,
       "odds": "5/2",
-      "sp": "5/2",
-      "sp_dec": 3.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "6/1",
+      "sp_dec": 7.0,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.28
+      "ret": 0.0,
+      "bank_after": 79.48
     },
     {
       "time": "17:15",
@@ -186,9 +186,9 @@
       "sp_dec": 1.8,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.28
+      "bank_after": 77.89
     },
     {
       "time": "17:30",
@@ -201,15 +201,15 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.28
+      "bank_after": 77.89
     }
   ],
   "strings": {
-    "settled": 7,
+    "settled": 9,
     "win_pct": "0%",
-    "place_pct": "43%"
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -339,14 +339,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Sayidah Iffraaj",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.28
+      "ret": 0.0,
+      "bank_after": 78.68
     },
     {
       "time": "16:45",
@@ -358,12 +358,12 @@
       "odds": "12/1",
       "sp": "12/1",
       "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Ventura Power",
-      "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.28
+      "stake": 0.79,
+      "ret": 0.0,
+      "bank_after": 77.89
     },
     {
       "time": "17:00",
@@ -378,9 +378,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Back At One",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.28
+      "bank_after": 77.89
     },
     {
       "time": "19:45",
@@ -395,21 +395,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Silent City",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.28
+      "bank_after": 77.89
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 7,
+    "settled": 9,
     "won": 0,
     "placed": 3,
-    "unplaced": 4,
+    "unplaced": 6,
     "nr": 0,
-    "pending": 4,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 43
+    "place_pct": 33
   },
   "super6": [
     {
@@ -473,8 +473,8 @@
       "odds": "12/1",
       "sp": "12/1",
       "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 10,
+      "res": "UNPL",
       "score": 10
     },
     {
@@ -493,17 +493,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 20
   },
   "bank": {
     "start": 88.8,
-    "end": 80.28,
-    "next_stake": 0.8,
+    "end": 77.89,
+    "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 80.28
+    "season_end": 77.89
   }
 }
