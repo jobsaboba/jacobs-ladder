@@ -1,27 +1,27 @@
 {
   "date": "2026-12-01",
-  "generated": "2026-12-01T17:30:12+00:00",
+  "generated": "2026-12-01T18:00:13+00:00",
   "score": {
     "picks": 8,
-    "settled": 5,
-    "won": 1,
+    "settled": 6,
+    "won": 2,
     "placed": 2,
     "unplaced": 2,
     "nr": 2,
     "void": 0,
-    "pending": 1,
-    "win_pct": 20,
-    "place_pct": 60
+    "pending": 0,
+    "win_pct": 33,
+    "place_pct": 67
   },
   "trainers": [
     {
       "name": "George Boughey",
       "w14": "25.9%",
       "p14": "48.1%",
-      "w": 0,
+      "w": 1,
       "p": 2,
       "u": 0,
-      "n": 2
+      "n": 3
     },
     {
       "name": "Kim Bailey",
@@ -61,9 +61,9 @@
     },
     {
       "stars": 4,
-      "n": 2,
-      "w": 0,
-      "win_pct": "0%",
+      "n": 3,
+      "w": 1,
+      "win_pct": "33%",
       "place_pct": "100%"
     },
     {
@@ -77,8 +77,8 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
     },
@@ -100,10 +100,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 4,
-      "w": 1,
-      "win_pct": "25%",
-      "place_pct": "75%"
+      "n": 5,
+      "w": 2,
+      "win_pct": "40%",
+      "place_pct": "80%"
     },
     {
       "label": "mid (9–12)",
@@ -220,13 +220,13 @@
       "trainer": "G Boughey",
       "stars": 4,
       "odds": "13/8",
-      "sp": "13/8",
-      "sp_dec": 2.625,
-      "pos": 0,
-      "res": "?",
+      "sp": "1/1",
+      "sp_dec": 2.0,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.78,
-      "ret": null,
-      "bank_after": 77.74
+      "ret": 2.0,
+      "bank_after": 78.96
     }
   ],
   "strings": {
@@ -418,9 +418,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Silent City",
-      "stake": 0.78,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 77.74
+      "bank_after": 78.96
     }
   ],
   "outsider_score": {
@@ -524,9 +524,9 @@
   },
   "bank": {
     "start": 88.8,
-    "end": 77.74,
-    "next_stake": 0.78,
+    "end": 78.96,
+    "next_stake": 0.79,
     "season_start": 10.0,
-    "season_end": 77.74
+    "season_end": 78.96
   }
 }
