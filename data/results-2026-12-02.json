@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T17:00:16+00:00",
+  "generated": "2026-12-02T17:30:18+00:00",
   "score": {
     "picks": 14,
     "settled": 10,
@@ -321,9 +321,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.86,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 86.23
+      "bank_after": 85.37
     },
     {
       "time": "17:50",
@@ -336,9 +336,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.86,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 86.23
+      "bank_after": 85.37
     },
     {
       "time": "18:10",
@@ -351,15 +351,15 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.86,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 86.23
+      "bank_after": 85.37
     }
   ],
   "strings": {
-    "settled": 6,
-    "win_pct": "17%",
-    "place_pct": "17%"
+    "settled": 7,
+    "win_pct": "14%",
+    "place_pct": "14%"
   },
   "outsiders": [
     {
@@ -466,14 +466,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "20/1",
+      "sp_dec": 21.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Mali Star",
       "stake": 0.86,
-      "ret": null,
-      "bank_after": 86.23
+      "ret": 0.0,
+      "bank_after": 85.37
     },
     {
       "time": "18:10",
@@ -488,9 +488,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Yellow Sky",
-      "stake": 0.86,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 86.23
+      "bank_after": 85.37
     },
     {
       "time": "18:20",
@@ -505,21 +505,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coolree",
-      "stake": 0.86,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 86.23
+      "bank_after": 85.37
     }
   ],
   "outsider_score": {
     "strings": 9,
-    "settled": 6,
+    "settled": 7,
     "won": 1,
     "placed": 0,
-    "unplaced": 5,
+    "unplaced": 6,
     "nr": 0,
-    "pending": 3,
-    "win_pct": 17,
-    "place_pct": 17
+    "pending": 2,
+    "win_pct": 14,
+    "place_pct": 14
   },
   "super6": [
     {
@@ -585,9 +585,9 @@
   },
   "bank": {
     "start": 78.17,
-    "end": 86.23,
-    "next_stake": 0.86,
+    "end": 85.37,
+    "next_stake": 0.85,
     "season_start": 10.0,
-    "season_end": 86.23
+    "season_end": 85.37
   }
 }
