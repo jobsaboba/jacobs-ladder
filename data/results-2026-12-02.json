@@ -1,17 +1,17 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T16:00:17+00:00",
+  "generated": "2026-12-02T16:30:15+00:00",
   "score": {
     "picks": 14,
-    "settled": 8,
-    "won": 3,
+    "settled": 9,
+    "won": 4,
     "placed": 2,
     "unplaced": 3,
     "nr": 1,
     "void": 0,
-    "pending": 5,
-    "win_pct": 38,
-    "place_pct": 62
+    "pending": 4,
+    "win_pct": 44,
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -67,6 +67,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Ruth Carr",
+      "w14": "20.0%",
+      "p14": "46.7%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -86,8 +95,8 @@
     },
     {
       "stars": 3,
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
     }
@@ -106,6 +115,13 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "33%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
     }
   ],
   "fields": [
@@ -118,10 +134,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "50%"
     }
   ],
   "picks": [
@@ -264,13 +280,13 @@
       "trainer": "Mrs R Carr",
       "stars": 3,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/2",
+      "sp_dec": 8.5,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.77,
-      "ret": null,
-      "bank_after": 77.28
+      "ret": 8.5,
+      "bank_after": 85.01
     },
     {
       "time": "16:50",
@@ -283,9 +299,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     },
     {
       "time": "17:30",
@@ -298,9 +314,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     },
     {
       "time": "17:50",
@@ -313,9 +329,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     },
     {
       "time": "18:10",
@@ -328,9 +344,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     }
   ],
   "strings": {
@@ -414,9 +430,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Brother Dave",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     },
     {
       "time": "16:50",
@@ -431,9 +447,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Frankies Dream",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     },
     {
       "time": "17:20",
@@ -448,9 +464,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mali Star",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     },
     {
       "time": "18:10",
@@ -465,9 +481,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Yellow Sky",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     },
     {
       "time": "18:20",
@@ -482,9 +498,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coolree",
-      "stake": 0.77,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 77.28
+      "bank_after": 85.01
     }
   ],
   "outsider_score": {
@@ -562,9 +578,9 @@
   },
   "bank": {
     "start": 78.17,
-    "end": 77.28,
-    "next_stake": 0.77,
+    "end": 85.01,
+    "next_stake": 0.85,
     "season_start": 10.0,
-    "season_end": 77.28
+    "season_end": 85.01
   }
 }
