@@ -1,17 +1,17 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T18:00:19+00:00",
+  "generated": "2026-12-02T18:30:19+00:00",
   "score": {
     "picks": 14,
-    "settled": 12,
-    "won": 5,
+    "settled": 13,
+    "won": 6,
     "placed": 3,
     "unplaced": 4,
     "nr": 1,
     "void": 0,
-    "pending": 1,
-    "win_pct": 42,
-    "place_pct": 67
+    "pending": 0,
+    "win_pct": 46,
+    "place_pct": 69
   },
   "trainers": [
     {
@@ -27,6 +27,15 @@
       "name": "Kim Bailey",
       "w14": "33.3%",
       "p14": "72.2%",
+      "w": 1,
+      "p": 0,
+      "u": 1,
+      "n": 2
+    },
+    {
+      "name": "J P Murtagh",
+      "w14": "33.3%",
+      "p14": "33.3%",
       "w": 1,
       "p": 0,
       "u": 1,
@@ -60,15 +69,6 @@
       "n": 1
     },
     {
-      "name": "J P Murtagh",
-      "w14": "33.3%",
-      "p14": "33.3%",
-      "w": 0,
-      "p": 0,
-      "u": 1,
-      "n": 1
-    },
-    {
       "name": "Ruth Carr",
       "w14": "20.0%",
       "p14": "46.7%",
@@ -97,10 +97,10 @@
     },
     {
       "stars": 4,
-      "n": 3,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "33%"
+      "n": 4,
+      "w": 1,
+      "win_pct": "25%",
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -113,10 +113,10 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 5,
-      "w": 3,
-      "win_pct": "60%",
-      "place_pct": "80%"
+      "n": 6,
+      "w": 4,
+      "win_pct": "67%",
+      "place_pct": "83%"
     },
     {
       "label": "2/1–5/1",
@@ -143,10 +143,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 4,
-      "w": 1,
-      "win_pct": "25%",
-      "place_pct": "50%"
+      "n": 5,
+      "w": 2,
+      "win_pct": "40%",
+      "place_pct": "60%"
     },
     {
       "label": "big (13+)",
@@ -356,19 +356,19 @@
       "trainer": "J P Murtagh",
       "stars": 4,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
-      "pos": 0,
-      "res": "?",
+      "sp": "1/1",
+      "sp_dec": 2.0,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 83.67
+      "ret": 2.0,
+      "bank_after": 84.83
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "14%",
-    "place_pct": "14%"
+    "settled": 9,
+    "win_pct": "11%",
+    "place_pct": "11%"
   },
   "outsiders": [
     {
@@ -492,14 +492,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "33/1",
+      "sp_dec": 34.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Yellow Sky",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 83.67
+      "ret": 0.0,
+      "bank_after": 83.99
     },
     {
       "time": "18:20",
@@ -509,26 +509,26 @@
       "string": "1st",
       "stars": 2,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 8,
+      "res": "UNPL",
       "lost_to": "Coolree",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 83.67
+      "ret": 0.0,
+      "bank_after": 83.15
     }
   ],
   "outsider_score": {
     "strings": 9,
-    "settled": 7,
+    "settled": 9,
     "won": 1,
     "placed": 0,
-    "unplaced": 6,
+    "unplaced": 8,
     "nr": 0,
-    "pending": 2,
-    "win_pct": 14,
-    "place_pct": 14
+    "pending": 0,
+    "win_pct": 11,
+    "place_pct": 11
   },
   "super6": [
     {
@@ -564,10 +564,10 @@
       "trainer": "N Meade",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "33/1",
+      "sp_dec": 34.0,
+      "pos": 7,
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -577,16 +577,16 @@
       "trainer": "S England",
       "stars": 2,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 8,
+      "res": "UNPL",
       "score": 6
     }
   ],
   "super6_score": {
     "listed": 4,
-    "settled": 2,
+    "settled": 4,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
@@ -594,9 +594,9 @@
   },
   "bank": {
     "start": 78.17,
-    "end": 83.67,
-    "next_stake": 0.84,
+    "end": 83.15,
+    "next_stake": 0.83,
     "season_start": 10.0,
-    "season_end": 83.67
+    "season_end": 83.15
   }
 }
