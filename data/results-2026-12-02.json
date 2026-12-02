@@ -1,17 +1,17 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T13:30:20+00:00",
+  "generated": "2026-12-02T14:00:16+00:00",
   "score": {
     "picks": 14,
-    "settled": 4,
+    "settled": 5,
     "won": 3,
     "placed": 0,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 1,
     "void": 0,
-    "pending": 9,
-    "win_pct": 75,
-    "place_pct": 75
+    "pending": 8,
+    "win_pct": 60,
+    "place_pct": 60
   },
   "trainers": [
     {
@@ -29,8 +29,8 @@
       "p14": "70.6%",
       "w": 1,
       "p": 0,
-      "u": 0,
-      "n": 1
+      "u": 1,
+      "n": 2
     },
     {
       "name": "Joe Tizzard",
@@ -52,7 +52,7 @@
     },
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -72,15 +72,22 @@
       "w": 3,
       "win_pct": "75%",
       "place_pct": "75%"
+    },
+    {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 4,
+      "n": 5,
       "w": 3,
-      "win_pct": "75%",
-      "place_pct": "75%"
+      "win_pct": "60%",
+      "place_pct": "60%"
     }
   ],
   "picks": [
@@ -151,13 +158,13 @@
       "trainer": "J Candlish",
       "stars": 4,
       "odds": "15/8",
-      "sp": "15/8",
-      "sp_dec": 2.875,
+      "sp": "9/4",
+      "sp_dec": 3.25,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.08
+      "ret": 0.0,
+      "bank_after": 81.26
     },
     {
       "time": "14:20",
@@ -170,9 +177,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "14:50",
@@ -197,9 +204,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "15:40",
@@ -212,9 +219,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "16:00",
@@ -227,9 +234,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "16:50",
@@ -242,9 +249,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "17:30",
@@ -257,9 +264,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "17:50",
@@ -272,9 +279,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "18:10",
@@ -287,9 +294,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     }
   ],
   "strings": {
@@ -325,9 +332,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Studious",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "15:00",
@@ -342,9 +349,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Studious",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "15:40",
@@ -373,9 +380,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Brother Dave",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "16:50",
@@ -390,9 +397,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Frankies Dream",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "17:20",
@@ -407,9 +414,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mali Star",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "18:10",
@@ -424,9 +431,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Yellow Sky",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     },
     {
       "time": "18:20",
@@ -441,9 +448,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coolree",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.08
+      "bank_after": 81.26
     }
   ],
   "outsider_score": {
@@ -514,9 +521,9 @@
   "super6_score": null,
   "bank": {
     "start": 78.17,
-    "end": 82.08,
-    "next_stake": 0.82,
+    "end": 81.26,
+    "next_stake": 0.81,
     "season_start": 10.0,
-    "season_end": 82.08
+    "season_end": 81.26
   }
 }
