@@ -1,17 +1,17 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T17:30:18+00:00",
+  "generated": "2026-12-02T18:00:19+00:00",
   "score": {
     "picks": 14,
-    "settled": 10,
+    "settled": 12,
     "won": 5,
-    "placed": 2,
-    "unplaced": 3,
+    "placed": 3,
+    "unplaced": 4,
     "nr": 1,
     "void": 0,
-    "pending": 3,
-    "win_pct": 50,
-    "place_pct": 70
+    "pending": 1,
+    "win_pct": 42,
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -19,9 +19,9 @@
       "w14": "23.5%",
       "p14": "70.6%",
       "w": 2,
-      "p": 0,
+      "p": 1,
       "u": 1,
-      "n": 3
+      "n": 4
     },
     {
       "name": "Kim Bailey",
@@ -76,22 +76,31 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Kevin Foy",
+      "w14": "30.0%",
+      "p14": "50.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 6,
+      "n": 7,
       "w": 3,
-      "win_pct": "50%",
-      "place_pct": "83%"
+      "win_pct": "43%",
+      "place_pct": "71%"
     },
     {
       "stars": 4,
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "33%"
     },
     {
       "stars": 3,
@@ -111,9 +120,9 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 4,
+      "n": 6,
       "w": 1,
-      "win_pct": "25%",
+      "win_pct": "17%",
       "place_pct": "50%"
     },
     {
@@ -134,9 +143,9 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 4,
       "w": 1,
-      "win_pct": "50%",
+      "win_pct": "25%",
       "place_pct": "50%"
     },
     {
@@ -317,13 +326,13 @@
       "trainer": "K P De Foy",
       "stars": 5,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
-      "pos": 0,
-      "res": "?",
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 7,
+      "res": "UNPL",
       "stake": 0.85,
-      "ret": null,
-      "bank_after": 85.37
+      "ret": 0.0,
+      "bank_after": 84.52
     },
     {
       "time": "17:50",
@@ -332,13 +341,13 @@
       "trainer": "J Candlish",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 3,
+      "res": "PLACE",
       "stake": 0.85,
-      "ret": null,
-      "bank_after": 85.37
+      "ret": 0.0,
+      "bank_after": 83.67
     },
     {
       "time": "18:10",
@@ -351,9 +360,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.37
+      "bank_after": 83.67
     }
   ],
   "strings": {
@@ -488,9 +497,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Yellow Sky",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.37
+      "bank_after": 83.67
     },
     {
       "time": "18:20",
@@ -505,9 +514,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coolree",
-      "stake": 0.85,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 85.37
+      "bank_after": 83.67
     }
   ],
   "outsider_score": {
@@ -585,9 +594,9 @@
   },
   "bank": {
     "start": 78.17,
-    "end": 85.37,
-    "next_stake": 0.85,
+    "end": 83.67,
+    "next_stake": 0.84,
     "season_start": 10.0,
-    "season_end": 85.37
+    "season_end": 83.67
   }
 }
