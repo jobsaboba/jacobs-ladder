@@ -1,17 +1,17 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T14:30:16+00:00",
+  "generated": "2026-12-02T15:30:16+00:00",
   "score": {
     "picks": 14,
-    "settled": 6,
+    "settled": 7,
     "won": 3,
-    "placed": 1,
+    "placed": 2,
     "unplaced": 2,
     "nr": 1,
     "void": 0,
-    "pending": 7,
-    "win_pct": 50,
-    "place_pct": 67
+    "pending": 6,
+    "win_pct": 43,
+    "place_pct": 71
   },
   "trainers": [
     {
@@ -49,14 +49,23 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Simon Crisford",
+      "w14": "41.7%",
+      "p14": "75.0%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 3,
+      "n": 4,
       "w": 2,
-      "win_pct": "67%",
+      "win_pct": "50%",
       "place_pct": "100%"
     },
     {
@@ -77,10 +86,10 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 4,
+      "n": 5,
       "w": 3,
-      "win_pct": "75%",
-      "place_pct": "75%"
+      "win_pct": "60%",
+      "place_pct": "80%"
     },
     {
       "label": "2/1–5/1",
@@ -93,10 +102,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
+      "n": 7,
       "w": 3,
-      "win_pct": "50%",
-      "place_pct": "67%"
+      "win_pct": "43%",
+      "place_pct": "71%"
     }
   ],
   "picks": [
@@ -209,13 +218,13 @@
       "trainer": "S Crisford",
       "stars": 5,
       "odds": "2/1",
-      "sp": "2/1",
-      "sp_dec": 3.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.45
+      "sp": "13/8",
+      "sp_dec": 2.625,
+      "pos": 2,
+      "res": "PLACE",
+      "stake": 0.79,
+      "ret": 0.0,
+      "bank_after": 78.06
     },
     {
       "time": "15:40",
@@ -228,9 +237,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "16:00",
@@ -243,9 +252,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "16:50",
@@ -258,9 +267,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "17:30",
@@ -273,9 +282,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "17:50",
@@ -288,9 +297,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "18:10",
@@ -303,13 +312,13 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     }
   ],
   "strings": {
-    "settled": 1,
+    "settled": 3,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -336,14 +345,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "33/1",
-      "sp": "33/1",
-      "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Studious",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.45
+      "ret": 0.0,
+      "bank_after": 78.85
     },
     {
       "time": "15:00",
@@ -353,14 +362,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "50/1",
-      "sp": "50/1",
-      "sp_dec": 51.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "28/1",
+      "sp_dec": 29.0,
+      "pos": 9,
+      "res": "UNPL",
       "lost_to": "Studious",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.45
+      "ret": 0.0,
+      "bank_after": 79.65
     },
     {
       "time": "15:40",
@@ -389,9 +398,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Brother Dave",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "16:50",
@@ -406,9 +415,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Frankies Dream",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "17:20",
@@ -423,9 +432,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mali Star",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "18:10",
@@ -440,9 +449,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Yellow Sky",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     },
     {
       "time": "18:20",
@@ -457,19 +466,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coolree",
-      "stake": 0.8,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 80.45
+      "bank_after": 78.06
     }
   ],
   "outsider_score": {
     "strings": 9,
-    "settled": 1,
+    "settled": 3,
     "won": 0,
     "placed": 0,
-    "unplaced": 1,
+    "unplaced": 3,
     "nr": 0,
-    "pending": 8,
+    "pending": 6,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -481,10 +490,10 @@
       "trainer": "D M Loughnane",
       "stars": 3,
       "odds": "33/1",
-      "sp": "33/1",
-      "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 4,
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -527,12 +536,19 @@
       "score": 6
     }
   ],
-  "super6_score": null,
+  "super6_score": {
+    "listed": 4,
+    "settled": 1,
+    "won": 0,
+    "placed": 0,
+    "win_pct": 0,
+    "place_pct": 0
+  },
   "bank": {
     "start": 78.17,
-    "end": 80.45,
-    "next_stake": 0.8,
+    "end": 78.06,
+    "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 80.45
+    "season_end": 78.06
   }
 }
