@@ -1,32 +1,32 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T16:30:15+00:00",
+  "generated": "2026-12-02T17:00:16+00:00",
   "score": {
     "picks": 14,
-    "settled": 9,
-    "won": 4,
+    "settled": 10,
+    "won": 5,
     "placed": 2,
     "unplaced": 3,
     "nr": 1,
     "void": 0,
-    "pending": 4,
-    "win_pct": 44,
-    "place_pct": 67
+    "pending": 3,
+    "win_pct": 50,
+    "place_pct": 70
   },
   "trainers": [
-    {
-      "name": "Kim Bailey",
-      "w14": "33.3%",
-      "p14": "72.2%",
-      "w": 1,
-      "p": 0,
-      "u": 1,
-      "n": 2
-    },
     {
       "name": "Jennie Candlish",
       "w14": "23.5%",
       "p14": "70.6%",
+      "w": 2,
+      "p": 0,
+      "u": 1,
+      "n": 3
+    },
+    {
+      "name": "Kim Bailey",
+      "w14": "33.3%",
+      "p14": "72.2%",
       "w": 1,
       "p": 0,
       "u": 1,
@@ -81,10 +81,10 @@
   "stars": [
     {
       "stars": 5,
-      "n": 5,
-      "w": 2,
-      "win_pct": "40%",
-      "place_pct": "80%"
+      "n": 6,
+      "w": 3,
+      "win_pct": "50%",
+      "place_pct": "83%"
     },
     {
       "stars": 4,
@@ -111,10 +111,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 3,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "33%"
+      "n": 4,
+      "w": 1,
+      "win_pct": "25%",
+      "place_pct": "50%"
     },
     {
       "label": "5/1–10/1",
@@ -138,6 +138,13 @@
       "w": 1,
       "win_pct": "50%",
       "place_pct": "50%"
+    },
+    {
+      "label": "big (13+)",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
     }
   ],
   "picks": [
@@ -295,13 +302,13 @@
       "trainer": "J Candlish",
       "stars": 5,
       "odds": "11/2",
-      "sp": "11/2",
-      "sp_dec": 6.5,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.85,
-      "ret": null,
-      "bank_after": 85.01
+      "sp": "11/4",
+      "sp_dec": 3.75,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.84,
+      "ret": 3.75,
+      "bank_after": 87.07
     },
     {
       "time": "17:30",
@@ -314,9 +321,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 85.01
+      "bank_after": 86.23
     },
     {
       "time": "17:50",
@@ -329,9 +336,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 85.01
+      "bank_after": 86.23
     },
     {
       "time": "18:10",
@@ -344,15 +351,15 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 85.01
+      "bank_after": 86.23
     }
   ],
   "strings": {
-    "settled": 4,
-    "win_pct": "25%",
-    "place_pct": "25%"
+    "settled": 6,
+    "win_pct": "17%",
+    "place_pct": "17%"
   },
   "outsiders": [
     {
@@ -427,12 +434,12 @@
       "odds": "33/1",
       "sp": "33/1",
       "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Brother Dave",
       "stake": 0.85,
-      "ret": null,
-      "bank_after": 85.01
+      "ret": 0.0,
+      "bank_after": 84.16
     },
     {
       "time": "16:50",
@@ -442,14 +449,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Frankies Dream",
-      "stake": 0.85,
-      "ret": null,
-      "bank_after": 85.01
+      "stake": 0.84,
+      "ret": 0.0,
+      "bank_after": 86.23
     },
     {
       "time": "17:20",
@@ -464,9 +471,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mali Star",
-      "stake": 0.85,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 85.01
+      "bank_after": 86.23
     },
     {
       "time": "18:10",
@@ -481,9 +488,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Yellow Sky",
-      "stake": 0.85,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 85.01
+      "bank_after": 86.23
     },
     {
       "time": "18:20",
@@ -498,21 +505,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coolree",
-      "stake": 0.85,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 85.01
+      "bank_after": 86.23
     }
   ],
   "outsider_score": {
     "strings": 9,
-    "settled": 4,
+    "settled": 6,
     "won": 1,
     "placed": 0,
-    "unplaced": 3,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 5,
-    "win_pct": 25,
-    "place_pct": 25
+    "pending": 3,
+    "win_pct": 17,
+    "place_pct": 17
   },
   "super6": [
     {
@@ -535,10 +542,10 @@
       "trainer": "S Crisford",
       "stars": 2,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 5,
+      "res": "UNPL",
       "score": 4
     },
     {
@@ -570,7 +577,7 @@
   ],
   "super6_score": {
     "listed": 4,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
@@ -578,9 +585,9 @@
   },
   "bank": {
     "start": 78.17,
-    "end": 85.01,
-    "next_stake": 0.85,
+    "end": 86.23,
+    "next_stake": 0.86,
     "season_start": 10.0,
-    "season_end": 85.01
+    "season_end": 86.23
   }
 }
