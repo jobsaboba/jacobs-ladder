@@ -1,17 +1,17 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T19:30:13+00:00",
+  "generated": "2026-12-03T20:00:16+00:00",
   "score": {
     "picks": 10,
-    "settled": 9,
+    "settled": 10,
     "won": 0,
-    "placed": 3,
+    "placed": 4,
     "unplaced": 6,
     "nr": 0,
     "void": 0,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 40
   },
   "trainers": [
     {
@@ -76,15 +76,24 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Roger Varian",
+      "w14": "40.0%",
+      "p14": "80.0%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "50%"
     },
     {
       "stars": 4,
@@ -104,10 +113,10 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "50%"
     },
     {
       "label": "2/1–5/1",
@@ -134,10 +143,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
+      "n": 7,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "43%"
     },
     {
       "label": "mid (9–12)",
@@ -290,19 +299,19 @@
       "trainer": "R Varian",
       "stars": 5,
       "odds": "4/5",
-      "sp": "4/5",
-      "sp_dec": 1.8,
-      "pos": 0,
-      "res": "?",
+      "sp": "8/15",
+      "sp_dec": 1.5333333333333332,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.79,
-      "ret": null,
-      "bank_after": 78.79
+      "ret": 0.0,
+      "bank_after": 78.0
     }
   ],
   "strings": {
-    "settled": 8,
-    "win_pct": "12%",
-    "place_pct": "25%"
+    "settled": 9,
+    "win_pct": "22%",
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -446,14 +455,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "11/8",
-      "sp": "11/8",
-      "sp_dec": 2.375,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/4",
+      "sp_dec": 2.75,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Noozhaa",
       "stake": 0.79,
-      "ret": null,
-      "bank_after": 78.79
+      "ret": 2.75,
+      "bank_after": 79.96
     },
     {
       "time": "20:00",
@@ -468,9 +477,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sprinting Speed",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 78.79
+      "bank_after": 79.96
     },
     {
       "time": "20:00",
@@ -485,21 +494,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sprinting Speed",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 78.79
+      "bank_after": 79.96
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 8,
-    "won": 1,
+    "settled": 9,
+    "won": 2,
     "placed": 1,
     "unplaced": 6,
     "nr": 0,
-    "pending": 3,
-    "win_pct": 12,
-    "place_pct": 25
+    "pending": 2,
+    "win_pct": 22,
+    "place_pct": 33
   },
   "super6": [
     {
@@ -535,10 +544,10 @@
       "trainer": "Jamie & Josh Moore",
       "stars": 4,
       "odds": "11/8",
-      "sp": "11/8",
-      "sp_dec": 2.375,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/4",
+      "sp_dec": 2.75,
+      "pos": 1,
+      "res": "WIN",
       "score": 8
     },
     {
@@ -557,17 +566,17 @@
   ],
   "super6_score": {
     "listed": 4,
-    "settled": 2,
-    "won": 0,
+    "settled": 3,
+    "won": 1,
     "placed": 0,
-    "win_pct": 0,
-    "place_pct": 0
+    "win_pct": 33,
+    "place_pct": 33
   },
   "bank": {
     "start": 83.15,
-    "end": 78.79,
-    "next_stake": 0.79,
+    "end": 79.96,
+    "next_stake": 0.8,
     "season_start": 10.0,
-    "season_end": 78.79
+    "season_end": 79.96
   }
 }
