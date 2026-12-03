@@ -1,17 +1,17 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T14:30:14+00:00",
+  "generated": "2026-12-03T15:30:14+00:00",
   "score": {
     "picks": 10,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
-    "placed": 1,
+    "placed": 2,
     "unplaced": 4,
     "nr": 0,
     "void": 0,
-    "pending": 5,
+    "pending": 4,
     "win_pct": 0,
-    "place_pct": 20
+    "place_pct": 33
   },
   "trainers": [
     {
@@ -40,6 +40,15 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Kim Bailey",
+      "w14": "30.0%",
+      "p14": "65.0%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -59,10 +68,10 @@
     },
     {
       "stars": 3,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "50%"
     }
   ],
   "odds": [
@@ -82,7 +91,7 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
@@ -91,10 +100,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 5,
+      "n": 6,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "20%"
+      "place_pct": "33%"
     }
   ],
   "picks": [
@@ -180,13 +189,13 @@
       "trainer": "K Bailey & M Nicholls",
       "stars": 3,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "13/2",
+      "sp_dec": 7.5,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.77,
-      "ret": null,
-      "bank_after": 76.71
+      "ret": 0.0,
+      "bank_after": 75.94
     },
     {
       "time": "18:00",
@@ -199,9 +208,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "18:15",
@@ -214,9 +223,9 @@
       "sp_dec": 7.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "19:00",
@@ -229,9 +238,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "19:30",
@@ -244,9 +253,9 @@
       "sp_dec": 1.8,
       "pos": 0,
       "res": "?",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     }
   ],
   "strings": {
@@ -333,9 +342,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mattice",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "17:30",
@@ -350,9 +359,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Pappa Louis",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "18:00",
@@ -367,9 +376,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Balmain",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "19:15",
@@ -384,9 +393,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Lexington Jet",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "19:30",
@@ -401,9 +410,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Noozhaa",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "20:00",
@@ -418,9 +427,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sprinting Speed",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     },
     {
       "time": "20:00",
@@ -435,9 +444,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sprinting Speed",
-      "stake": 0.77,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 76.71
+      "bank_after": 75.94
     }
   ],
   "outsider_score": {
@@ -515,9 +524,9 @@
   },
   "bank": {
     "start": 83.15,
-    "end": 76.71,
-    "next_stake": 0.77,
+    "end": 75.94,
+    "next_stake": 0.76,
     "season_start": 10.0,
-    "season_end": 76.71
+    "season_end": 75.94
   }
 }
