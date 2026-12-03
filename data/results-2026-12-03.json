@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T17:00:16+00:00",
+  "generated": "2026-12-03T18:00:16+00:00",
   "score": {
     "picks": 10,
     "settled": 6,
@@ -208,9 +208,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     },
     {
       "time": "18:15",
@@ -223,9 +223,9 @@
       "sp_dec": 7.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     },
     {
       "time": "19:00",
@@ -238,9 +238,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     },
     {
       "time": "19:30",
@@ -253,15 +253,15 @@
       "sp_dec": 1.8,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     }
   ],
   "strings": {
-    "settled": 5,
+    "settled": 6,
     "win_pct": "0%",
-    "place_pct": "20%"
+    "place_pct": "17%"
   },
   "outsiders": [
     {
@@ -354,14 +354,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Pappa Louis",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.18
+      "ret": 0.0,
+      "bank_after": 74.43
     },
     {
       "time": "18:00",
@@ -376,9 +376,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Balmain",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     },
     {
       "time": "19:15",
@@ -393,9 +393,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Lexington Jet",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     },
     {
       "time": "19:30",
@@ -410,9 +410,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Noozhaa",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     },
     {
       "time": "20:00",
@@ -427,9 +427,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sprinting Speed",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     },
     {
       "time": "20:00",
@@ -444,21 +444,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sprinting Speed",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.18
+      "bank_after": 74.43
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
     "placed": 1,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 6,
+    "pending": 5,
     "win_pct": 0,
-    "place_pct": 20
+    "place_pct": 17
   },
   "super6": [
     {
@@ -524,9 +524,9 @@
   },
   "bank": {
     "start": 83.15,
-    "end": 75.18,
-    "next_stake": 0.75,
+    "end": 74.43,
+    "next_stake": 0.74,
     "season_start": 10.0,
-    "season_end": 75.18
+    "season_end": 74.43
   }
 }
