@@ -1,17 +1,17 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T18:30:16+00:00",
+  "generated": "2026-12-03T19:30:13+00:00",
   "score": {
     "picks": 10,
-    "settled": 8,
+    "settled": 9,
     "won": 0,
-    "placed": 2,
+    "placed": 3,
     "unplaced": 6,
     "nr": 0,
     "void": 0,
-    "pending": 2,
+    "pending": 1,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 33
   },
   "trainers": [
     {
@@ -67,6 +67,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Ruth Carr",
+      "w14": "20.0%",
+      "p14": "46.7%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -79,10 +88,10 @@
     },
     {
       "stars": 4,
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "33%"
     },
     {
       "stars": 3,
@@ -109,7 +118,7 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
@@ -132,10 +141,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "33%"
     }
   ],
   "picks": [
@@ -266,13 +275,13 @@
       "trainer": "Mrs R Carr",
       "stars": 4,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 3,
+      "res": "PLACE",
       "stake": 0.72,
-      "ret": null,
-      "bank_after": 72.22
+      "ret": 0.0,
+      "bank_after": 71.5
     },
     {
       "time": "19:30",
@@ -285,15 +294,15 @@
       "sp_dec": 1.8,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 72.22
+      "bank_after": 78.79
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "0%",
-    "place_pct": "14%"
+    "settled": 8,
+    "win_pct": "12%",
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -420,14 +429,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "33/1",
-      "sp": "33/1",
-      "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/1",
+      "sp_dec": 8.0,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Lexington Jet",
-      "stake": 0.72,
-      "ret": null,
-      "bank_after": 72.22
+      "stake": 0.71,
+      "ret": 8.0,
+      "bank_after": 78.79
     },
     {
       "time": "19:30",
@@ -442,9 +451,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Noozhaa",
-      "stake": 0.72,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 72.22
+      "bank_after": 78.79
     },
     {
       "time": "20:00",
@@ -459,9 +468,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sprinting Speed",
-      "stake": 0.72,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 72.22
+      "bank_after": 78.79
     },
     {
       "time": "20:00",
@@ -476,21 +485,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sprinting Speed",
-      "stake": 0.72,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 72.22
+      "bank_after": 78.79
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 7,
-    "won": 0,
+    "settled": 8,
+    "won": 1,
     "placed": 1,
     "unplaced": 6,
     "nr": 0,
-    "pending": 4,
-    "win_pct": 0,
-    "place_pct": 14
+    "pending": 3,
+    "win_pct": 12,
+    "place_pct": 25
   },
   "super6": [
     {
@@ -556,9 +565,9 @@
   },
   "bank": {
     "start": 83.15,
-    "end": 72.22,
-    "next_stake": 0.72,
+    "end": 78.79,
+    "next_stake": 0.79,
     "season_start": 10.0,
-    "season_end": 72.22
+    "season_end": 78.79
   }
 }
