@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-04",
+  "generated": "2026-12-04T13:00:07+00:00",
+  "score": {
+    "picks": 5,
+    "settled": 1,
+    "won": 0,
+    "placed": 1,
+    "unplaced": 0,
+    "nr": 0,
+    "void": 0,
+    "pending": 4,
+    "win_pct": 0,
+    "place_pct": 100
+  },
+  "trainers": [
+    {
+      "name": "Joe Tizzard",
+      "w14": "33.3%",
+      "p14": "56.7%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
+    }
+  ],
+  "stars": [
+    {
+      "stars": 4,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    }
+  ],
+  "odds": [
+    {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    }
+  ],
+  "fields": [
+    {
+      "label": "small (≤8)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    }
+  ],
+  "picks": [
+    {
+      "time": "12:50",
+      "meeting": "Exeter",
+      "horse": "Valiant Soldier",
+      "trainer": "J Tizzard",
+      "stars": 4,
+      "odds": "3/1",
+      "sp": "5/2",
+      "sp_dec": 3.5,
+      "pos": 3,
+      "res": "PLACE",
+      "stake": 0.78,
+      "ret": 0.0,
+      "bank_after": 77.58
+    },
+    {
+      "time": "13:50",
+      "meeting": "Exeter",
+      "horse": "Gyenyame",
+      "trainer": "J Tizzard",
+      "stars": 4,
+      "odds": "2/1",
+      "sp": "2/1",
+      "sp_dec": 3.0,
+      "pos": 0,
+      "res": "?",
+      "stake": 0.78,
+      "ret": null,
+      "bank_after": 77.58
+    },
+    {
+      "time": "15:25",
+      "meeting": "Sandown",
+      "horse": "Military Cross",
+      "trainer": "S England",
+      "stars": 4,
+      "odds": "9/2",
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 0,
+      "res": "?",
+      "stake": 0.78,
+      "ret": null,
+      "bank_after": 77.58
+    },
+    {
+      "time": "15:36",
+      "meeting": "Exeter",
+      "horse": "Ashford Breeze",
+      "trainer": "J Tizzard",
+      "stars": 3,
+      "odds": "8/1",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 0,
+      "res": "?",
+      "stake": 0.78,
+      "ret": null,
+      "bank_after": 77.58
+    },
+    {
+      "time": "16:15",
+      "meeting": "Newcastle",
+      "horse": "Darkwing",
+      "trainer": "D O'Meara",
+      "stars": 3,
+      "odds": "13/2",
+      "sp": "13/2",
+      "sp_dec": 7.5,
+      "pos": 0,
+      "res": "?",
+      "stake": 0.78,
+      "ret": null,
+      "bank_after": 77.58
+    }
+  ],
+  "strings": {
+    "settled": 1,
+    "win_pct": "0%",
+    "place_pct": "0%"
+  },
+  "outsiders": [
+    {
+      "time": "12:50",
+      "meeting": "Exeter",
+      "horse": "Wild Wescht",
+      "trainer": "J Tizzard",
+      "string": "2nd",
+      "stars": 3,
+      "odds": "6/1",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 0,
+      "res": "UNPL",
+      "lost_to": "stablemate Valiant Soldier"
+    },
+    {
+      "time": "16:15",
+      "meeting": "Newcastle",
+      "horse": "Ephron",
+      "trainer": "G Tutty",
+      "string": "1st",
+      "stars": 3,
+      "odds": "8/1",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 0,
+      "res": "?",
+      "lost_to": "Darkwing",
+      "stake": 0.78,
+      "ret": null,
+      "bank_after": 77.58
+    },
+    {
+      "time": "17:45",
+      "meeting": "Newcastle",
+      "horse": "Ten Sixty Six",
+      "trainer": "D O'Meara",
+      "string": "1st",
+      "stars": 2,
+      "odds": "25/1",
+      "sp": "25/1",
+      "sp_dec": 26.0,
+      "pos": 0,
+      "res": "?",
+      "lost_to": "Ten Sixty Six",
+      "stake": 0.78,
+      "ret": null,
+      "bank_after": 77.58
+    }
+  ],
+  "outsider_score": {
+    "strings": 3,
+    "settled": 1,
+    "won": 0,
+    "placed": 0,
+    "unplaced": 1,
+    "nr": 0,
+    "pending": 2,
+    "win_pct": 0,
+    "place_pct": 0
+  },
+  "super6": [
+    {
+      "time": "16:15",
+      "meeting": "Newcastle",
+      "horse": "Ephron",
+      "trainer": "G Tutty",
+      "stars": 3,
+      "odds": "8/1",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 0,
+      "res": "?",
+      "score": 6
+    },
+    {
+      "time": "17:45",
+      "meeting": "Newcastle",
+      "horse": "Ten Sixty Six",
+      "trainer": "D O'Meara",
+      "stars": 2,
+      "odds": "25/1",
+      "sp": "25/1",
+      "sp_dec": 26.0,
+      "pos": 0,
+      "res": "?",
+      "score": 6
+    }
+  ],
+  "super6_score": null,
+  "bank": {
+    "start": 78.36,
+    "end": 77.58,
+    "next_stake": 0.78,
+    "season_start": 10.0,
+    "season_end": 77.58
+  }
+}
