@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T14:00:09+00:00",
+  "generated": "2026-12-04T15:30:06+00:00",
   "score": {
     "picks": 5,
     "settled": 2,
@@ -96,8 +96,8 @@
       "trainer": "S England",
       "stars": 4,
       "odds": "9/2",
-      "sp": "9/2",
-      "sp_dec": 5.5,
+      "sp": "4/1",
+      "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
       "stake": 0.77,
