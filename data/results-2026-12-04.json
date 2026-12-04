@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T16:30:07+00:00",
+  "generated": "2026-12-04T18:00:07+00:00",
   "score": {
     "picks": 5,
     "settled": 5,
@@ -168,7 +168,7 @@
     }
   ],
   "strings": {
-    "settled": 2,
+    "settled": 3,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -212,24 +212,24 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "33/1",
+      "sp_dec": 34.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Ten Sixty Six",
       "stake": 0.74,
-      "ret": null,
-      "bank_after": 73.77
+      "ret": 0.0,
+      "bank_after": 73.03
     }
   ],
   "outsider_score": {
     "strings": 3,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 0,
-    "unplaced": 2,
+    "unplaced": 3,
     "nr": 0,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -254,16 +254,16 @@
       "trainer": "D O'Meara",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "33/1",
+      "sp_dec": 34.0,
+      "pos": 5,
+      "res": "UNPL",
       "score": 6
     }
   ],
   "super6_score": {
     "listed": 2,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
@@ -271,9 +271,9 @@
   },
   "bank": {
     "start": 78.36,
-    "end": 73.77,
-    "next_stake": 0.74,
+    "end": 73.03,
+    "next_stake": 0.73,
     "season_start": 10.0,
-    "season_end": 73.77
+    "season_end": 73.03
   }
 }
