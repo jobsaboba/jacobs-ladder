@@ -1,17 +1,17 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T16:00:07+00:00",
+  "generated": "2026-12-04T16:30:07+00:00",
   "score": {
     "picks": 5,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 1,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
     "void": 0,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 20
   },
   "trainers": [
     {
@@ -31,6 +31,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "David O'Meara",
+      "w14": "25.0%",
+      "p14": "50.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -43,7 +52,7 @@
     },
     {
       "stars": 3,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -59,7 +68,7 @@
     },
     {
       "label": "10/1+",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -68,7 +77,7 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -149,17 +158,17 @@
       "trainer": "D O'Meara",
       "stars": 3,
       "odds": "13/2",
-      "sp": "13/2",
-      "sp_dec": 7.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 5,
+      "res": "UNPL",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.27
+      "ret": 0.0,
+      "bank_after": 74.52
     }
   ],
   "strings": {
-    "settled": 1,
+    "settled": 2,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -186,14 +195,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Darkwing",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.27
+      "ret": 0.0,
+      "bank_after": 73.77
     },
     {
       "time": "17:45",
@@ -208,19 +217,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ten Sixty Six",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.27
+      "bank_after": 73.77
     }
   ],
   "outsider_score": {
     "strings": 3,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 0,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
-    "pending": 2,
+    "pending": 1,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -232,10 +241,10 @@
       "trainer": "G Tutty",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 4,
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -252,12 +261,19 @@
       "score": 6
     }
   ],
-  "super6_score": null,
+  "super6_score": {
+    "listed": 2,
+    "settled": 1,
+    "won": 0,
+    "placed": 0,
+    "win_pct": 0,
+    "place_pct": 0
+  },
   "bank": {
     "start": 78.36,
-    "end": 75.27,
-    "next_stake": 0.75,
+    "end": 73.77,
+    "next_stake": 0.74,
     "season_start": 10.0,
-    "season_end": 75.27
+    "season_end": 73.77
   }
 }
