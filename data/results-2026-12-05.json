@@ -1,17 +1,17 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T16:30:16+00:00",
+  "generated": "2026-12-05T17:00:20+00:00",
   "score": {
     "picks": 12,
-    "settled": 10,
-    "won": 4,
+    "settled": 11,
+    "won": 5,
     "placed": 5,
     "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 2,
-    "win_pct": 40,
-    "place_pct": 90
+    "pending": 1,
+    "win_pct": 45,
+    "place_pct": 91
   },
   "trainers": [
     {
@@ -76,6 +76,15 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Roger Varian",
+      "w14": "33.3%",
+      "p14": "77.8%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -95,8 +104,8 @@
     },
     {
       "stars": 3,
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
     }
@@ -104,9 +113,9 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 3,
-      "w": 2,
-      "win_pct": "67%",
+      "n": 4,
+      "w": 3,
+      "win_pct": "75%",
       "place_pct": "100%"
     },
     {
@@ -134,10 +143,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 5,
-      "w": 2,
-      "win_pct": "40%",
-      "place_pct": "80%"
+      "n": 6,
+      "w": 3,
+      "win_pct": "50%",
+      "place_pct": "83%"
     },
     {
       "label": "mid (9–12)",
@@ -312,13 +321,13 @@
       "trainer": "R Varian",
       "stars": 3,
       "odds": "11/4",
-      "sp": "11/4",
-      "sp_dec": 3.75,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/8",
+      "sp_dec": 2.375,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 84.49
+      "ret": 2.38,
+      "bank_after": 86.03
     },
     {
       "time": "19:20",
@@ -331,9 +340,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 84.49
+      "bank_after": 86.03
     }
   ],
   "strings": {
@@ -697,9 +706,9 @@
   },
   "bank": {
     "start": 73.03,
-    "end": 84.49,
-    "next_stake": 0.84,
+    "end": 86.03,
+    "next_stake": 0.86,
     "season_start": 10.0,
-    "season_end": 84.49
+    "season_end": 86.03
   }
 }
