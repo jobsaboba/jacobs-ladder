@@ -1,17 +1,17 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T16:00:16+00:00",
+  "generated": "2026-12-05T16:30:16+00:00",
   "score": {
     "picks": 12,
-    "settled": 9,
-    "won": 3,
+    "settled": 10,
+    "won": 4,
     "placed": 5,
     "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 3,
-    "win_pct": 33,
-    "place_pct": 89
+    "pending": 2,
+    "win_pct": 40,
+    "place_pct": 90
   },
   "trainers": [
     {
@@ -67,14 +67,23 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Jennie Candlish",
+      "w14": "32.1%",
+      "p14": "60.7%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 2,
-      "w": 1,
-      "win_pct": "50%",
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
       "place_pct": "100%"
     },
     {
@@ -95,9 +104,9 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 2,
-      "w": 1,
-      "win_pct": "50%",
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
       "place_pct": "100%"
     },
     {
@@ -139,9 +148,9 @@
     },
     {
       "label": "big (13+)",
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
       "place_pct": "100%"
     }
   ],
@@ -288,13 +297,13 @@
       "trainer": "J Candlish",
       "stars": 5,
       "odds": "7/2",
-      "sp": "7/2",
-      "sp_dec": 4.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/8",
+      "sp_dec": 2.875,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.83,
-      "ret": null,
-      "bank_after": 83.27
+      "ret": 2.88,
+      "bank_after": 85.32
     },
     {
       "time": "16:50",
@@ -307,9 +316,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.83,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 83.27
+      "bank_after": 84.49
     },
     {
       "time": "19:20",
@@ -322,15 +331,15 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.83,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 83.27
+      "bank_after": 84.49
     }
   ],
   "strings": {
-    "settled": 14,
-    "win_pct": "14%",
-    "place_pct": "36%"
+    "settled": 15,
+    "win_pct": "13%",
+    "place_pct": "40%"
   },
   "outsiders": [
     {
@@ -575,7 +584,7 @@
       "odds": "",
       "sp": "",
       "sp_dec": null,
-      "pos": 0,
+      "pos": null,
       "res": "?",
       "lost_to": "Cask Of Pimlico",
       "stake": 0.85,
@@ -590,26 +599,26 @@
       "string": "1st",
       "stars": 4,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Eagle Storm",
       "stake": 0.83,
-      "ret": null,
-      "bank_after": 83.27
+      "ret": 0.0,
+      "bank_after": 84.49
     }
   ],
   "outsider_score": {
     "strings": 16,
-    "settled": 14,
+    "settled": 15,
     "won": 2,
-    "placed": 3,
+    "placed": 4,
     "unplaced": 9,
     "nr": 0,
-    "pending": 2,
-    "win_pct": 14,
-    "place_pct": 36
+    "pending": 1,
+    "win_pct": 13,
+    "place_pct": 40
   },
   "super6": [
     {
@@ -671,26 +680,26 @@
       "trainer": "D O'Meara",
       "stars": 4,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 2,
+      "res": "PLACE",
       "score": 8
     }
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 4,
+    "settled": 5,
     "won": 1,
-    "placed": 1,
-    "win_pct": 25,
-    "place_pct": 50
+    "placed": 2,
+    "win_pct": 20,
+    "place_pct": 60
   },
   "bank": {
     "start": 73.03,
-    "end": 83.27,
-    "next_stake": 0.83,
+    "end": 84.49,
+    "next_stake": 0.84,
     "season_start": 10.0,
-    "season_end": 83.27
+    "season_end": 84.49
   }
 }
