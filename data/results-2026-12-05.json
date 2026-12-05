@@ -1,17 +1,17 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T17:00:20+00:00",
+  "generated": "2026-12-05T19:30:17+00:00",
   "score": {
     "picks": 12,
-    "settled": 11,
-    "won": 5,
+    "settled": 12,
+    "won": 6,
     "placed": 5,
     "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 1,
-    "win_pct": 45,
-    "place_pct": 91
+    "pending": 0,
+    "win_pct": 50,
+    "place_pct": 92
   },
   "trainers": [
     {
@@ -24,20 +24,20 @@
       "n": 4
     },
     {
+      "name": "Sam England",
+      "w14": "22.7%",
+      "p14": "45.5%",
+      "w": 2,
+      "p": 0,
+      "u": 0,
+      "n": 2
+    },
+    {
       "name": "Kim Bailey",
       "w14": "33.3%",
       "p14": "73.3%",
       "w": 0,
       "p": 1,
-      "u": 0,
-      "n": 1
-    },
-    {
-      "name": "Sam England",
-      "w14": "22.7%",
-      "p14": "45.5%",
-      "w": 1,
-      "p": 0,
       "u": 0,
       "n": 1
     },
@@ -90,9 +90,9 @@
   "stars": [
     {
       "stars": 5,
-      "n": 3,
-      "w": 2,
-      "win_pct": "67%",
+      "n": 4,
+      "w": 3,
+      "win_pct": "75%",
       "place_pct": "100%"
     },
     {
@@ -113,9 +113,9 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 4,
-      "w": 3,
-      "win_pct": "75%",
+      "n": 5,
+      "w": 4,
+      "win_pct": "80%",
       "place_pct": "100%"
     },
     {
@@ -143,10 +143,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
-      "w": 3,
-      "win_pct": "50%",
-      "place_pct": "83%"
+      "n": 7,
+      "w": 4,
+      "win_pct": "57%",
+      "place_pct": "86%"
     },
     {
       "label": "mid (9–12)",
@@ -336,13 +336,13 @@
       "trainer": "S England",
       "stars": 5,
       "odds": "2/1",
-      "sp": "2/1",
-      "sp_dec": 3.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/8",
+      "sp_dec": 2.875,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.86,
-      "ret": null,
-      "bank_after": 86.03
+      "ret": 2.88,
+      "bank_after": 88.05
     }
   ],
   "strings": {
@@ -706,9 +706,9 @@
   },
   "bank": {
     "start": 73.03,
-    "end": 86.03,
-    "next_stake": 0.86,
+    "end": 88.05,
+    "next_stake": 0.88,
     "season_start": 10.0,
-    "season_end": 86.03
+    "season_end": 88.05
   }
 }
