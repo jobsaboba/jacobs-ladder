@@ -1,15 +1,15 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T15:00:16+00:00",
+  "generated": "2026-12-05T15:30:16+00:00",
   "score": {
     "picks": 12,
-    "settled": 4,
-    "won": 2,
-    "placed": 2,
+    "settled": 6,
+    "won": 3,
+    "placed": 3,
     "unplaced": 0,
     "nr": 0,
     "void": 0,
-    "pending": 8,
+    "pending": 6,
     "win_pct": 50,
     "place_pct": 100
   },
@@ -40,6 +40,24 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Jamie and Josh Moore",
+      "w14": "21.9%",
+      "p14": "56.3%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
+    },
+    {
+      "name": "Warren Greatrex",
+      "w14": "15.4%",
+      "p14": "34.6%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -52,9 +70,16 @@
     },
     {
       "stars": 4,
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
+      "win_pct": "25%",
+      "place_pct": "100%"
+    },
+    {
+      "stars": 3,
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
       "place_pct": "100%"
     }
   ],
@@ -68,13 +93,20 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 2,
-      "w": 1,
-      "win_pct": "50%",
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
       "place_pct": "100%"
     },
     {
       "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
+    {
+      "label": "10/1+",
       "n": 1,
       "w": 0,
       "win_pct": "0%",
@@ -91,6 +123,13 @@
     },
     {
       "label": "mid (9–12)",
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "100%"
+    },
+    {
+      "label": "big (13+)",
       "n": 1,
       "w": 0,
       "win_pct": "0%",
@@ -165,13 +204,13 @@
       "trainer": "Jamie & Josh Moore",
       "stars": 3,
       "odds": "7/2",
-      "sp": "7/2",
-      "sp_dec": 4.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/4",
+      "sp_dec": 3.75,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.41
+      "ret": 3.75,
+      "bank_after": 83.36
     },
     {
       "time": "15:10",
@@ -180,13 +219,13 @@
       "trainer": "W Greatrex",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.41
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 3,
+      "res": "PLACE",
+      "stake": 0.83,
+      "ret": 0.0,
+      "bank_after": 82.53
     },
     {
       "time": "15:27",
@@ -195,13 +234,13 @@
       "trainer": "J Tizzard",
       "stars": 5,
       "odds": "10/3",
-      "sp": "10/3",
-      "sp_dec": 4.333333333333334,
+      "sp": "11/10",
+      "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     },
     {
       "time": "15:33",
@@ -216,7 +255,7 @@
       "res": "?",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     },
     {
       "time": "15:50",
@@ -231,7 +270,7 @@
       "res": "?",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     },
     {
       "time": "16:20",
@@ -246,7 +285,7 @@
       "res": "?",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     },
     {
       "time": "16:50",
@@ -261,7 +300,7 @@
       "res": "?",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     },
     {
       "time": "19:20",
@@ -276,13 +315,13 @@
       "res": "?",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     }
   ],
   "strings": {
-    "settled": 8,
-    "win_pct": "12%",
-    "place_pct": "50%"
+    "settled": 12,
+    "win_pct": "8%",
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -429,10 +468,10 @@
       "string": "2nd",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "33/1",
+      "sp_dec": 34.0,
+      "pos": 9,
+      "res": "UNPL",
       "lost_to": "stablemate Macktoad"
     },
     {
@@ -443,14 +482,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 12,
+      "res": "UNPL",
       "lost_to": "Unwrappit",
-      "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.41
+      "stake": 0.83,
+      "ret": 0.0,
+      "bank_after": 81.7
     },
     {
       "time": "15:20",
@@ -460,14 +499,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "25/1",
+      "sp_dec": 26.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Kilcrea Rock",
-      "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.41
+      "stake": 0.82,
+      "ret": 0.0,
+      "bank_after": 80.88
     },
     {
       "time": "15:20",
@@ -477,14 +516,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
+      "sp": "20/1",
+      "sp_dec": 21.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Kilcrea Rock",
-      "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.41
+      "stake": 0.82,
+      "ret": 0.0,
+      "bank_after": 80.06
     },
     {
       "time": "15:27",
@@ -494,14 +533,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "11/2",
+      "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
       "lost_to": "Uncle Cc",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     },
     {
       "time": "15:27",
@@ -532,7 +571,7 @@
       "lost_to": "Cask Of Pimlico",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     },
     {
       "time": "16:20",
@@ -549,19 +588,19 @@
       "lost_to": "Eagle Storm",
       "stake": 0.8,
       "ret": null,
-      "bank_after": 80.41
+      "bank_after": 80.06
     }
   ],
   "outsider_score": {
     "strings": 16,
-    "settled": 8,
+    "settled": 12,
     "won": 1,
     "placed": 3,
-    "unplaced": 4,
+    "unplaced": 8,
     "nr": 0,
-    "pending": 8,
-    "win_pct": 12,
-    "place_pct": 50
+    "pending": 4,
+    "win_pct": 8,
+    "place_pct": 33
   },
   "super6": [
     {
@@ -597,10 +636,10 @@
       "trainer": "J Candlish",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "25/1",
+      "sp_dec": 26.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -610,8 +649,8 @@
       "trainer": "K Bailey & M Nicholls",
       "stars": 4,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "11/2",
+      "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
       "score": 8
@@ -632,17 +671,17 @@
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 50
+    "place_pct": 33
   },
   "bank": {
     "start": 73.03,
-    "end": 80.41,
+    "end": 80.06,
     "next_stake": 0.8,
     "season_start": 10.0,
-    "season_end": 80.41
+    "season_end": 80.06
   }
 }
