@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T14:00:16+00:00",
+  "generated": "2026-12-05T14:30:15+00:00",
   "score": {
     "picks": 12,
     "settled": 3,
@@ -138,9 +138,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:00",
@@ -153,9 +153,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:10",
@@ -168,9 +168,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:27",
@@ -183,9 +183,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:33",
@@ -198,9 +198,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:50",
@@ -213,9 +213,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "16:20",
@@ -228,9 +228,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "16:50",
@@ -243,9 +243,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "19:20",
@@ -258,15 +258,15 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     }
   ],
   "strings": {
-    "settled": 5,
-    "win_pct": "0%",
-    "place_pct": "60%"
+    "settled": 7,
+    "win_pct": "14%",
+    "place_pct": "57%"
   },
   "outsiders": [
     {
@@ -362,14 +362,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Royal Sapphire",
       "stake": 0.71,
-      "ret": null,
-      "bank_after": 70.77
+      "ret": 10.0,
+      "bank_after": 80.06
     },
     {
       "time": "14:20",
@@ -379,14 +379,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "40/1",
+      "sp_dec": 41.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Mighty Bandit",
-      "stake": 0.71,
-      "ret": null,
-      "bank_after": 70.77
+      "stake": 0.8,
+      "ret": 0.0,
+      "bank_after": 79.26
     },
     {
       "time": "14:40",
@@ -401,9 +401,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Classic Maestro",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:00",
@@ -432,9 +432,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Unwrappit",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:20",
@@ -449,9 +449,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kilcrea Rock",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:20",
@@ -466,9 +466,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kilcrea Rock",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:27",
@@ -483,9 +483,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Uncle Cc",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "15:27",
@@ -514,9 +514,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cask Of Pimlico",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     },
     {
       "time": "16:20",
@@ -531,21 +531,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Eagle Storm",
-      "stake": 0.71,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 70.77
+      "bank_after": 79.26
     }
   ],
   "outsider_score": {
     "strings": 16,
-    "settled": 5,
-    "won": 0,
+    "settled": 7,
+    "won": 1,
     "placed": 3,
-    "unplaced": 2,
+    "unplaced": 3,
     "nr": 0,
-    "pending": 11,
-    "win_pct": 0,
-    "place_pct": 60
+    "pending": 9,
+    "win_pct": 14,
+    "place_pct": 57
   },
   "super6": [
     {
@@ -624,9 +624,9 @@
   },
   "bank": {
     "start": 73.03,
-    "end": 70.77,
-    "next_stake": 0.71,
+    "end": 79.26,
+    "next_stake": 0.79,
     "season_start": 10.0,
-    "season_end": 70.77
+    "season_end": 79.26
   }
 }
