@@ -1,17 +1,17 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T15:30:16+00:00",
+  "generated": "2026-12-05T16:00:16+00:00",
   "score": {
     "picks": 12,
-    "settled": 6,
+    "settled": 9,
     "won": 3,
-    "placed": 3,
-    "unplaced": 0,
+    "placed": 5,
+    "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 6,
-    "win_pct": 50,
-    "place_pct": 100
+    "pending": 3,
+    "win_pct": 33,
+    "place_pct": 89
   },
   "trainers": [
     {
@@ -19,9 +19,9 @@
       "w14": "20.0%",
       "p14": "56.0%",
       "w": 1,
-      "p": 1,
-      "u": 0,
-      "n": 2
+      "p": 2,
+      "u": 1,
+      "n": 4
     },
     {
       "name": "Kim Bailey",
@@ -58,22 +58,31 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Andrew Balding",
+      "w14": "11.8%",
+      "p14": "55.9%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
+      "win_pct": "50%",
       "place_pct": "100%"
     },
     {
       "stars": 4,
-      "n": 4,
+      "n": 6,
       "w": 1,
-      "win_pct": "25%",
-      "place_pct": "100%"
+      "win_pct": "17%",
+      "place_pct": "83%"
     },
     {
       "stars": 3,
@@ -86,17 +95,17 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
+      "win_pct": "50%",
       "place_pct": "100%"
     },
     {
       "label": "2/1–5/1",
-      "n": 3,
+      "n": 5,
       "w": 2,
-      "win_pct": "67%",
-      "place_pct": "100%"
+      "win_pct": "40%",
+      "place_pct": "80%"
     },
     {
       "label": "5/1–10/1",
@@ -116,16 +125,16 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
+      "n": 5,
       "w": 2,
-      "win_pct": "67%",
-      "place_pct": "100%"
+      "win_pct": "40%",
+      "place_pct": "80%"
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
+      "win_pct": "33%",
       "place_pct": "100%"
     },
     {
@@ -236,11 +245,11 @@
       "odds": "10/3",
       "sp": "11/10",
       "sp_dec": 2.1,
-      "pos": 0,
-      "res": "?",
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.06
+      "ret": 0.0,
+      "bank_after": 79.26
     },
     {
       "time": "15:33",
@@ -249,13 +258,13 @@
       "trainer": "J Tizzard",
       "stars": 4,
       "odds": "10/3",
-      "sp": "10/3",
-      "sp_dec": 4.333333333333334,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.06
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 4,
+      "res": "UNPL",
+      "stake": 0.85,
+      "ret": 0.0,
+      "bank_after": 84.11
     },
     {
       "time": "15:50",
@@ -264,13 +273,13 @@
       "trainer": "A M Balding",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.06
+      "sp": "11/4",
+      "sp_dec": 3.75,
+      "pos": 2,
+      "res": "PLACE",
+      "stake": 0.84,
+      "ret": 0.0,
+      "bank_after": 83.27
     },
     {
       "time": "16:20",
@@ -283,9 +292,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 80.06
+      "bank_after": 83.27
     },
     {
       "time": "16:50",
@@ -298,9 +307,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 80.06
+      "bank_after": 83.27
     },
     {
       "time": "19:20",
@@ -313,15 +322,15 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 80.06
+      "bank_after": 83.27
     }
   ],
   "strings": {
-    "settled": 12,
-    "win_pct": "8%",
-    "place_pct": "33%"
+    "settled": 14,
+    "win_pct": "14%",
+    "place_pct": "36%"
   },
   "outsiders": [
     {
@@ -501,7 +510,7 @@
       "odds": "10/1",
       "sp": "25/1",
       "sp_dec": 26.0,
-      "pos": 0,
+      "pos": 11,
       "res": "UNPL",
       "lost_to": "Kilcrea Rock",
       "stake": 0.82,
@@ -518,7 +527,7 @@
       "odds": "12/1",
       "sp": "20/1",
       "sp_dec": 21.0,
-      "pos": 0,
+      "pos": 7,
       "res": "UNPL",
       "lost_to": "Kilcrea Rock",
       "stake": 0.82,
@@ -535,12 +544,12 @@
       "odds": "14/1",
       "sp": "11/2",
       "sp_dec": 6.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Uncle Cc",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.06
+      "ret": 6.5,
+      "bank_after": 84.96
     },
     {
       "time": "15:27",
@@ -552,8 +561,8 @@
       "odds": "10/1",
       "sp": "10/1",
       "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "stablemate Uncle Cc"
     },
     {
@@ -569,9 +578,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cask Of Pimlico",
-      "stake": 0.8,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 80.06
+      "bank_after": 84.96
     },
     {
       "time": "16:20",
@@ -586,21 +595,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Eagle Storm",
-      "stake": 0.8,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 80.06
+      "bank_after": 83.27
     }
   ],
   "outsider_score": {
     "strings": 16,
-    "settled": 12,
-    "won": 1,
+    "settled": 14,
+    "won": 2,
     "placed": 3,
-    "unplaced": 8,
+    "unplaced": 9,
     "nr": 0,
-    "pending": 4,
-    "win_pct": 8,
-    "place_pct": 33
+    "pending": 2,
+    "win_pct": 14,
+    "place_pct": 36
   },
   "super6": [
     {
@@ -638,7 +647,7 @@
       "odds": "10/1",
       "sp": "25/1",
       "sp_dec": 26.0,
-      "pos": 0,
+      "pos": 11,
       "res": "UNPL",
       "score": 8
     },
@@ -651,8 +660,8 @@
       "odds": "14/1",
       "sp": "11/2",
       "sp_dec": 6.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 1,
+      "res": "WIN",
       "score": 8
     },
     {
@@ -671,17 +680,17 @@
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 3,
-    "won": 0,
+    "settled": 4,
+    "won": 1,
     "placed": 1,
-    "win_pct": 0,
-    "place_pct": 33
+    "win_pct": 25,
+    "place_pct": 50
   },
   "bank": {
     "start": 73.03,
-    "end": 80.06,
-    "next_stake": 0.8,
+    "end": 83.27,
+    "next_stake": 0.83,
     "season_start": 10.0,
-    "season_end": 80.06
+    "season_end": 83.27
   }
 }
