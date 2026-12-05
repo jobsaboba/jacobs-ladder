@@ -1,16 +1,16 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T14:30:15+00:00",
+  "generated": "2026-12-05T15:00:16+00:00",
   "score": {
     "picks": 12,
-    "settled": 3,
-    "won": 1,
+    "settled": 4,
+    "won": 2,
     "placed": 2,
     "unplaced": 0,
     "nr": 0,
     "void": 0,
-    "pending": 9,
-    "win_pct": 33,
+    "pending": 8,
+    "win_pct": 50,
     "place_pct": 100
   },
   "trainers": [
@@ -31,6 +31,15 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Sam England",
+      "w14": "22.7%",
+      "p14": "45.5%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -43,13 +52,20 @@
     },
     {
       "stars": 4,
-      "n": 2,
-      "w": 0,
-      "win_pct": "0%",
+      "n": 3,
+      "w": 1,
+      "win_pct": "33%",
       "place_pct": "100%"
     }
   ],
   "odds": [
+    {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "label": "2/1–5/1",
       "n": 2,
@@ -68,9 +84,9 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 2,
-      "w": 1,
-      "win_pct": "50%",
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
       "place_pct": "100%"
     },
     {
@@ -134,13 +150,13 @@
       "trainer": "S England",
       "stars": 4,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/4",
+      "sp_dec": 2.75,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.79,
-      "ret": null,
-      "bank_after": 79.26
+      "ret": 2.75,
+      "bank_after": 81.22
     },
     {
       "time": "15:00",
@@ -153,9 +169,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "15:10",
@@ -168,9 +184,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "15:27",
@@ -183,9 +199,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "15:33",
@@ -198,9 +214,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "15:50",
@@ -213,9 +229,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "16:20",
@@ -228,9 +244,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "16:50",
@@ -243,9 +259,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "19:20",
@@ -258,15 +274,15 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "14%",
-    "place_pct": "57%"
+    "settled": 8,
+    "win_pct": "12%",
+    "place_pct": "50%"
   },
   "outsiders": [
     {
@@ -396,14 +412,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Classic Maestro",
-      "stake": 0.79,
-      "ret": null,
-      "bank_after": 79.26
+      "stake": 0.81,
+      "ret": 0.0,
+      "bank_after": 80.41
     },
     {
       "time": "15:00",
@@ -432,9 +448,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Unwrappit",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "15:20",
@@ -449,9 +465,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kilcrea Rock",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "15:20",
@@ -466,9 +482,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kilcrea Rock",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "15:27",
@@ -483,9 +499,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Uncle Cc",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "15:27",
@@ -514,9 +530,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cask Of Pimlico",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     },
     {
       "time": "16:20",
@@ -531,21 +547,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Eagle Storm",
-      "stake": 0.79,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 79.26
+      "bank_after": 80.41
     }
   ],
   "outsider_score": {
     "strings": 16,
-    "settled": 7,
+    "settled": 8,
     "won": 1,
     "placed": 3,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
-    "pending": 9,
-    "win_pct": 14,
-    "place_pct": 57
+    "pending": 8,
+    "win_pct": 12,
+    "place_pct": 50
   },
   "super6": [
     {
@@ -624,9 +640,9 @@
   },
   "bank": {
     "start": 73.03,
-    "end": 79.26,
-    "next_stake": 0.79,
+    "end": 80.41,
+    "next_stake": 0.8,
     "season_start": 10.0,
-    "season_end": 79.26
+    "season_end": 80.41
   }
 }
