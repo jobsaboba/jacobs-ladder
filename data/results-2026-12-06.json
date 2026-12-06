@@ -1,15 +1,15 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T13:00:26+00:00",
+  "generated": "2026-12-06T13:30:27+00:00",
   "score": {
     "picks": 5,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
-    "placed": 1,
+    "placed": 2,
     "unplaced": 0,
     "nr": 0,
     "void": 0,
-    "pending": 4,
+    "pending": 3,
     "win_pct": 0,
     "place_pct": 100
   },
@@ -18,6 +18,15 @@
       "name": "Jamie Snowden",
       "w14": "34.8%",
       "p14": "78.3%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
+    },
+    {
+      "name": "Charlie Fellowes",
+      "w14": "30.0%",
+      "p14": "30.0%",
       "w": 0,
       "p": 1,
       "u": 0,
@@ -31,6 +40,13 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
+    },
+    {
+      "stars": 3,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
     }
   ],
   "odds": [
@@ -40,11 +56,25 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
     }
   ],
   "fields": [
     {
       "label": "mid (9–12)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
+    {
+      "label": "big (13+)",
       "n": 1,
       "w": 0,
       "win_pct": "0%",
@@ -74,13 +104,13 @@
       "trainer": "C Fellowes",
       "stars": 3,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 3,
+      "res": "PLACE",
       "stake": 0.87,
-      "ret": null,
-      "bank_after": 87.17
+      "ret": 0.0,
+      "bank_after": 86.3
     },
     {
       "time": "14:20",
@@ -93,9 +123,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.87,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.17
+      "bank_after": 86.3
     },
     {
       "time": "15:00",
@@ -108,9 +138,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.87,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.17
+      "bank_after": 86.3
     },
     {
       "time": "15:15",
@@ -123,9 +153,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.87,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.17
+      "bank_after": 86.3
     }
   ],
   "strings": null,
@@ -143,9 +173,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Handlethekettle",
-      "stake": 0.87,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.17
+      "bank_after": 86.3
     },
     {
       "time": "14:20",
@@ -174,9 +204,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "JPR One",
-      "stake": 0.87,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.17
+      "bank_after": 86.3
     }
   ],
   "outsider_score": {
@@ -221,9 +251,9 @@
   "super6_score": null,
   "bank": {
     "start": 88.05,
-    "end": 87.17,
-    "next_stake": 0.87,
+    "end": 86.3,
+    "next_stake": 0.86,
     "season_start": 10.0,
-    "season_end": 87.17
+    "season_end": 86.3
   }
 }
