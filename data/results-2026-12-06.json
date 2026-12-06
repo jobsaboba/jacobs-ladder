@@ -1,17 +1,17 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T13:30:27+00:00",
+  "generated": "2026-12-06T14:30:25+00:00",
   "score": {
     "picks": 5,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 2,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 100
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -31,15 +31,24 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Mrs Jane Williams",
+      "w14": "37.5%",
+      "p14": "75.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -58,6 +67,13 @@
       "place_pct": "100%"
     },
     {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
+    {
       "label": "5/1–10/1",
       "n": 1,
       "w": 0,
@@ -66,6 +82,13 @@
     }
   ],
   "fields": [
+    {
+      "label": "small (≤8)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
     {
       "label": "mid (9–12)",
       "n": 1,
@@ -119,13 +142,13 @@
       "trainer": "Mrs J Williams",
       "stars": 4,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.86,
-      "ret": null,
-      "bank_after": 86.3
+      "sp": "11/4",
+      "sp_dec": 3.75,
+      "pos": 5,
+      "res": "UNPL",
+      "stake": 0.85,
+      "ret": 0.0,
+      "bank_after": 84.59
     },
     {
       "time": "15:00",
@@ -138,9 +161,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.86,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 86.3
+      "bank_after": 84.59
     },
     {
       "time": "15:15",
@@ -153,12 +176,16 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.86,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 86.3
+      "bank_after": 84.59
     }
   ],
-  "strings": null,
+  "strings": {
+    "settled": 1,
+    "win_pct": "0%",
+    "place_pct": "0%"
+  },
   "outsiders": [
     {
       "time": "14:10",
@@ -168,14 +195,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/2",
+      "sp_dec": 8.5,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Handlethekettle",
       "stake": 0.86,
-      "ret": null,
-      "bank_after": 86.3
+      "ret": 0.0,
+      "bank_after": 85.44
     },
     {
       "time": "14:20",
@@ -204,21 +231,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "JPR One",
-      "stake": 0.86,
+      "stake": 0.85,
       "ret": null,
-      "bank_after": 86.3
+      "bank_after": 84.59
     }
   ],
   "outsider_score": {
     "strings": 3,
-    "settled": 0,
+    "settled": 1,
     "won": 0,
     "placed": 0,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 1,
-    "pending": 2,
-    "win_pct": null,
-    "place_pct": null
+    "pending": 1,
+    "win_pct": 0,
+    "place_pct": 0
   },
   "super6": [
     {
@@ -228,10 +255,10 @@
       "trainer": "Jamie Snowden",
       "stars": 4,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/2",
+      "sp_dec": 8.5,
+      "pos": 10,
+      "res": "UNPL",
       "score": 10
     },
     {
@@ -248,12 +275,19 @@
       "score": 6
     }
   ],
-  "super6_score": null,
+  "super6_score": {
+    "listed": 2,
+    "settled": 1,
+    "won": 0,
+    "placed": 0,
+    "win_pct": 0,
+    "place_pct": 0
+  },
   "bank": {
     "start": 88.05,
-    "end": 86.3,
-    "next_stake": 0.86,
+    "end": 84.59,
+    "next_stake": 0.85,
     "season_start": 10.0,
-    "season_end": 86.3
+    "season_end": 84.59
   }
 }
