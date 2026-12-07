@@ -1,19 +1,28 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T19:00:32+00:00",
+  "generated": "2026-12-07T19:30:27+00:00",
   "score": {
     "picks": 6,
-    "settled": 5,
+    "settled": 6,
     "won": 2,
     "placed": 2,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 1,
-    "win_pct": 40,
-    "place_pct": 80
+    "pending": 0,
+    "win_pct": 33,
+    "place_pct": 67
   },
   "trainers": [
+    {
+      "name": "Simon Crisford",
+      "w14": "38.5%",
+      "p14": "76.9%",
+      "w": 0,
+      "p": 1,
+      "u": 1,
+      "n": 2
+    },
     {
       "name": "Roger Varian",
       "w14": "37.5%",
@@ -36,15 +45,6 @@
       "name": "Jennie Candlish",
       "w14": "35.7%",
       "p14": "60.7%",
-      "w": 0,
-      "p": 1,
-      "u": 0,
-      "n": 1
-    },
-    {
-      "name": "Simon Crisford",
-      "w14": "38.5%",
-      "p14": "76.9%",
       "w": 0,
       "p": 1,
       "u": 0,
@@ -74,6 +74,13 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "50%"
+    },
+    {
+      "stars": 3,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "odds": [
@@ -86,10 +93,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
-      "place_pct": "50%"
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "label": "10/1+",
@@ -109,10 +116,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 3,
+      "n": 4,
       "w": 2,
-      "win_pct": "67%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "75%"
     },
     {
       "label": "big (13+)",
@@ -205,13 +212,13 @@
       "trainer": "S Crisford",
       "stars": 3,
       "odds": "11/4",
-      "sp": "11/4",
-      "sp_dec": 3.75,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 8,
+      "res": "UNPL",
       "stake": 0.89,
-      "ret": null,
-      "bank_after": 89.24
+      "ret": 0.0,
+      "bank_after": 88.35
     }
   ],
   "strings": {
@@ -349,9 +356,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "New Bay Star",
-      "stake": 0.89,
+      "stake": 0.88,
       "ret": null,
-      "bank_after": 89.24
+      "bank_after": 88.35
     }
   ],
   "outsider_score": {
@@ -429,9 +436,9 @@
   },
   "bank": {
     "start": 82.06,
-    "end": 89.24,
-    "next_stake": 0.89,
+    "end": 88.35,
+    "next_stake": 0.88,
     "season_start": 10.0,
-    "season_end": 89.24
+    "season_end": 88.35
   }
 }
