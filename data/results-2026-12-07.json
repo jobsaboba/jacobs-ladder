@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T19:30:27+00:00",
+  "generated": "2026-12-07T20:30:25+00:00",
   "score": {
     "picks": 6,
     "settled": 6,
@@ -222,9 +222,9 @@
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "14%",
-    "place_pct": "43%"
+    "settled": 8,
+    "win_pct": "12%",
+    "place_pct": "38%"
   },
   "outsiders": [
     {
@@ -351,26 +351,26 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "New Bay Star",
       "stake": 0.88,
-      "ret": null,
-      "bank_after": 88.35
+      "ret": 0.0,
+      "bank_after": 87.47
     }
   ],
   "outsider_score": {
     "strings": 8,
-    "settled": 7,
+    "settled": 8,
     "won": 1,
     "placed": 2,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 1,
-    "win_pct": 14,
-    "place_pct": 43
+    "pending": 0,
+    "win_pct": 12,
+    "place_pct": 38
   },
   "super6": [
     {
@@ -436,9 +436,9 @@
   },
   "bank": {
     "start": 82.06,
-    "end": 88.35,
-    "next_stake": 0.88,
+    "end": 87.47,
+    "next_stake": 0.87,
     "season_start": 10.0,
-    "season_end": 88.35
+    "season_end": 87.47
   }
 }
