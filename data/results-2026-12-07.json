@@ -1,17 +1,17 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T18:30:27+00:00",
+  "generated": "2026-12-07T19:00:32+00:00",
   "score": {
     "picks": 6,
-    "settled": 4,
-    "won": 1,
+    "settled": 5,
+    "won": 2,
     "placed": 2,
     "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 2,
-    "win_pct": 25,
-    "place_pct": 75
+    "pending": 1,
+    "win_pct": 40,
+    "place_pct": 80
   },
   "trainers": [
     {
@@ -49,14 +49,23 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Michael Appleby",
+      "w14": "22.2%",
+      "p14": "63.0%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 2,
-      "w": 1,
-      "win_pct": "50%",
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
       "place_pct": "100%"
     },
     {
@@ -77,10 +86,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "label": "10/1+",
@@ -100,9 +109,9 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
-      "w": 1,
-      "win_pct": "50%",
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
       "place_pct": "100%"
     },
     {
@@ -181,13 +190,13 @@
       "trainer": "M Appleby",
       "stars": 5,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/3",
+      "sp_dec": 4.333333333333334,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.86,
-      "ret": null,
-      "bank_after": 85.77
+      "ret": 4.33,
+      "bank_after": 89.24
     },
     {
       "time": "19:00",
@@ -200,9 +209,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.86,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 85.77
+      "bank_after": 89.24
     }
   ],
   "strings": {
@@ -340,9 +349,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "New Bay Star",
-      "stake": 0.86,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 85.77
+      "bank_after": 89.24
     }
   ],
   "outsider_score": {
@@ -420,9 +429,9 @@
   },
   "bank": {
     "start": 82.06,
-    "end": 85.77,
-    "next_stake": 0.86,
+    "end": 89.24,
+    "next_stake": 0.89,
     "season_start": 10.0,
-    "season_end": 85.77
+    "season_end": 89.24
   }
 }
