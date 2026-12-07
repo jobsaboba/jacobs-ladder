@@ -1,17 +1,17 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T13:00:30+00:00",
+  "generated": "2026-12-07T13:30:25+00:00",
   "score": {
     "picks": 6,
-    "settled": 1,
+    "settled": 2,
     "won": 1,
     "placed": 0,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 5,
-    "win_pct": 100,
-    "place_pct": 100
+    "pending": 4,
+    "win_pct": 50,
+    "place_pct": 50
   },
   "trainers": [
     {
@@ -22,6 +22,15 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Dylan Cunha",
+      "w14": "20.0%",
+      "p14": "45.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -31,6 +40,13 @@
       "w": 1,
       "win_pct": "100%",
       "place_pct": "100%"
+    },
+    {
+      "stars": 4,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "odds": [
@@ -40,9 +56,23 @@
       "w": 1,
       "win_pct": "100%",
       "place_pct": "100%"
+    },
+    {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
+    {
+      "label": "small (≤8)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
     {
       "label": "mid (9–12)",
       "n": 1,
@@ -74,13 +104,13 @@
       "trainer": "Dylan Cunha",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 6,
+      "res": "UNPL",
       "stake": 0.81,
-      "ret": null,
-      "bank_after": 81.42
+      "ret": 0.0,
+      "bank_after": 80.61
     },
     {
       "time": "17:00",
@@ -95,7 +125,7 @@
       "res": "?",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     },
     {
       "time": "18:00",
@@ -110,7 +140,7 @@
       "res": "?",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     },
     {
       "time": "18:30",
@@ -125,7 +155,7 @@
       "res": "?",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     },
     {
       "time": "19:00",
@@ -140,7 +170,7 @@
       "res": "?",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     }
   ],
   "strings": {
@@ -191,14 +221,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "16/1",
+      "sp_dec": 17.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Feel No Fear",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     },
     {
       "time": "13:25",
@@ -208,14 +238,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
+      "sp": "7/1",
+      "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Feel No Fear",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     },
     {
       "time": "13:25",
@@ -225,8 +255,8 @@
       "string": "2nd",
       "stars": 3,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
+      "sp": "18/1",
+      "sp_dec": 19.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Feel No Fear"
@@ -246,7 +276,7 @@
       "lost_to": "Barton Pass",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     },
     {
       "time": "17:00",
@@ -263,7 +293,7 @@
       "lost_to": "Eagle Storm",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     },
     {
       "time": "20:00",
@@ -280,7 +310,7 @@
       "lost_to": "New Bay Star",
       "stake": 0.81,
       "ret": null,
-      "bank_after": 81.42
+      "bank_after": 80.61
     }
   ],
   "outsider_score": {
@@ -315,8 +345,8 @@
       "trainer": "K Bailey & M Nicholls",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "16/1",
+      "sp_dec": 17.0,
       "pos": 0,
       "res": "?",
       "score": 8
@@ -358,9 +388,9 @@
   },
   "bank": {
     "start": 82.06,
-    "end": 81.42,
+    "end": 80.61,
     "next_stake": 0.81,
     "season_start": 10.0,
-    "season_end": 81.42
+    "season_end": 80.61
   }
 }
