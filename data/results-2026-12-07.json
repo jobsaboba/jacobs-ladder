@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T15:30:27+00:00",
+  "generated": "2026-12-07T16:00:28+00:00",
   "score": {
     "picks": 6,
     "settled": 2,
@@ -123,9 +123,9 @@
       "sp_dec": 2.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.99
+      "bank_after": 78.2
     },
     {
       "time": "18:00",
@@ -138,9 +138,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.99
+      "bank_after": 78.2
     },
     {
       "time": "18:30",
@@ -153,9 +153,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.99
+      "bank_after": 78.2
     },
     {
       "time": "19:00",
@@ -168,15 +168,15 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.99
+      "bank_after": 78.2
     }
   ],
   "strings": {
-    "settled": 5,
+    "settled": 6,
     "win_pct": "0%",
-    "place_pct": "40%"
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -271,12 +271,12 @@
       "odds": "25/1",
       "sp": "20/1",
       "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Barton Pass",
       "stake": 0.79,
-      "ret": null,
-      "bank_after": 78.99
+      "ret": 0.0,
+      "bank_after": 78.2
     },
     {
       "time": "17:00",
@@ -291,9 +291,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Eagle Storm",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.99
+      "bank_after": 78.2
     },
     {
       "time": "20:00",
@@ -308,21 +308,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "New Bay Star",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.99
+      "bank_after": 78.2
     }
   ],
   "outsider_score": {
     "strings": 8,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
     "placed": 2,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 40
+    "place_pct": 33
   },
   "super6": [
     {
@@ -360,8 +360,8 @@
       "odds": "25/1",
       "sp": "20/1",
       "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 10,
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -380,7 +380,7 @@
   ],
   "super6_score": {
     "listed": 4,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
@@ -388,9 +388,9 @@
   },
   "bank": {
     "start": 82.06,
-    "end": 78.99,
-    "next_stake": 0.79,
+    "end": 78.2,
+    "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 78.99
+    "season_end": 78.2
   }
 }
