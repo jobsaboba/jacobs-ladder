@@ -1,17 +1,17 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T19:00:43+00:00",
+  "generated": "2026-12-08T19:30:37+00:00",
   "score": {
     "picks": 11,
-    "settled": 8,
-    "won": 1,
+    "settled": 9,
+    "won": 2,
     "placed": 1,
     "unplaced": 6,
     "nr": 1,
     "void": 0,
-    "pending": 2,
-    "win_pct": 12,
-    "place_pct": 25
+    "pending": 1,
+    "win_pct": 22,
+    "place_pct": 33
   },
   "trainers": [
     {
@@ -33,21 +33,21 @@
       "n": 2
     },
     {
+      "name": "David Loughnane",
+      "w14": "30.8%",
+      "p14": "61.5%",
+      "w": 1,
+      "p": 1,
+      "u": 0,
+      "n": 2
+    },
+    {
       "name": "Anthony Honeyball",
       "w14": "18.2%",
       "p14": "63.6%",
       "w": 0,
       "p": 0,
       "u": 1,
-      "n": 1
-    },
-    {
-      "name": "David Loughnane",
-      "w14": "30.8%",
-      "p14": "61.5%",
-      "w": 0,
-      "p": 1,
-      "u": 0,
       "n": 1
     },
     {
@@ -70,10 +70,10 @@
     },
     {
       "stars": 4,
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -93,10 +93,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 3,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 4,
+      "w": 1,
+      "win_pct": "25%",
+      "place_pct": "25%"
     },
     {
       "label": "5/1–10/1",
@@ -123,10 +123,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 3,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 4,
+      "w": 1,
+      "win_pct": "25%",
+      "place_pct": "25%"
     },
     {
       "label": "big (13+)",
@@ -266,11 +266,11 @@
       "odds": "4/1",
       "sp": "4/1",
       "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.74,
-      "ret": null,
-      "bank_after": 74.32
+      "ret": 5.0,
+      "bank_after": 78.58
     },
     {
       "time": "19:30",
@@ -283,9 +283,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.74,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 74.32
+      "bank_after": 77.84
     },
     {
       "time": "20:30",
@@ -301,7 +301,7 @@
     }
   ],
   "strings": {
-    "settled": 11,
+    "settled": 12,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -501,14 +501,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "28/1",
+      "sp_dec": 29.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Jamie Sommers",
       "stake": 0.74,
-      "ret": null,
-      "bank_after": 74.32
+      "ret": 0.0,
+      "bank_after": 77.84
     },
     {
       "time": "19:30",
@@ -523,9 +523,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Studious",
-      "stake": 0.74,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 74.32
+      "bank_after": 77.84
     },
     {
       "time": "20:00",
@@ -540,9 +540,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Lipsink",
-      "stake": 0.74,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 74.32
+      "bank_after": 77.84
     },
     {
       "time": "20:00",
@@ -557,19 +557,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Lipsink",
-      "stake": 0.74,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 74.32
+      "bank_after": 77.84
     }
   ],
   "outsider_score": {
     "strings": 15,
-    "settled": 11,
+    "settled": 12,
     "won": 0,
     "placed": 0,
-    "unplaced": 11,
+    "unplaced": 12,
     "nr": 0,
-    "pending": 4,
+    "pending": 3,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -663,9 +663,9 @@
   },
   "bank": {
     "start": 87.47,
-    "end": 74.32,
-    "next_stake": 0.74,
+    "end": 77.84,
+    "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 74.32
+    "season_end": 77.84
   }
 }
