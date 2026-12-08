@@ -1,17 +1,17 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T18:30:36+00:00",
+  "generated": "2026-12-08T19:00:43+00:00",
   "score": {
     "picks": 11,
-    "settled": 7,
+    "settled": 8,
     "won": 1,
     "placed": 1,
-    "unplaced": 5,
+    "unplaced": 6,
     "nr": 1,
     "void": 0,
-    "pending": 3,
-    "win_pct": 14,
-    "place_pct": 29
+    "pending": 2,
+    "win_pct": 12,
+    "place_pct": 25
   },
   "trainers": [
     {
@@ -49,15 +49,24 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Dylan Cunha",
+      "w14": "21.1%",
+      "p14": "47.4%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "stars": 4,
@@ -84,7 +93,7 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -114,7 +123,7 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -240,13 +249,13 @@
       "trainer": "Dylan Cunha",
       "stars": 5,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
-      "pos": 0,
-      "res": "?",
+      "sp": "2/1",
+      "sp_dec": 3.0,
+      "pos": 5,
+      "res": "UNPL",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.07
+      "ret": 0.0,
+      "bank_after": 74.32
     },
     {
       "time": "19:00",
@@ -259,9 +268,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.07
+      "bank_after": 74.32
     },
     {
       "time": "19:30",
@@ -274,9 +283,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.07
+      "bank_after": 74.32
     },
     {
       "time": "20:30",
@@ -497,9 +506,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Jamie Sommers",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.07
+      "bank_after": 74.32
     },
     {
       "time": "19:30",
@@ -514,9 +523,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Studious",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.07
+      "bank_after": 74.32
     },
     {
       "time": "20:00",
@@ -531,9 +540,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Lipsink",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.07
+      "bank_after": 74.32
     },
     {
       "time": "20:00",
@@ -548,9 +557,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Lipsink",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.07
+      "bank_after": 74.32
     }
   ],
   "outsider_score": {
@@ -654,9 +663,9 @@
   },
   "bank": {
     "start": 87.47,
-    "end": 75.07,
-    "next_stake": 0.75,
+    "end": 74.32,
+    "next_stake": 0.74,
     "season_start": 10.0,
-    "season_end": 75.07
+    "season_end": 74.32
   }
 }
