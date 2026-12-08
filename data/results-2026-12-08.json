@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T14:30:37+00:00",
+  "generated": "2026-12-08T15:30:30+00:00",
   "score": {
     "picks": 11,
     "settled": 4,
@@ -179,13 +179,13 @@
       "trainer": "Jamie & Josh Moore",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
+      "sp": "5/1",
+      "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "17:30",
@@ -198,9 +198,9 @@
       "sp_dec": 8.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "18:00",
@@ -213,9 +213,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "18:30",
@@ -228,9 +228,9 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "19:00",
@@ -243,9 +243,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "19:30",
@@ -258,9 +258,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "20:30",
@@ -273,13 +273,13 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     }
   ],
   "strings": {
-    "settled": 3,
+    "settled": 4,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -343,14 +343,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Talis Evolvere",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 83.89
+      "ret": 0.0,
+      "bank_after": 83.05
     },
     {
       "time": "15:40",
@@ -365,9 +365,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Southbound Again",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "16:45",
@@ -382,9 +382,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Granite Force",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "17:00",
@@ -399,9 +399,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "In Denial",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "17:30",
@@ -416,9 +416,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Aintnostoppinusnow",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "17:30",
@@ -433,9 +433,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Aintnostoppinusnow",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "17:45",
@@ -450,9 +450,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Night Mission",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "18:00",
@@ -467,9 +467,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Jaijai",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "19:00",
@@ -484,9 +484,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Jamie Sommers",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "19:30",
@@ -501,9 +501,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Studious",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "20:00",
@@ -518,9 +518,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Lipsink",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     },
     {
       "time": "20:00",
@@ -535,19 +535,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Lipsink",
-      "stake": 0.84,
+      "stake": 0.83,
       "ret": null,
-      "bank_after": 83.89
+      "bank_after": 83.05
     }
   ],
   "outsider_score": {
     "strings": 15,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
     "placed": 0,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
-    "pending": 12,
+    "pending": 11,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -641,9 +641,9 @@
   },
   "bank": {
     "start": 87.47,
-    "end": 83.89,
-    "next_stake": 0.84,
+    "end": 83.05,
+    "next_stake": 0.83,
     "season_start": 10.0,
-    "season_end": 83.89
+    "season_end": 83.05
   }
 }
