@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T20:00:37+00:00",
+  "generated": "2026-12-09T20:30:31+00:00",
   "score": {
     "picks": 14,
     "settled": 12,
@@ -372,9 +372,9 @@
     }
   ],
   "strings": {
-    "settled": 5,
-    "win_pct": "20%",
-    "place_pct": "40%"
+    "settled": 6,
+    "win_pct": "17%",
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -484,26 +484,26 @@
       "string": "1st",
       "stars": 4,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/1",
+      "sp_dec": 11.0,
+      "pos": 8,
+      "res": "UNPL",
       "lost_to": "Generous Rascal",
       "stake": 0.86,
-      "ret": null,
-      "bank_after": 86.42
+      "ret": 0.0,
+      "bank_after": 85.56
     }
   ],
   "outsider_score": {
     "strings": 7,
-    "settled": 5,
+    "settled": 6,
     "won": 1,
     "placed": 1,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 1,
-    "pending": 1,
-    "win_pct": 20,
-    "place_pct": 40
+    "pending": 0,
+    "win_pct": 17,
+    "place_pct": 33
   },
   "super6": [
     {
@@ -569,9 +569,9 @@
   },
   "bank": {
     "start": 80.64,
-    "end": 86.42,
+    "end": 85.56,
     "next_stake": 0.86,
     "season_start": 10.0,
-    "season_end": 86.42
+    "season_end": 85.56
   }
 }
