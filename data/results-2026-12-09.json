@@ -1,17 +1,17 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T15:00:31+00:00",
+  "generated": "2026-12-09T15:30:47+00:00",
   "score": {
     "picks": 14,
-    "settled": 5,
+    "settled": 7,
     "won": 3,
-    "placed": 1,
+    "placed": 3,
     "unplaced": 1,
     "nr": 2,
     "void": 0,
-    "pending": 7,
-    "win_pct": 60,
-    "place_pct": 80
+    "pending": 5,
+    "win_pct": 43,
+    "place_pct": 86
   },
   "trainers": [
     {
@@ -49,14 +49,32 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Michael Appleby",
+      "w14": "30.8%",
+      "p14": "73.1%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
+    },
+    {
+      "name": "Adam Nicol",
+      "w14": "27.3%",
+      "p14": "72.7%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
+      "n": 3,
       "w": 1,
-      "win_pct": "100%",
+      "win_pct": "33%",
       "place_pct": "100%"
     },
     {
@@ -76,10 +94,17 @@
   ],
   "odds": [
     {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
+    {
       "label": "2/1–5/1",
-      "n": 4,
+      "n": 5,
       "w": 3,
-      "win_pct": "75%",
+      "win_pct": "60%",
       "place_pct": "100%"
     },
     {
@@ -93,16 +118,16 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 4,
+      "n": 5,
       "w": 2,
-      "win_pct": "50%",
-      "place_pct": "75%"
+      "win_pct": "40%",
+      "place_pct": "80%"
     },
     {
       "label": "mid (9–12)",
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
+      "win_pct": "50%",
       "place_pct": "100%"
     }
   ],
@@ -191,11 +216,11 @@
       "odds": "3/1",
       "sp": "4/1",
       "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "PLACE",
       "stake": 0.91,
-      "ret": null,
-      "bank_after": 91.27
+      "ret": 0.0,
+      "bank_after": 90.36
     },
     {
       "time": "15:06",
@@ -204,13 +229,13 @@
       "trainer": "A Nicol",
       "stars": 5,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.91,
-      "ret": null,
-      "bank_after": 91.27
+      "sp": "1/1",
+      "sp_dec": 2.0,
+      "pos": 2,
+      "res": "PLACE",
+      "stake": 0.9,
+      "ret": 0.0,
+      "bank_after": 89.46
     },
     {
       "time": "17:00",
@@ -223,9 +248,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     },
     {
       "time": "17:45",
@@ -238,9 +263,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     },
     {
       "time": "18:30",
@@ -253,9 +278,9 @@
       "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     },
     {
       "time": "19:00",
@@ -268,9 +293,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     },
     {
       "time": "19:30",
@@ -283,9 +308,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     },
     {
       "time": "20:00",
@@ -365,9 +390,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kariata",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     },
     {
       "time": "17:30",
@@ -382,9 +407,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mbappe",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     },
     {
       "time": "19:00",
@@ -399,9 +424,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Time To Turn",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     },
     {
       "time": "19:30",
@@ -430,9 +455,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Generous Rascal",
-      "stake": 0.91,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 91.27
+      "bank_after": 89.46
     }
   ],
   "outsider_score": {
@@ -510,9 +535,9 @@
   },
   "bank": {
     "start": 80.64,
-    "end": 91.27,
-    "next_stake": 0.91,
+    "end": 89.46,
+    "next_stake": 0.89,
     "season_start": 10.0,
-    "season_end": 91.27
+    "season_end": 89.46
   }
 }
