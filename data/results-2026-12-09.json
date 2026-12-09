@@ -1,17 +1,17 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T17:00:30+00:00",
+  "generated": "2026-12-09T17:30:37+00:00",
   "score": {
     "picks": 14,
-    "settled": 7,
+    "settled": 8,
     "won": 3,
     "placed": 3,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 2,
     "void": 0,
-    "pending": 5,
-    "win_pct": 43,
-    "place_pct": 86
+    "pending": 4,
+    "win_pct": 38,
+    "place_pct": 75
   },
   "trainers": [
     {
@@ -67,6 +67,15 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Charlie Appleby",
+      "w14": "50.0%",
+      "p14": "90.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -86,19 +95,19 @@
     },
     {
       "stars": 3,
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
-      "place_pct": "50%"
+      "win_pct": "33%",
+      "place_pct": "33%"
     }
   ],
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "50%"
     },
     {
       "label": "2/1–5/1",
@@ -125,10 +134,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
-      "place_pct": "100%"
+      "win_pct": "33%",
+      "place_pct": "67%"
     }
   ],
   "picks": [
@@ -244,13 +253,13 @@
       "trainer": "C Appleby",
       "stars": 3,
       "odds": "11/4",
-      "sp": "11/4",
-      "sp_dec": 3.75,
-      "pos": 0,
-      "res": "?",
+      "sp": "13/8",
+      "sp_dec": 2.625,
+      "pos": 5,
+      "res": "UNPL",
       "stake": 0.89,
-      "ret": null,
-      "bank_after": 88.57
+      "ret": 0.0,
+      "bank_after": 87.68
     },
     {
       "time": "17:45",
@@ -263,9 +272,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.89,
+      "stake": 0.88,
       "ret": null,
-      "bank_after": 88.57
+      "bank_after": 87.68
     },
     {
       "time": "18:30",
@@ -278,9 +287,9 @@
       "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
-      "stake": 0.89,
+      "stake": 0.88,
       "ret": null,
-      "bank_after": 88.57
+      "bank_after": 87.68
     },
     {
       "time": "19:00",
@@ -293,9 +302,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.89,
+      "stake": 0.88,
       "ret": null,
-      "bank_after": 88.57
+      "bank_after": 87.68
     },
     {
       "time": "19:30",
@@ -308,9 +317,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.89,
+      "stake": 0.88,
       "ret": null,
-      "bank_after": 88.57
+      "bank_after": 87.68
     },
     {
       "time": "20:00",
@@ -407,9 +416,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mbappe",
-      "stake": 0.89,
+      "stake": 0.88,
       "ret": null,
-      "bank_after": 88.57
+      "bank_after": 87.68
     },
     {
       "time": "19:00",
@@ -424,9 +433,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Time To Turn",
-      "stake": 0.89,
+      "stake": 0.88,
       "ret": null,
-      "bank_after": 88.57
+      "bank_after": 87.68
     },
     {
       "time": "19:30",
@@ -455,9 +464,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Generous Rascal",
-      "stake": 0.89,
+      "stake": 0.88,
       "ret": null,
-      "bank_after": 88.57
+      "bank_after": 87.68
     }
   ],
   "outsider_score": {
@@ -535,9 +544,9 @@
   },
   "bank": {
     "start": 80.64,
-    "end": 88.57,
-    "next_stake": 0.89,
+    "end": 87.68,
+    "next_stake": 0.88,
     "season_start": 10.0,
-    "season_end": 88.57
+    "season_end": 87.68
   }
 }
