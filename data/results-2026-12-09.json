@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T14:30:29+00:00",
+  "generated": "2026-12-09T15:00:31+00:00",
   "score": {
     "picks": 14,
     "settled": 5,
@@ -189,8 +189,8 @@
       "trainer": "M Appleby",
       "stars": 5,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
+      "sp": "4/1",
+      "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
       "stake": 0.91,
