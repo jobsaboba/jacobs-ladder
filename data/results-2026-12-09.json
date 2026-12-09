@@ -1,17 +1,17 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T14:00:30+00:00",
+  "generated": "2026-12-09T14:30:29+00:00",
   "score": {
     "picks": 14,
-    "settled": 3,
-    "won": 1,
+    "settled": 5,
+    "won": 3,
     "placed": 1,
     "unplaced": 1,
     "nr": 2,
     "void": 0,
-    "pending": 9,
-    "win_pct": 33,
-    "place_pct": 67
+    "pending": 7,
+    "win_pct": 60,
+    "place_pct": 80
   },
   "trainers": [
     {
@@ -31,9 +31,34 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Ed Dunlop",
+      "w14": "42.9%",
+      "p14": "71.4%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
+    },
+    {
+      "name": "Patrick Morris",
+      "w14": "20.0%",
+      "p14": "80.0%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
+    {
+      "stars": 5,
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "stars": 4,
       "n": 2,
@@ -43,18 +68,18 @@
     },
     {
       "stars": 3,
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "50%"
     }
   ],
   "odds": [
     {
       "label": "2/1–5/1",
-      "n": 2,
-      "w": 1,
-      "win_pct": "50%",
+      "n": 4,
+      "w": 3,
+      "win_pct": "75%",
       "place_pct": "100%"
     },
     {
@@ -68,10 +93,17 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
+      "n": 4,
+      "w": 2,
+      "win_pct": "50%",
+      "place_pct": "75%"
+    },
+    {
+      "label": "mid (9–12)",
+      "n": 1,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "67%"
+      "win_pct": "100%",
+      "place_pct": "100%"
     }
   ],
   "picks": [
@@ -129,11 +161,11 @@
       "odds": "8/1",
       "sp": "4/1",
       "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 84.39
+      "ret": 5.0,
+      "bank_after": 88.55
     },
     {
       "time": "14:06",
@@ -142,13 +174,13 @@
       "trainer": "P Morris",
       "stars": 5,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.84,
-      "ret": null,
-      "bank_after": 84.39
+      "sp": "7/2",
+      "sp_dec": 4.5,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.89,
+      "ret": 4.5,
+      "bank_after": 92.16
     },
     {
       "time": "14:54",
@@ -161,9 +193,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "15:06",
@@ -176,9 +208,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "17:00",
@@ -191,9 +223,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "17:45",
@@ -206,9 +238,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "18:30",
@@ -221,9 +253,9 @@
       "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "19:00",
@@ -236,9 +268,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "19:30",
@@ -251,9 +283,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "20:00",
@@ -281,8 +313,8 @@
     }
   ],
   "strings": {
-    "settled": 1,
-    "win_pct": "100%",
+    "settled": 2,
+    "win_pct": "50%",
     "place_pct": "100%"
   },
   "outsiders": [
@@ -311,14 +343,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/2",
+      "sp_dec": 4.5,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "King Of Cong",
-      "stake": 0.84,
-      "ret": null,
-      "bank_after": 84.39
+      "stake": 0.89,
+      "ret": 0.0,
+      "bank_after": 91.27
     },
     {
       "time": "16:45",
@@ -333,9 +365,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kariata",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "17:30",
@@ -350,9 +382,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mbappe",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "19:00",
@@ -367,9 +399,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Time To Turn",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     },
     {
       "time": "19:30",
@@ -398,20 +430,20 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Generous Rascal",
-      "stake": 0.84,
+      "stake": 0.91,
       "ret": null,
-      "bank_after": 84.39
+      "bank_after": 91.27
     }
   ],
   "outsider_score": {
     "strings": 7,
-    "settled": 1,
+    "settled": 2,
     "won": 1,
-    "placed": 0,
+    "placed": 1,
     "unplaced": 0,
     "nr": 1,
-    "pending": 5,
-    "win_pct": 100,
+    "pending": 4,
+    "win_pct": 50,
     "place_pct": 100
   },
   "super6": [
@@ -422,10 +454,10 @@
       "trainer": "S England",
       "stars": 4,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/2",
+      "sp_dec": 4.5,
+      "pos": 3,
+      "res": "PLACE",
       "score": 8
     },
     {
@@ -468,12 +500,19 @@
       "score": 8
     }
   ],
-  "super6_score": null,
+  "super6_score": {
+    "listed": 4,
+    "settled": 1,
+    "won": 0,
+    "placed": 1,
+    "win_pct": 0,
+    "place_pct": 100
+  },
   "bank": {
     "start": 80.64,
-    "end": 84.39,
-    "next_stake": 0.84,
+    "end": 91.27,
+    "next_stake": 0.91,
     "season_start": 10.0,
-    "season_end": 84.39
+    "season_end": 91.27
   }
 }
