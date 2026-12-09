@@ -1,54 +1,77 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T13:30:28+00:00",
+  "generated": "2026-12-09T14:00:30+00:00",
   "score": {
     "picks": 14,
-    "settled": 1,
-    "won": 0,
+    "settled": 3,
+    "won": 1,
     "placed": 1,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 2,
     "void": 0,
-    "pending": 11,
-    "win_pct": 0,
-    "place_pct": 100
+    "pending": 9,
+    "win_pct": 33,
+    "place_pct": 67
   },
   "trainers": [
     {
       "name": "Charlie Longsdon",
       "w14": "50.0%",
       "p14": "80.0%",
-      "w": 0,
+      "w": 1,
       "p": 1,
       "u": 0,
+      "n": 2
+    },
+    {
+      "name": "Jamie and Josh Moore",
+      "w14": "23.3%",
+      "p14": "56.7%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
       "n": 1
     }
   ],
   "stars": [
     {
       "stars": 4,
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "100%"
+    },
+    {
+      "stars": 3,
       "n": 1,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "0%"
     }
   ],
   "odds": [
     {
       "label": "2/1–5/1",
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "100%"
+    },
+    {
+      "label": "10/1+",
       "n": 1,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "100%"
+      "n": 3,
+      "w": 1,
+      "win_pct": "33%",
+      "place_pct": "67%"
     }
   ],
   "picks": [
@@ -76,11 +99,11 @@
       "odds": "11/4",
       "sp": "12/1",
       "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 5,
+      "res": "UNPL",
       "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.27
+      "ret": 0.0,
+      "bank_after": 81.45
     },
     {
       "time": "13:42",
@@ -89,13 +112,13 @@
       "trainer": "C E Longsdon",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.27
+      "sp": "11/4",
+      "sp_dec": 3.75,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.81,
+      "ret": 3.75,
+      "bank_after": 84.39
     },
     {
       "time": "13:54",
@@ -104,13 +127,13 @@
       "trainer": "E A L Dunlop",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
+      "sp": "4/1",
+      "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "14:06",
@@ -123,9 +146,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "14:54",
@@ -138,9 +161,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "15:06",
@@ -153,9 +176,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "17:00",
@@ -168,9 +191,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "17:45",
@@ -183,9 +206,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "18:30",
@@ -198,9 +221,9 @@
       "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "19:00",
@@ -213,9 +236,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "19:30",
@@ -228,9 +251,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "20:00",
@@ -293,9 +316,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Cong",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "16:45",
@@ -310,9 +333,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kariata",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "17:30",
@@ -327,9 +350,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mbappe",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "19:00",
@@ -344,9 +367,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Time To Turn",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     },
     {
       "time": "19:30",
@@ -375,9 +398,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Generous Rascal",
-      "stake": 0.82,
+      "stake": 0.84,
       "ret": null,
-      "bank_after": 82.27
+      "bank_after": 84.39
     }
   ],
   "outsider_score": {
@@ -448,9 +471,9 @@
   "super6_score": null,
   "bank": {
     "start": 80.64,
-    "end": 82.27,
-    "next_stake": 0.82,
+    "end": 84.39,
+    "next_stake": 0.84,
     "season_start": 10.0,
-    "season_end": 82.27
+    "season_end": 84.39
   }
 }
