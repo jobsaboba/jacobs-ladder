@@ -1,17 +1,17 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T19:30:36+00:00",
+  "generated": "2026-12-09T20:00:37+00:00",
   "score": {
     "picks": 14,
-    "settled": 11,
+    "settled": 12,
     "won": 4,
     "placed": 4,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 2,
     "void": 0,
-    "pending": 1,
-    "win_pct": 36,
-    "place_pct": 73
+    "pending": 0,
+    "win_pct": 33,
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -85,15 +85,24 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Simon Crisford",
+      "w14": "28.6%",
+      "p14": "71.4%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 5,
+      "n": 6,
       "w": 2,
-      "win_pct": "40%",
-      "place_pct": "100%"
+      "win_pct": "33%",
+      "place_pct": "83%"
     },
     {
       "stars": 4,
@@ -120,10 +129,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 7,
+      "n": 8,
       "w": 4,
-      "win_pct": "57%",
-      "place_pct": "86%"
+      "win_pct": "50%",
+      "place_pct": "75%"
     },
     {
       "label": "10/1+",
@@ -150,7 +159,7 @@
     },
     {
       "label": "big (13+)",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -329,13 +338,13 @@
       "trainer": "S Crisford",
       "stars": 5,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "2/1",
+      "sp_dec": 3.0,
+      "pos": 6,
+      "res": "UNPL",
       "stake": 0.87,
-      "ret": null,
-      "bank_after": 87.29
+      "ret": 0.0,
+      "bank_after": 86.42
     },
     {
       "time": "20:00",
@@ -480,9 +489,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Generous Rascal",
-      "stake": 0.87,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.29
+      "bank_after": 86.42
     }
   ],
   "outsider_score": {
@@ -560,9 +569,9 @@
   },
   "bank": {
     "start": 80.64,
-    "end": 87.29,
-    "next_stake": 0.87,
+    "end": 86.42,
+    "next_stake": 0.86,
     "season_start": 10.0,
-    "season_end": 87.29
+    "season_end": 86.42
   }
 }
