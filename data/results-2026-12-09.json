@@ -1,17 +1,17 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T17:30:37+00:00",
+  "generated": "2026-12-09T18:00:42+00:00",
   "score": {
     "picks": 14,
-    "settled": 8,
+    "settled": 9,
     "won": 3,
     "placed": 3,
-    "unplaced": 2,
+    "unplaced": 3,
     "nr": 2,
     "void": 0,
-    "pending": 4,
-    "win_pct": 38,
-    "place_pct": 75
+    "pending": 3,
+    "win_pct": 33,
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -76,6 +76,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "J P Murtagh",
+      "w14": "50.0%",
+      "p14": "62.5%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -95,10 +104,10 @@
     },
     {
       "stars": 3,
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "33%"
+      "win_pct": "25%",
+      "place_pct": "25%"
     }
   ],
   "odds": [
@@ -111,10 +120,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 5,
+      "n": 6,
       "w": 3,
-      "win_pct": "60%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "83%"
     },
     {
       "label": "10/1+",
@@ -138,6 +147,13 @@
       "w": 1,
       "win_pct": "33%",
       "place_pct": "67%"
+    },
+    {
+      "label": "big (13+)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "picks": [
@@ -268,13 +284,13 @@
       "trainer": "J P Murtagh",
       "stars": 3,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.88,
-      "ret": null,
-      "bank_after": 87.68
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 4,
+      "res": "UNPL",
+      "stake": 0.87,
+      "ret": 0.0,
+      "bank_after": 85.93
     },
     {
       "time": "18:30",
@@ -287,9 +303,9 @@
       "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.68
+      "bank_after": 85.93
     },
     {
       "time": "19:00",
@@ -302,9 +318,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.68
+      "bank_after": 85.93
     },
     {
       "time": "19:30",
@@ -317,9 +333,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.68
+      "bank_after": 85.93
     },
     {
       "time": "20:00",
@@ -347,9 +363,9 @@
     }
   ],
   "strings": {
-    "settled": 3,
-    "win_pct": "33%",
-    "place_pct": "67%"
+    "settled": 4,
+    "win_pct": "25%",
+    "place_pct": "50%"
   },
   "outsiders": [
     {
@@ -411,14 +427,14 @@
       "string": "1st",
       "stars": 5,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Mbappe",
       "stake": 0.88,
-      "ret": null,
-      "bank_after": 87.68
+      "ret": 0.0,
+      "bank_after": 86.8
     },
     {
       "time": "19:00",
@@ -433,9 +449,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Time To Turn",
-      "stake": 0.88,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.68
+      "bank_after": 85.93
     },
     {
       "time": "19:30",
@@ -464,21 +480,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Generous Rascal",
-      "stake": 0.88,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.68
+      "bank_after": 85.93
     }
   ],
   "outsider_score": {
     "strings": 7,
-    "settled": 3,
+    "settled": 4,
     "won": 1,
     "placed": 1,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 1,
-    "pending": 3,
-    "win_pct": 33,
-    "place_pct": 67
+    "pending": 2,
+    "win_pct": 25,
+    "place_pct": 50
   },
   "super6": [
     {
@@ -514,10 +530,10 @@
       "trainer": "D M Loughnane",
       "stars": 5,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 5,
+      "res": "UNPL",
       "score": 13
     },
     {
@@ -536,17 +552,17 @@
   ],
   "super6_score": {
     "listed": 4,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 50
+    "place_pct": 33
   },
   "bank": {
     "start": 80.64,
-    "end": 87.68,
-    "next_stake": 0.88,
+    "end": 85.93,
+    "next_stake": 0.86,
     "season_start": 10.0,
-    "season_end": 87.68
+    "season_end": 85.93
   }
 }
