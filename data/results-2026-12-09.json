@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T15:30:47+00:00",
+  "generated": "2026-12-09T17:00:30+00:00",
   "score": {
     "picks": 14,
     "settled": 7,
@@ -250,7 +250,7 @@
       "res": "?",
       "stake": 0.89,
       "ret": null,
-      "bank_after": 89.46
+      "bank_after": 88.57
     },
     {
       "time": "17:45",
@@ -265,7 +265,7 @@
       "res": "?",
       "stake": 0.89,
       "ret": null,
-      "bank_after": 89.46
+      "bank_after": 88.57
     },
     {
       "time": "18:30",
@@ -280,7 +280,7 @@
       "res": "?",
       "stake": 0.89,
       "ret": null,
-      "bank_after": 89.46
+      "bank_after": 88.57
     },
     {
       "time": "19:00",
@@ -295,7 +295,7 @@
       "res": "?",
       "stake": 0.89,
       "ret": null,
-      "bank_after": 89.46
+      "bank_after": 88.57
     },
     {
       "time": "19:30",
@@ -310,7 +310,7 @@
       "res": "?",
       "stake": 0.89,
       "ret": null,
-      "bank_after": 89.46
+      "bank_after": 88.57
     },
     {
       "time": "20:00",
@@ -338,9 +338,9 @@
     }
   ],
   "strings": {
-    "settled": 2,
-    "win_pct": "50%",
-    "place_pct": "100%"
+    "settled": 3,
+    "win_pct": "33%",
+    "place_pct": "67%"
   },
   "outsiders": [
     {
@@ -385,14 +385,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Kariata",
       "stake": 0.89,
-      "ret": null,
-      "bank_after": 89.46
+      "ret": 0.0,
+      "bank_after": 88.57
     },
     {
       "time": "17:30",
@@ -409,7 +409,7 @@
       "lost_to": "Mbappe",
       "stake": 0.89,
       "ret": null,
-      "bank_after": 89.46
+      "bank_after": 88.57
     },
     {
       "time": "19:00",
@@ -426,7 +426,7 @@
       "lost_to": "Time To Turn",
       "stake": 0.89,
       "ret": null,
-      "bank_after": 89.46
+      "bank_after": 88.57
     },
     {
       "time": "19:30",
@@ -457,19 +457,19 @@
       "lost_to": "Generous Rascal",
       "stake": 0.89,
       "ret": null,
-      "bank_after": 89.46
+      "bank_after": 88.57
     }
   ],
   "outsider_score": {
     "strings": 7,
-    "settled": 2,
+    "settled": 3,
     "won": 1,
     "placed": 1,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 1,
-    "pending": 4,
-    "win_pct": 50,
-    "place_pct": 100
+    "pending": 3,
+    "win_pct": 33,
+    "place_pct": 67
   },
   "super6": [
     {
@@ -492,10 +492,10 @@
       "trainer": "J P Murtagh",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 6,
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -527,17 +527,17 @@
   ],
   "super6_score": {
     "listed": 4,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 100
+    "place_pct": 50
   },
   "bank": {
     "start": 80.64,
-    "end": 89.46,
+    "end": 88.57,
     "next_stake": 0.89,
     "season_start": 10.0,
-    "season_end": 89.46
+    "season_end": 88.57
   }
 }
