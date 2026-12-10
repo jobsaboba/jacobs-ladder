@@ -1,17 +1,17 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T17:30:35+00:00",
+  "generated": "2026-12-10T18:00:32+00:00",
   "score": {
     "picks": 16,
-    "settled": 11,
-    "won": 3,
+    "settled": 12,
+    "won": 4,
     "placed": 0,
     "unplaced": 8,
     "nr": 0,
     "void": 0,
-    "pending": 5,
-    "win_pct": 27,
-    "place_pct": 27
+    "pending": 4,
+    "win_pct": 33,
+    "place_pct": 33
   },
   "trainers": [
     {
@@ -51,18 +51,18 @@
       "n": 2
     },
     {
-      "name": "Jamie and Josh Moore",
-      "w14": "20.6%",
-      "p14": "52.9%",
-      "w": 0,
-      "p": 0,
-      "u": 1,
-      "n": 1
-    },
-    {
       "name": "Marco Botti",
       "w14": "46.2%",
       "p14": "76.9%",
+      "w": 1,
+      "p": 0,
+      "u": 1,
+      "n": 2
+    },
+    {
+      "name": "Jamie and Josh Moore",
+      "w14": "20.6%",
+      "p14": "52.9%",
       "w": 0,
       "p": 0,
       "u": 1,
@@ -86,10 +86,10 @@
     },
     {
       "stars": 3,
-      "n": 5,
-      "w": 1,
-      "win_pct": "20%",
-      "place_pct": "20%"
+      "n": 6,
+      "w": 2,
+      "win_pct": "33%",
+      "place_pct": "33%"
     }
   ],
   "odds": [
@@ -109,10 +109,10 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 2,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 3,
+      "w": 1,
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "label": "10/1+",
@@ -125,10 +125,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 8,
-      "w": 3,
-      "win_pct": "38%",
-      "place_pct": "38%"
+      "n": 9,
+      "w": 4,
+      "win_pct": "44%",
+      "place_pct": "44%"
     },
     {
       "label": "mid (9–12)",
@@ -311,13 +311,13 @@
       "trainer": "M Botti",
       "stars": 3,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "13/2",
+      "sp_dec": 7.5,
+      "pos": 1,
+      "res": "WIN",
       "stake": 1.0,
-      "ret": null,
-      "bank_after": 100.42
+      "ret": 7.5,
+      "bank_after": 106.92
     },
     {
       "time": "19:00",
@@ -330,9 +330,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 1.0,
+      "stake": 1.07,
       "ret": null,
-      "bank_after": 100.42
+      "bank_after": 106.92
     },
     {
       "time": "19:30",
@@ -345,9 +345,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 1.0,
+      "stake": 1.07,
       "ret": null,
-      "bank_after": 100.42
+      "bank_after": 106.92
     },
     {
       "time": "20:00",
@@ -360,9 +360,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 1.0,
+      "stake": 1.07,
       "ret": null,
-      "bank_after": 100.42
+      "bank_after": 106.92
     },
     {
       "time": "20:30",
@@ -375,9 +375,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 1.0,
+      "stake": 1.07,
       "ret": null,
-      "bank_after": 100.42
+      "bank_after": 106.92
     }
   ],
   "strings": {
@@ -597,9 +597,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Pride's King",
-      "stake": 1.0,
+      "stake": 1.07,
       "ret": null,
-      "bank_after": 100.42
+      "bank_after": 106.92
     },
     {
       "time": "18:30",
@@ -614,9 +614,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Pride's King",
-      "stake": 1.0,
+      "stake": 1.07,
       "ret": null,
-      "bank_after": 100.42
+      "bank_after": 106.92
     },
     {
       "time": "18:30",
@@ -631,9 +631,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Pride's King",
-      "stake": 1.0,
+      "stake": 1.07,
       "ret": null,
-      "bank_after": 100.42
+      "bank_after": 106.92
     },
     {
       "time": "19:00",
@@ -648,9 +648,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "R P Mcmurphy",
-      "stake": 1.0,
+      "stake": 1.07,
       "ret": null,
-      "bank_after": 100.42
+      "bank_after": 106.92
     }
   ],
   "outsider_score": {
@@ -754,9 +754,9 @@
   },
   "bank": {
     "start": 85.56,
-    "end": 100.42,
-    "next_stake": 1.0,
+    "end": 106.92,
+    "next_stake": 1.07,
     "season_start": 10.0,
-    "season_end": 100.42
+    "season_end": 106.92
   }
 }
