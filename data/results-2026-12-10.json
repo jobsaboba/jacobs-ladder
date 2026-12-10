@@ -1,23 +1,32 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T20:00:41+00:00",
+  "generated": "2026-12-10T20:30:40+00:00",
   "score": {
     "picks": 16,
-    "settled": 14,
+    "settled": 15,
     "won": 4,
     "placed": 0,
-    "unplaced": 10,
+    "unplaced": 11,
     "nr": 0,
     "void": 0,
-    "pending": 2,
-    "win_pct": 29,
-    "place_pct": 29
+    "pending": 1,
+    "win_pct": 27,
+    "place_pct": 27
   },
   "trainers": [
     {
       "name": "Joe Tizzard",
       "w14": "17.9%",
       "p14": "57.1%",
+      "w": 1,
+      "p": 0,
+      "u": 2,
+      "n": 3
+    },
+    {
+      "name": "Marco Botti",
+      "w14": "46.2%",
+      "p14": "76.9%",
       "w": 1,
       "p": 0,
       "u": 2,
@@ -51,15 +60,6 @@
       "n": 2
     },
     {
-      "name": "Marco Botti",
-      "w14": "46.2%",
-      "p14": "76.9%",
-      "w": 1,
-      "p": 0,
-      "u": 1,
-      "n": 2
-    },
-    {
       "name": "Michael Appleby",
       "w14": "25.0%",
       "p14": "64.3%",
@@ -81,10 +81,10 @@
   "stars": [
     {
       "stars": 5,
-      "n": 5,
+      "n": 6,
       "w": 2,
-      "win_pct": "40%",
-      "place_pct": "40%"
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "stars": 4,
@@ -118,10 +118,10 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "33%"
+      "win_pct": "25%",
+      "place_pct": "25%"
     },
     {
       "label": "10/1+",
@@ -134,10 +134,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 9,
+      "n": 10,
       "w": 4,
-      "win_pct": "44%",
-      "place_pct": "44%"
+      "win_pct": "40%",
+      "place_pct": "40%"
     },
     {
       "label": "mid (9–12)",
@@ -365,13 +365,13 @@
       "trainer": "M Botti",
       "stars": 5,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "13/2",
+      "sp_dec": 7.5,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 1.01,
-      "ret": null,
-      "bank_after": 100.61
+      "ret": 0.0,
+      "bank_after": 99.6
     },
     {
       "time": "20:30",
@@ -384,9 +384,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 1.01,
+      "stake": 1.0,
       "ret": null,
-      "bank_after": 100.61
+      "bank_after": 99.6
     }
   ],
   "strings": {
@@ -763,9 +763,9 @@
   },
   "bank": {
     "start": 85.56,
-    "end": 100.61,
-    "next_stake": 1.01,
+    "end": 99.6,
+    "next_stake": 1.0,
     "season_start": 10.0,
-    "season_end": 100.61
+    "season_end": 99.6
   }
 }
