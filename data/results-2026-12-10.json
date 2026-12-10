@@ -1,17 +1,17 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T19:00:34+00:00",
+  "generated": "2026-12-10T19:30:34+00:00",
   "score": {
     "picks": 16,
-    "settled": 12,
+    "settled": 13,
     "won": 4,
     "placed": 0,
-    "unplaced": 8,
+    "unplaced": 9,
     "nr": 0,
     "void": 0,
-    "pending": 4,
-    "win_pct": 33,
-    "place_pct": 33
+    "pending": 3,
+    "win_pct": 31,
+    "place_pct": 31
   },
   "trainers": [
     {
@@ -67,6 +67,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Michael Appleby",
+      "w14": "25.0%",
+      "p14": "64.3%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -86,10 +95,10 @@
     },
     {
       "stars": 3,
-      "n": 6,
+      "n": 7,
       "w": 2,
-      "win_pct": "33%",
-      "place_pct": "33%"
+      "win_pct": "29%",
+      "place_pct": "29%"
     }
   ],
   "odds": [
@@ -116,7 +125,7 @@
     },
     {
       "label": "10/1+",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -132,7 +141,7 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -326,13 +335,13 @@
       "trainer": "M Appleby",
       "stars": 3,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/1",
+      "sp_dec": 11.0,
+      "pos": 5,
+      "res": "UNPL",
       "stake": 1.04,
-      "ret": null,
-      "bank_after": 103.71
+      "ret": 0.0,
+      "bank_after": 102.67
     },
     {
       "time": "19:30",
@@ -345,9 +354,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 1.04,
+      "stake": 1.02,
       "ret": null,
-      "bank_after": 103.71
+      "bank_after": 101.63
     },
     {
       "time": "20:00",
@@ -360,9 +369,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 1.04,
+      "stake": 1.02,
       "ret": null,
-      "bank_after": 103.71
+      "bank_after": 101.63
     },
     {
       "time": "20:30",
@@ -375,15 +384,15 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 1.04,
+      "stake": 1.02,
       "ret": null,
-      "bank_after": 103.71
+      "bank_after": 101.63
     }
   ],
   "strings": {
-    "settled": 15,
-    "win_pct": "27%",
-    "place_pct": "27%"
+    "settled": 16,
+    "win_pct": "25%",
+    "place_pct": "31%"
   },
   "outsiders": [
     {
@@ -643,26 +652,26 @@
       "string": "1st",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "2/1",
+      "sp_dec": 3.0,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "R P Mcmurphy",
       "stake": 1.04,
-      "ret": null,
-      "bank_after": 103.71
+      "ret": 0.0,
+      "bank_after": 101.63
     }
   ],
   "outsider_score": {
     "strings": 16,
-    "settled": 15,
+    "settled": 16,
     "won": 4,
-    "placed": 0,
+    "placed": 1,
     "unplaced": 11,
     "nr": 0,
-    "pending": 1,
-    "win_pct": 27,
-    "place_pct": 27
+    "pending": 0,
+    "win_pct": 25,
+    "place_pct": 31
   },
   "super6": [
     {
@@ -754,9 +763,9 @@
   },
   "bank": {
     "start": 85.56,
-    "end": 103.71,
-    "next_stake": 1.04,
+    "end": 101.63,
+    "next_stake": 1.02,
     "season_start": 10.0,
-    "season_end": 103.71
+    "season_end": 101.63
   }
 }
