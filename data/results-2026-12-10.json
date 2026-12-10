@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T18:00:32+00:00",
+  "generated": "2026-12-10T19:00:34+00:00",
   "score": {
     "picks": 16,
     "settled": 12,
@@ -330,9 +330,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 1.07,
+      "stake": 1.04,
       "ret": null,
-      "bank_after": 106.92
+      "bank_after": 103.71
     },
     {
       "time": "19:30",
@@ -345,9 +345,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 1.07,
+      "stake": 1.04,
       "ret": null,
-      "bank_after": 106.92
+      "bank_after": 103.71
     },
     {
       "time": "20:00",
@@ -360,9 +360,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 1.07,
+      "stake": 1.04,
       "ret": null,
-      "bank_after": 106.92
+      "bank_after": 103.71
     },
     {
       "time": "20:30",
@@ -375,15 +375,15 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 1.07,
+      "stake": 1.04,
       "ret": null,
-      "bank_after": 106.92
+      "bank_after": 103.71
     }
   ],
   "strings": {
-    "settled": 12,
-    "win_pct": "33%",
-    "place_pct": "33%"
+    "settled": 15,
+    "win_pct": "27%",
+    "place_pct": "27%"
   },
   "outsiders": [
     {
@@ -592,14 +592,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Pride's King",
       "stake": 1.07,
-      "ret": null,
-      "bank_after": 106.92
+      "ret": 0.0,
+      "bank_after": 104.78
     },
     {
       "time": "18:30",
@@ -609,14 +609,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "80/1",
+      "sp_dec": 81.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Pride's King",
       "stake": 1.07,
-      "ret": null,
-      "bank_after": 106.92
+      "ret": 0.0,
+      "bank_after": 103.71
     },
     {
       "time": "18:30",
@@ -626,14 +626,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "100/1",
-      "sp": "100/1",
-      "sp_dec": 101.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "250/1",
+      "sp_dec": 251.0,
+      "pos": 9,
+      "res": "UNPL",
       "lost_to": "Pride's King",
       "stake": 1.07,
-      "ret": null,
-      "bank_after": 106.92
+      "ret": 0.0,
+      "bank_after": 105.85
     },
     {
       "time": "19:00",
@@ -648,21 +648,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "R P Mcmurphy",
-      "stake": 1.07,
+      "stake": 1.04,
       "ret": null,
-      "bank_after": 106.92
+      "bank_after": 103.71
     }
   ],
   "outsider_score": {
     "strings": 16,
-    "settled": 12,
+    "settled": 15,
     "won": 4,
     "placed": 0,
-    "unplaced": 8,
+    "unplaced": 11,
     "nr": 0,
-    "pending": 4,
-    "win_pct": 33,
-    "place_pct": 33
+    "pending": 1,
+    "win_pct": 27,
+    "place_pct": 27
   },
   "super6": [
     {
@@ -737,26 +737,26 @@
       "trainer": "M Botti",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 5,
+      "res": "UNPL",
       "score": 9
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 5,
+    "settled": 6,
     "won": 3,
     "placed": 0,
-    "win_pct": 60,
-    "place_pct": 60
+    "win_pct": 50,
+    "place_pct": 50
   },
   "bank": {
     "start": 85.56,
-    "end": 106.92,
-    "next_stake": 1.07,
+    "end": 103.71,
+    "next_stake": 1.04,
     "season_start": 10.0,
-    "season_end": 106.92
+    "season_end": 103.71
   }
 }
