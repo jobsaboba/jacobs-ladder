@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T14:30:33+00:00",
+  "generated": "2026-12-10T15:00:50+00:00",
   "score": {
     "picks": 16,
     "settled": 8,
@@ -254,9 +254,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "16:30",
@@ -269,9 +269,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "17:00",
@@ -284,9 +284,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "17:30",
@@ -299,9 +299,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "19:00",
@@ -314,9 +314,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "19:30",
@@ -329,9 +329,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "20:00",
@@ -344,9 +344,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "20:30",
@@ -359,15 +359,15 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     }
   ],
   "strings": {
-    "settled": 6,
-    "win_pct": "17%",
-    "place_pct": "17%"
+    "settled": 9,
+    "win_pct": "22%",
+    "place_pct": "22%"
   },
   "outsiders": [
     {
@@ -476,12 +476,12 @@
       "odds": "14/1",
       "sp": "33/1",
       "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Sign Again",
       "stake": 0.88,
-      "ret": null,
-      "bank_after": 87.51
+      "ret": 0.0,
+      "bank_after": 86.63
     },
     {
       "time": "14:35",
@@ -491,14 +491,14 @@
       "string": "1st",
       "stars": 5,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Diamond Days",
-      "stake": 0.88,
-      "ret": null,
-      "bank_after": 87.51
+      "stake": 0.87,
+      "ret": 0.0,
+      "bank_after": 85.76
     },
     {
       "time": "14:35",
@@ -508,14 +508,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Diamond Days",
-      "stake": 0.88,
-      "ret": null,
-      "bank_after": 87.51
+      "stake": 0.87,
+      "ret": 10.0,
+      "bank_after": 94.89
     },
     {
       "time": "14:55",
@@ -525,14 +525,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "7/1",
+      "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Chemoulin",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "16:30",
@@ -547,9 +547,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Golden Garden",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "17:00",
@@ -564,9 +564,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Pride's Queen",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "18:30",
@@ -581,9 +581,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Pride's King",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "18:30",
@@ -598,9 +598,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Pride's King",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "18:30",
@@ -615,9 +615,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Pride's King",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     },
     {
       "time": "19:00",
@@ -632,21 +632,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "R P Mcmurphy",
-      "stake": 0.88,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 87.51
+      "bank_after": 94.89
     }
   ],
   "outsider_score": {
     "strings": 16,
-    "settled": 6,
-    "won": 1,
+    "settled": 9,
+    "won": 2,
     "placed": 0,
-    "unplaced": 5,
+    "unplaced": 7,
     "nr": 0,
-    "pending": 10,
-    "win_pct": 17,
-    "place_pct": 17
+    "pending": 7,
+    "win_pct": 22,
+    "place_pct": 22
   },
   "super6": [
     {
@@ -682,10 +682,10 @@
       "trainer": "J Tizzard",
       "stars": 5,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 5,
+      "res": "UNPL",
       "score": 12
     },
     {
@@ -695,8 +695,8 @@
       "trainer": "C E Longsdon",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "7/1",
+      "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
       "score": 8
@@ -730,17 +730,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 2,
+    "settled": 3,
     "won": 1,
     "placed": 0,
-    "win_pct": 50,
-    "place_pct": 50
+    "win_pct": 33,
+    "place_pct": 33
   },
   "bank": {
     "start": 85.56,
-    "end": 87.51,
-    "next_stake": 0.88,
+    "end": 94.89,
+    "next_stake": 0.95,
     "season_start": 10.0,
-    "season_end": 87.51
+    "season_end": 94.89
   }
 }
