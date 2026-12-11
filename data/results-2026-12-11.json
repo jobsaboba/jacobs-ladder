@@ -1,15 +1,15 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T13:00:09+00:00",
+  "generated": "2026-12-11T14:00:23+00:00",
   "score": {
     "picks": 8,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 0,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 1,
     "void": 0,
-    "pending": 6,
+    "pending": 5,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -20,14 +20,14 @@
       "p14": "75.0%",
       "w": 0,
       "p": 0,
-      "u": 1,
-      "n": 1
+      "u": 2,
+      "n": 2
     }
   ],
   "stars": [
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -40,12 +40,19 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -74,13 +81,13 @@
       "trainer": "C E Longsdon",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
+      "sp": "11/2",
+      "sp_dec": 6.5,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "stake": 0.98,
-      "ret": null,
-      "bank_after": 97.61
+      "ret": 0.0,
+      "bank_after": 96.63
     },
     {
       "time": "14:00",
@@ -93,9 +100,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "17:00",
@@ -108,9 +115,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "18:30",
@@ -135,9 +142,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "19:15",
@@ -150,9 +157,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "20:00",
@@ -165,12 +172,16 @@
       "sp_dec": 2.375,
       "pos": 0,
       "res": "?",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     }
   ],
-  "strings": null,
+  "strings": {
+    "settled": 1,
+    "win_pct": "0%",
+    "place_pct": "0%"
+  },
   "outsiders": [
     {
       "time": "13:35",
@@ -180,14 +191,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
+      "sp": "33/1",
+      "sp_dec": 34.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Big City Roller",
       "stake": 0.98,
-      "ret": null,
-      "bank_after": 97.61
+      "ret": 0.0,
+      "bank_after": 95.65
     },
     {
       "time": "14:45",
@@ -202,9 +213,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Tradecraft",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "17:00",
@@ -219,9 +230,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Starsong",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "18:30",
@@ -236,9 +247,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mythical Isle",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "18:30",
@@ -253,9 +264,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mythical Isle",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "19:30",
@@ -270,9 +281,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Feel The Need",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "19:30",
@@ -315,9 +326,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     },
     {
       "time": "20:30",
@@ -332,21 +343,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.98,
+      "stake": 0.96,
       "ret": null,
-      "bank_after": 97.61
+      "bank_after": 95.65
     }
   ],
   "outsider_score": {
     "strings": 10,
-    "settled": 0,
+    "settled": 1,
     "won": 0,
     "placed": 0,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
-    "pending": 10,
-    "win_pct": null,
-    "place_pct": null
+    "pending": 9,
+    "win_pct": 0,
+    "place_pct": 0
   },
   "super6": [
     {
@@ -356,10 +367,10 @@
       "trainer": "J Candlish",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
+      "sp": "33/1",
+      "sp_dec": 34.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -415,12 +426,19 @@
       "score": 6
     }
   ],
-  "super6_score": null,
+  "super6_score": {
+    "listed": 5,
+    "settled": 1,
+    "won": 0,
+    "placed": 0,
+    "win_pct": 0,
+    "place_pct": 0
+  },
   "bank": {
     "start": 98.6,
-    "end": 97.61,
-    "next_stake": 0.98,
+    "end": 95.65,
+    "next_stake": 0.96,
     "season_start": 10.0,
-    "season_end": 97.61
+    "season_end": 95.65
   }
 }
