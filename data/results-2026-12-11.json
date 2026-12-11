@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T19:30:16+00:00",
+  "generated": "2026-12-11T20:00:13+00:00",
   "score": {
     "picks": 8,
     "settled": 6,
@@ -227,15 +227,15 @@
       "sp_dec": 2.375,
       "pos": 0,
       "res": "?",
-      "stake": 0.94,
+      "stake": 0.93,
       "ret": null,
-      "bank_after": 94.17
+      "bank_after": 93.23
     }
   ],
   "strings": {
-    "settled": 5,
+    "settled": 7,
     "win_pct": "0%",
-    "place_pct": "20%"
+    "place_pct": "29%"
   },
   "outsiders": [
     {
@@ -333,12 +333,12 @@
       "odds": "10/1",
       "sp": "10/1",
       "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Feel The Need",
       "stake": 0.94,
-      "ret": null,
-      "bank_after": 94.17
+      "ret": 0.0,
+      "bank_after": 93.23
     },
     {
       "time": "19:30",
@@ -348,10 +348,10 @@
       "string": "2nd",
       "stars": 3,
       "odds": "33/1",
-      "sp": "33/1",
-      "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Feel The Need"
     },
     {
@@ -381,9 +381,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.94,
+      "stake": 0.93,
       "ret": null,
-      "bank_after": 94.17
+      "bank_after": 93.23
     },
     {
       "time": "20:30",
@@ -398,21 +398,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.94,
+      "stake": 0.93,
       "ret": null,
-      "bank_after": 94.17
+      "bank_after": 93.23
     }
   ],
   "outsider_score": {
     "strings": 10,
-    "settled": 5,
+    "settled": 7,
     "won": 0,
-    "placed": 1,
-    "unplaced": 4,
+    "placed": 2,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 5,
+    "pending": 3,
     "win_pct": 0,
-    "place_pct": 20
+    "place_pct": 29
   },
   "super6": [
     {
@@ -463,8 +463,8 @@
       "odds": "10/1",
       "sp": "10/1",
       "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "PLACE",
       "score": 8
     },
     {
@@ -483,17 +483,17 @@
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
-    "placed": 1,
+    "placed": 2,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 50
   },
   "bank": {
     "start": 98.6,
-    "end": 94.17,
-    "next_stake": 0.94,
+    "end": 93.23,
+    "next_stake": 0.93,
     "season_start": 10.0,
-    "season_end": 94.17
+    "season_end": 93.23
   }
 }
