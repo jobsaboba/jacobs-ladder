@@ -1,17 +1,17 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T20:00:13+00:00",
+  "generated": "2026-12-11T20:30:12+00:00",
   "score": {
     "picks": 8,
-    "settled": 6,
-    "won": 1,
+    "settled": 7,
+    "won": 2,
     "placed": 2,
     "unplaced": 3,
     "nr": 1,
     "void": 0,
-    "pending": 1,
-    "win_pct": 17,
-    "place_pct": 50
+    "pending": 0,
+    "win_pct": 29,
+    "place_pct": 57
   },
   "trainers": [
     {
@@ -21,6 +21,15 @@
       "w": 0,
       "p": 0,
       "u": 2,
+      "n": 2
+    },
+    {
+      "name": "Michael Appleby",
+      "w14": "26.1%",
+      "p14": "60.9%",
+      "w": 1,
+      "p": 1,
+      "u": 0,
       "n": 2
     },
     {
@@ -40,18 +49,16 @@
       "p": 0,
       "u": 1,
       "n": 1
-    },
-    {
-      "name": "Michael Appleby",
-      "w14": "26.1%",
-      "p14": "60.9%",
-      "w": 0,
-      "p": 1,
-      "u": 0,
-      "n": 1
     }
   ],
   "stars": [
+    {
+      "stars": 5,
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "stars": 4,
       "n": 5,
@@ -68,6 +75,13 @@
     }
   ],
   "odds": [
+    {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "label": "2/1–5/1",
       "n": 2,
@@ -93,10 +107,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 4,
+      "w": 1,
+      "win_pct": "25%",
+      "place_pct": "25%"
     },
     {
       "label": "mid (9–12)",
@@ -223,19 +237,19 @@
       "trainer": "M Appleby",
       "stars": 5,
       "odds": "11/8",
-      "sp": "11/8",
-      "sp_dec": 2.375,
-      "pos": 0,
-      "res": "?",
+      "sp": "1/1",
+      "sp_dec": 2.0,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.93,
-      "ret": null,
-      "bank_after": 93.23
+      "ret": 2.0,
+      "bank_after": 94.3
     }
   ],
   "strings": {
-    "settled": 7,
+    "settled": 8,
     "win_pct": "0%",
-    "place_pct": "29%"
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -362,10 +376,10 @@
       "string": "2nd",
       "stars": 4,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 2,
+      "res": "UNPL",
       "lost_to": "stablemate Head For Freedom"
     },
     {
@@ -381,9 +395,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.93,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 93.23
+      "bank_after": 94.3
     },
     {
       "time": "20:30",
@@ -398,21 +412,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.93,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 93.23
+      "bank_after": 94.3
     }
   ],
   "outsider_score": {
     "strings": 10,
-    "settled": 7,
+    "settled": 8,
     "won": 0,
     "placed": 2,
-    "unplaced": 5,
+    "unplaced": 6,
     "nr": 0,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 29
+    "place_pct": 25
   },
   "super6": [
     {
@@ -491,9 +505,9 @@
   },
   "bank": {
     "start": 98.6,
-    "end": 93.23,
-    "next_stake": 0.93,
+    "end": 94.3,
+    "next_stake": 0.94,
     "season_start": 10.0,
-    "season_end": 93.23
+    "season_end": 94.3
   }
 }
