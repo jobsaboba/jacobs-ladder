@@ -1,17 +1,17 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T15:00:09+00:00",
+  "generated": "2026-12-11T17:30:11+00:00",
   "score": {
     "picks": 8,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "unplaced": 3,
     "nr": 1,
     "void": 0,
-    "pending": 4,
+    "pending": 3,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 25
   },
   "trainers": [
     {
@@ -31,15 +31,24 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Michael Appleby",
+      "w14": "26.1%",
+      "p14": "60.9%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 4,
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "33%"
     },
     {
       "stars": 3,
@@ -66,10 +75,10 @@
     },
     {
       "label": "10/1+",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "50%"
     }
   ],
   "fields": [
@@ -79,6 +88,13 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
+    },
+    {
+      "label": "mid (9–12)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
     }
   ],
   "picks": [
@@ -134,13 +150,13 @@
       "trainer": "M Appleby",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/1",
+      "sp_dec": 12.0,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.94,
-      "ret": null,
-      "bank_after": 93.74
+      "ret": 0.0,
+      "bank_after": 92.8
     },
     {
       "time": "18:30",
@@ -165,9 +181,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.94,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.74
+      "bank_after": 91.86
     },
     {
       "time": "19:15",
@@ -180,9 +196,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.94,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.74
+      "bank_after": 91.86
     },
     {
       "time": "20:00",
@@ -195,13 +211,13 @@
       "sp_dec": 2.375,
       "pos": 0,
       "res": "?",
-      "stake": 0.94,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.74
+      "bank_after": 91.86
     }
   ],
   "strings": {
-    "settled": 2,
+    "settled": 3,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -248,14 +264,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "25/1",
+      "sp_dec": 26.0,
+      "pos": 12,
+      "res": "UNPL",
       "lost_to": "Starsong",
       "stake": 0.94,
-      "ret": null,
-      "bank_after": 93.74
+      "ret": 0.0,
+      "bank_after": 91.86
     },
     {
       "time": "18:30",
@@ -270,9 +286,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mythical Isle",
-      "stake": 0.94,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.74
+      "bank_after": 91.86
     },
     {
       "time": "18:30",
@@ -287,9 +303,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mythical Isle",
-      "stake": 0.94,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.74
+      "bank_after": 91.86
     },
     {
       "time": "19:30",
@@ -304,9 +320,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Feel The Need",
-      "stake": 0.94,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.74
+      "bank_after": 91.86
     },
     {
       "time": "19:30",
@@ -349,9 +365,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.94,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.74
+      "bank_after": 91.86
     },
     {
       "time": "20:30",
@@ -366,19 +382,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.94,
+      "stake": 0.92,
       "ret": null,
-      "bank_after": 93.74
+      "bank_after": 91.86
     }
   ],
   "outsider_score": {
     "strings": 10,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 0,
-    "unplaced": 2,
+    "unplaced": 3,
     "nr": 0,
-    "pending": 8,
+    "pending": 7,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -459,9 +475,9 @@
   },
   "bank": {
     "start": 98.6,
-    "end": 93.74,
-    "next_stake": 0.94,
+    "end": 91.86,
+    "next_stake": 0.92,
     "season_start": 10.0,
-    "season_end": 93.74
+    "season_end": 91.86
   }
 }
