@@ -1,15 +1,15 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T14:00:23+00:00",
+  "generated": "2026-12-11T14:30:11+00:00",
   "score": {
     "picks": 8,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 0,
-    "unplaced": 2,
+    "unplaced": 3,
     "nr": 1,
     "void": 0,
-    "pending": 5,
+    "pending": 4,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -22,12 +22,28 @@
       "p": 0,
       "u": 2,
       "n": 2
+    },
+    {
+      "name": "James Moffatt",
+      "w14": "50.0%",
+      "p14": "50.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 4,
       "n": 2,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
+    {
+      "stars": 3,
+      "n": 1,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -47,12 +63,19 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
+    },
+    {
+      "label": "10/1+",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -96,13 +119,13 @@
       "trainer": "James Moffatt",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "16/1",
+      "sp_dec": 17.0,
+      "pos": 6,
+      "res": "UNPL",
       "stake": 0.96,
-      "ret": null,
-      "bank_after": 95.65
+      "ret": 0.0,
+      "bank_after": 94.69
     },
     {
       "time": "17:00",
@@ -115,9 +138,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "18:30",
@@ -142,9 +165,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "19:15",
@@ -157,9 +180,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "20:00",
@@ -172,9 +195,9 @@
       "sp_dec": 2.375,
       "pos": 0,
       "res": "?",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     }
   ],
   "strings": {
@@ -213,9 +236,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Tradecraft",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "17:00",
@@ -230,9 +253,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Starsong",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "18:30",
@@ -247,9 +270,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mythical Isle",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "18:30",
@@ -264,9 +287,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mythical Isle",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "19:30",
@@ -281,9 +304,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Feel The Need",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "19:30",
@@ -326,9 +349,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     },
     {
       "time": "20:30",
@@ -343,9 +366,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.96,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 95.65
+      "bank_after": 94.69
     }
   ],
   "outsider_score": {
@@ -436,9 +459,9 @@
   },
   "bank": {
     "start": 98.6,
-    "end": 95.65,
-    "next_stake": 0.96,
+    "end": 94.69,
+    "next_stake": 0.95,
     "season_start": 10.0,
-    "season_end": 95.65
+    "season_end": 94.69
   }
 }
