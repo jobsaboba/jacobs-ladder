@@ -1,17 +1,17 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T17:30:11+00:00",
+  "generated": "2026-12-11T19:00:12+00:00",
   "score": {
     "picks": 8,
-    "settled": 4,
-    "won": 0,
+    "settled": 5,
+    "won": 1,
     "placed": 1,
     "unplaced": 3,
     "nr": 1,
     "void": 0,
-    "pending": 3,
-    "win_pct": 0,
-    "place_pct": 25
+    "pending": 2,
+    "win_pct": 20,
+    "place_pct": 40
   },
   "trainers": [
     {
@@ -40,15 +40,24 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Joseph Patrick O'Brien",
+      "w14": "14.8%",
+      "p14": "44.4%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 4,
-      "n": 3,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "33%"
+      "n": 4,
+      "w": 1,
+      "win_pct": "25%",
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -68,10 +77,10 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "label": "10/1+",
@@ -94,6 +103,13 @@
       "n": 1,
       "w": 0,
       "win_pct": "0%",
+      "place_pct": "100%"
+    },
+    {
+      "label": "big (13+)",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
       "place_pct": "100%"
     }
   ],
@@ -179,11 +195,11 @@
       "odds": "5/1",
       "sp": "5/1",
       "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.92,
-      "ret": null,
-      "bank_after": 91.86
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.9,
+      "ret": 6.0,
+      "bank_after": 95.12
     },
     {
       "time": "19:15",
@@ -196,9 +212,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.92,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 91.86
+      "bank_after": 95.12
     },
     {
       "time": "20:00",
@@ -211,15 +227,15 @@
       "sp_dec": 2.375,
       "pos": 0,
       "res": "?",
-      "stake": 0.92,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 91.86
+      "bank_after": 95.12
     }
   ],
   "strings": {
-    "settled": 3,
+    "settled": 5,
     "win_pct": "0%",
-    "place_pct": "0%"
+    "place_pct": "20%"
   },
   "outsiders": [
     {
@@ -281,14 +297,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Mythical Isle",
       "stake": 0.92,
-      "ret": null,
-      "bank_after": 91.86
+      "ret": 0.0,
+      "bank_after": 90.94
     },
     {
       "time": "18:30",
@@ -300,12 +316,12 @@
       "odds": "12/1",
       "sp": "12/1",
       "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 8,
+      "res": "UNPL",
       "lost_to": "Mythical Isle",
       "stake": 0.92,
-      "ret": null,
-      "bank_after": 91.86
+      "ret": 0.0,
+      "bank_after": 90.02
     },
     {
       "time": "19:30",
@@ -320,9 +336,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Feel The Need",
-      "stake": 0.92,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 91.86
+      "bank_after": 95.12
     },
     {
       "time": "19:30",
@@ -365,9 +381,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.92,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 91.86
+      "bank_after": 95.12
     },
     {
       "time": "20:30",
@@ -382,21 +398,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beatrice Briannie",
-      "stake": 0.92,
+      "stake": 0.95,
       "ret": null,
-      "bank_after": 91.86
+      "bank_after": 95.12
     }
   ],
   "outsider_score": {
     "strings": 10,
-    "settled": 3,
+    "settled": 5,
     "won": 0,
-    "placed": 0,
-    "unplaced": 3,
+    "placed": 1,
+    "unplaced": 4,
     "nr": 0,
-    "pending": 7,
+    "pending": 5,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 20
   },
   "super6": [
     {
@@ -432,10 +448,10 @@
       "trainer": "S Dixon",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 3,
+      "res": "PLACE",
       "score": 6
     },
     {
@@ -467,17 +483,17 @@
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 33
   },
   "bank": {
     "start": 98.6,
-    "end": 91.86,
-    "next_stake": 0.92,
+    "end": 95.12,
+    "next_stake": 0.95,
     "season_start": 10.0,
-    "season_end": 91.86
+    "season_end": 95.12
   }
 }
