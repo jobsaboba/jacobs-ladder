@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T20:30:12+00:00",
+  "generated": "2026-12-11T21:00:11+00:00",
   "score": {
     "picks": 8,
     "settled": 7,
@@ -247,9 +247,9 @@
     }
   ],
   "strings": {
-    "settled": 8,
-    "win_pct": "0%",
-    "place_pct": "25%"
+    "settled": 10,
+    "win_pct": "10%",
+    "place_pct": "30%"
   },
   "outsiders": [
     {
@@ -390,14 +390,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "33/1",
+      "sp_dec": 34.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Beatrice Briannie",
       "stake": 0.94,
-      "ret": null,
-      "bank_after": 94.3
+      "ret": 0.0,
+      "bank_after": 93.36
     },
     {
       "time": "20:30",
@@ -407,26 +407,26 @@
       "string": "1st",
       "stars": 2,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Beatrice Briannie",
       "stake": 0.94,
-      "ret": null,
-      "bank_after": 94.3
+      "ret": 5.0,
+      "bank_after": 97.42
     }
   ],
   "outsider_score": {
     "strings": 10,
-    "settled": 8,
-    "won": 0,
+    "settled": 10,
+    "won": 1,
     "placed": 2,
-    "unplaced": 6,
+    "unplaced": 7,
     "nr": 0,
-    "pending": 2,
-    "win_pct": 0,
-    "place_pct": 25
+    "pending": 0,
+    "win_pct": 10,
+    "place_pct": 30
   },
   "super6": [
     {
@@ -488,26 +488,26 @@
       "trainer": "M Appleby",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "33/1",
+      "sp_dec": 34.0,
+      "pos": 10,
+      "res": "UNPL",
       "score": 6
     }
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 2,
     "win_pct": 0,
-    "place_pct": 50
+    "place_pct": 40
   },
   "bank": {
     "start": 98.6,
-    "end": 94.3,
-    "next_stake": 0.94,
+    "end": 97.42,
+    "next_stake": 0.97,
     "season_start": 10.0,
-    "season_end": 94.3
+    "season_end": 97.42
   }
 }
