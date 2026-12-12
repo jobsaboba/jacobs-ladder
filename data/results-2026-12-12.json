@@ -1,17 +1,17 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T18:30:42+00:00",
+  "generated": "2026-12-12T19:00:28+00:00",
   "score": {
     "picks": 17,
-    "settled": 10,
+    "settled": 11,
     "won": 2,
     "placed": 2,
-    "unplaced": 6,
+    "unplaced": 7,
     "nr": 0,
     "void": 5,
-    "pending": 2,
-    "win_pct": 20,
-    "place_pct": 40
+    "pending": 1,
+    "win_pct": 18,
+    "place_pct": 36
   },
   "trainers": [
     {
@@ -67,6 +67,15 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Ed Bethell",
+      "w14": "42.9%",
+      "p14": "85.7%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -86,10 +95,10 @@
     },
     {
       "stars": 3,
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "25%"
     }
   ],
   "odds": [
@@ -116,7 +125,7 @@
     },
     {
       "label": "10/1+",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -132,7 +141,7 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -363,13 +372,13 @@
       "trainer": "E Bethell",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "20/1",
+      "sp_dec": 21.0,
+      "pos": 9,
+      "res": "UNPL",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.03
+      "ret": 0.0,
+      "bank_after": 79.23
     },
     {
       "time": "19:15",
@@ -382,9 +391,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.03
+      "bank_after": 79.23
     }
   ],
   "strings": {
@@ -859,9 +868,9 @@
   },
   "bank": {
     "start": 97.42,
-    "end": 80.03,
-    "next_stake": 0.8,
+    "end": 79.23,
+    "next_stake": 0.79,
     "season_start": 10.0,
-    "season_end": 80.03
+    "season_end": 79.23
   }
 }
