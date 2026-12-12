@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T13:00:19+00:00",
+  "generated": "2026-12-12T13:30:20+00:00",
   "score": {
     "picks": 17,
     "settled": 1,
@@ -98,13 +98,13 @@
       "trainer": "C Gordon",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
+      "sp": "3/1",
+      "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "13:30",
@@ -129,9 +129,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "14:25",
@@ -144,9 +144,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "14:40",
@@ -183,9 +183,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "17:00",
@@ -198,9 +198,9 @@
       "sp_dec": 1.1666666666666667,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "17:15",
@@ -213,9 +213,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "17:30",
@@ -228,9 +228,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "17:45",
@@ -243,9 +243,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "18:00",
@@ -258,9 +258,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "18:30",
@@ -273,9 +273,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "19:15",
@@ -288,13 +288,13 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     }
   ],
   "strings": {
-    "settled": 3,
+    "settled": 4,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -371,12 +371,12 @@
       "odds": "50/1",
       "sp": "100/1",
       "sp_dec": 101.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "The Drunken Sailor",
       "stake": 0.95,
-      "ret": null,
-      "bank_after": 94.53
+      "ret": 0.0,
+      "bank_after": 93.58
     },
     {
       "time": "12:57",
@@ -414,14 +414,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
+      "sp": "28/1",
+      "sp_dec": 29.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Moon Monarch",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "13:30",
@@ -450,9 +450,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Swindon Village",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "14:40",
@@ -481,9 +481,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Risk It All",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "15:10",
@@ -498,9 +498,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Seventy",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "15:45",
@@ -529,9 +529,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Hot Moonstone",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "16:00",
@@ -546,9 +546,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Made All",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "16:00",
@@ -561,11 +561,8 @@
       "sp": "66/1",
       "sp_dec": 67.0,
       "pos": 0,
-      "res": "?",
-      "lost_to": "Made All",
-      "stake": 0.95,
-      "ret": null,
-      "bank_after": 94.53
+      "res": "NR",
+      "lost_to": "Made All"
     },
     {
       "time": "16:15",
@@ -580,9 +577,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Peacock's Way",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "16:45",
@@ -597,9 +594,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Harewood",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "16:45",
@@ -614,9 +611,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Harewood",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "16:45",
@@ -645,9 +642,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cooramook",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     },
     {
       "time": "18:00",
@@ -662,19 +659,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Yehudi",
-      "stake": 0.95,
+      "stake": 0.94,
       "ret": null,
-      "bank_after": 94.53
+      "bank_after": 93.58
     }
   ],
   "outsider_score": {
     "strings": 23,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
     "placed": 0,
-    "unplaced": 3,
-    "nr": 1,
-    "pending": 19,
+    "unplaced": 4,
+    "nr": 2,
+    "pending": 17,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -768,9 +765,9 @@
   },
   "bank": {
     "start": 97.42,
-    "end": 94.53,
-    "next_stake": 0.95,
+    "end": 93.58,
+    "next_stake": 0.94,
     "season_start": 10.0,
-    "season_end": 94.53
+    "season_end": 93.58
   }
 }
