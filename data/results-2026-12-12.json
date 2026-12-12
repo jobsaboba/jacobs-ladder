@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T15:30:21+00:00",
+  "generated": "2026-12-12T16:00:38+00:00",
   "score": {
     "picks": 17,
     "settled": 4,
@@ -245,9 +245,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "17:00",
@@ -260,9 +260,9 @@
       "sp_dec": 1.1666666666666667,
       "pos": 0,
       "res": "?",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "17:15",
@@ -275,9 +275,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "17:30",
@@ -290,9 +290,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "17:45",
@@ -305,9 +305,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "18:00",
@@ -320,9 +320,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "18:30",
@@ -335,9 +335,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "19:15",
@@ -350,13 +350,13 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     }
   ],
   "strings": {
-    "settled": 8,
+    "settled": 9,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -586,14 +586,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "66/1",
+      "sp_dec": 67.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Hot Moonstone",
       "stake": 0.9,
-      "ret": null,
-      "bank_after": 90.1
+      "ret": 0.0,
+      "bank_after": 89.2
     },
     {
       "time": "16:00",
@@ -608,9 +608,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Made All",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "16:00",
@@ -639,9 +639,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Peacock's Way",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "16:45",
@@ -656,9 +656,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Harewood",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "16:45",
@@ -673,9 +673,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Harewood",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "16:45",
@@ -704,9 +704,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cooramook",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     },
     {
       "time": "18:00",
@@ -721,19 +721,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Yehudi",
-      "stake": 0.9,
+      "stake": 0.89,
       "ret": null,
-      "bank_after": 90.1
+      "bank_after": 89.2
     }
   ],
   "outsider_score": {
     "strings": 23,
-    "settled": 8,
+    "settled": 9,
     "won": 0,
     "placed": 0,
-    "unplaced": 8,
+    "unplaced": 9,
     "nr": 2,
-    "pending": 13,
+    "pending": 12,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -827,9 +827,9 @@
   },
   "bank": {
     "start": 97.42,
-    "end": 90.1,
-    "next_stake": 0.9,
+    "end": 89.2,
+    "next_stake": 0.89,
     "season_start": 10.0,
-    "season_end": 90.1
+    "season_end": 89.2
   }
 }
