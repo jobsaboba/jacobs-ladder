@@ -1,15 +1,15 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T13:00:09+00:00",
+  "generated": "2026-12-13T13:30:08+00:00",
   "score": {
     "picks": 5,
-    "settled": 1,
-    "won": 1,
+    "settled": 2,
+    "won": 2,
     "placed": 0,
     "unplaced": 0,
     "nr": 0,
     "void": 0,
-    "pending": 4,
+    "pending": 3,
     "win_pct": 100,
     "place_pct": 100
   },
@@ -18,13 +18,20 @@
       "name": "Jamie Snowden",
       "w14": "27.8%",
       "p14": "88.9%",
-      "w": 1,
+      "w": 2,
       "p": 0,
       "u": 0,
-      "n": 1
+      "n": 2
     }
   ],
   "stars": [
+    {
+      "stars": 5,
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "stars": 4,
       "n": 1,
@@ -34,6 +41,13 @@
     }
   ],
   "odds": [
+    {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "label": "2/1–5/1",
       "n": 1,
@@ -45,6 +59,13 @@
   "fields": [
     {
       "label": "small (≤8)",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
+    {
+      "label": "mid (9–12)",
       "n": 1,
       "w": 1,
       "win_pct": "100%",
@@ -76,11 +97,11 @@
       "odds": "13/8",
       "sp": "4/9",
       "sp_dec": 1.4444444444444444,
-      "pos": 0,
-      "res": "?",
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 84.05
+      "ret": 1.44,
+      "bank_after": 84.65
     },
     {
       "time": "13:25",
@@ -89,13 +110,13 @@
       "trainer": "Jamie Snowden",
       "stars": 5,
       "odds": "4/7",
-      "sp": "4/7",
-      "sp_dec": 1.5714285714285714,
+      "sp": "8/11",
+      "sp_dec": 1.7272727272727273,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "13:33",
@@ -108,9 +129,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "15:01",
@@ -123,15 +144,15 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     }
   ],
   "strings": {
-    "settled": 1,
+    "settled": 5,
     "win_pct": "0%",
-    "place_pct": "0%"
+    "place_pct": "20%"
   },
   "outsiders": [
     {
@@ -161,12 +182,12 @@
       "odds": "8/1",
       "sp": "8/1",
       "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "County Prospect",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 84.05
+      "ret": 0.0,
+      "bank_after": 83.81
     },
     {
       "time": "13:18",
@@ -176,14 +197,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "50/1",
+      "sp_dec": 51.0,
+      "pos": 11,
+      "res": "UNPL",
       "lost_to": "Island Getaway",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 84.05
+      "ret": 0.0,
+      "bank_after": 82.97
     },
     {
       "time": "13:18",
@@ -193,14 +214,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "150/1",
+      "sp_dec": 151.0,
+      "pos": 8,
+      "res": "UNPL",
       "lost_to": "Island Getaway",
       "stake": 0.84,
-      "ret": null,
-      "bank_after": 84.05
+      "ret": 0.0,
+      "bank_after": 82.13
     },
     {
       "time": "13:18",
@@ -210,10 +231,10 @@
       "string": "2nd",
       "stars": 1,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "250/1",
+      "sp_dec": 251.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Island Getaway"
     },
     {
@@ -224,14 +245,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "33/1",
+      "sp_dec": 34.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Sapphos Word",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "13:33",
@@ -260,9 +281,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alba Crus",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "14:08",
@@ -277,9 +298,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Dusky Days",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "14:08",
@@ -294,9 +315,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Dusky Days",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "14:26",
@@ -311,9 +332,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Poet Laureate",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "14:43",
@@ -328,9 +349,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Jet Light",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "15:18",
@@ -345,9 +366,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coulter's Candy",
-      "stake": 0.84,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.05
+      "bank_after": 82.13
     },
     {
       "time": "15:18",
@@ -366,14 +387,14 @@
   ],
   "outsider_score": {
     "strings": 14,
-    "settled": 1,
+    "settled": 5,
     "won": 0,
-    "placed": 0,
-    "unplaced": 1,
+    "placed": 1,
+    "unplaced": 4,
     "nr": 0,
-    "pending": 13,
+    "pending": 9,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 20
   },
   "super6": [
     {
@@ -398,8 +419,8 @@
       "odds": "8/1",
       "sp": "8/1",
       "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "PLACE",
       "score": 6
     },
     {
@@ -444,17 +465,17 @@
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 50
   },
   "bank": {
     "start": 82.44,
-    "end": 84.05,
-    "next_stake": 0.84,
+    "end": 82.13,
+    "next_stake": 0.82,
     "season_start": 10.0,
-    "season_end": 84.05
+    "season_end": 82.13
   }
 }
