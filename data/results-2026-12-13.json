@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T14:30:08+00:00",
+  "generated": "2026-12-13T15:00:09+00:00",
   "score": {
     "picks": 5,
     "settled": 4,
@@ -167,15 +167,15 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.88,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.79
+      "bank_after": 86.04
     }
   ],
   "strings": {
-    "settled": 10,
-    "win_pct": "10%",
-    "place_pct": "30%"
+    "settled": 12,
+    "win_pct": "8%",
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -352,12 +352,12 @@
       "odds": "12/1",
       "sp": "7/2",
       "sp_dec": 4.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "UNPL",
       "lost_to": "Poet Laureate",
       "stake": 0.88,
-      "ret": null,
-      "bank_after": 87.79
+      "ret": 0.0,
+      "bank_after": 86.91
     },
     {
       "time": "14:43",
@@ -367,14 +367,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/1",
+      "sp_dec": 8.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Jet Light",
-      "stake": 0.88,
-      "ret": null,
-      "bank_after": 87.79
+      "stake": 0.87,
+      "ret": 0.0,
+      "bank_after": 86.04
     },
     {
       "time": "15:18",
@@ -389,9 +389,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coulter's Candy",
-      "stake": 0.88,
+      "stake": 0.86,
       "ret": null,
-      "bank_after": 87.79
+      "bank_after": 86.04
     },
     {
       "time": "15:18",
@@ -410,14 +410,14 @@
   ],
   "outsider_score": {
     "strings": 14,
-    "settled": 10,
+    "settled": 12,
     "won": 1,
-    "placed": 2,
-    "unplaced": 7,
+    "placed": 3,
+    "unplaced": 8,
     "nr": 0,
-    "pending": 4,
-    "win_pct": 10,
-    "place_pct": 30
+    "pending": 2,
+    "win_pct": 8,
+    "place_pct": 33
   },
   "super6": [
     {
@@ -468,8 +468,8 @@
       "odds": "12/1",
       "sp": "7/2",
       "sp_dec": 4.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "UNPL",
       "score": 13
     },
     {
@@ -488,17 +488,17 @@
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 25
   },
   "bank": {
     "start": 82.44,
-    "end": 87.79,
-    "next_stake": 0.88,
+    "end": 86.04,
+    "next_stake": 0.86,
     "season_start": 10.0,
-    "season_end": 87.79
+    "season_end": 86.04
   }
 }
