@@ -1,34 +1,43 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T13:30:08+00:00",
+  "generated": "2026-12-13T14:00:09+00:00",
   "score": {
     "picks": 5,
-    "settled": 2,
-    "won": 2,
+    "settled": 4,
+    "won": 3,
     "placed": 0,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 3,
-    "win_pct": 100,
-    "place_pct": 100
+    "pending": 1,
+    "win_pct": 75,
+    "place_pct": 75
   },
   "trainers": [
     {
       "name": "Jamie Snowden",
       "w14": "27.8%",
       "p14": "88.9%",
-      "w": 2,
+      "w": 3,
       "p": 0,
       "u": 0,
-      "n": 2
+      "n": 3
+    },
+    {
+      "name": "James Moffatt",
+      "w14": "42.9%",
+      "p14": "42.9%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
     },
@@ -38,13 +47,20 @@
       "w": 1,
       "win_pct": "100%",
       "place_pct": "100%"
+    },
+    {
+      "stars": 3,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
     },
@@ -54,15 +70,22 @@
       "w": 1,
       "win_pct": "100%",
       "place_pct": "100%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 1,
-      "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
+      "place_pct": "67%"
     },
     {
       "label": "mid (9–12)",
@@ -112,11 +135,11 @@
       "odds": "4/7",
       "sp": "8/11",
       "sp_dec": 1.7272727272727273,
-      "pos": 0,
-      "res": "?",
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.13
+      "ret": 1.73,
+      "bank_after": 83.04
     },
     {
       "time": "13:33",
@@ -125,13 +148,13 @@
       "trainer": "James Moffatt",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 3,
+      "res": "UNPL",
       "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.13
+      "ret": 0.0,
+      "bank_after": 81.4
     },
     {
       "time": "15:01",
@@ -144,15 +167,15 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.13
+      "bank_after": 81.4
     }
   ],
   "strings": {
-    "settled": 5,
+    "settled": 7,
     "win_pct": "0%",
-    "place_pct": "20%"
+    "place_pct": "14%"
   },
   "outsiders": [
     {
@@ -247,12 +270,12 @@
       "odds": "14/1",
       "sp": "33/1",
       "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Sapphos Word",
       "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.13
+      "ret": 0.0,
+      "bank_after": 82.22
     },
     {
       "time": "13:33",
@@ -262,10 +285,10 @@
       "string": "2nd",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "stablemate Great Pepper"
     },
     {
@@ -276,14 +299,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "8/1",
+      "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Alba Crus",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.13
+      "bank_after": 81.4
     },
     {
       "time": "14:08",
@@ -298,9 +321,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Dusky Days",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.13
+      "bank_after": 81.4
     },
     {
       "time": "14:08",
@@ -315,9 +338,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Dusky Days",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.13
+      "bank_after": 81.4
     },
     {
       "time": "14:26",
@@ -332,9 +355,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Poet Laureate",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.13
+      "bank_after": 81.4
     },
     {
       "time": "14:43",
@@ -349,9 +372,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Jet Light",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.13
+      "bank_after": 81.4
     },
     {
       "time": "15:18",
@@ -366,9 +389,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Coulter's Candy",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 82.13
+      "bank_after": 81.4
     },
     {
       "time": "15:18",
@@ -387,14 +410,14 @@
   ],
   "outsider_score": {
     "strings": 14,
-    "settled": 5,
+    "settled": 7,
     "won": 0,
     "placed": 1,
-    "unplaced": 4,
+    "unplaced": 6,
     "nr": 0,
-    "pending": 9,
+    "pending": 7,
     "win_pct": 0,
-    "place_pct": 20
+    "place_pct": 14
   },
   "super6": [
     {
@@ -473,9 +496,9 @@
   },
   "bank": {
     "start": 82.44,
-    "end": 82.13,
-    "next_stake": 0.82,
+    "end": 81.4,
+    "next_stake": 0.81,
     "season_start": 10.0,
-    "season_end": 82.13
+    "season_end": 81.4
   }
 }
