@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T15:30:21+00:00",
+  "generated": "2026-12-14T16:00:17+00:00",
   "score": {
     "picks": 18,
     "settled": 13,
@@ -381,7 +381,7 @@
       "res": "?",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     },
     {
       "time": "17:00",
@@ -396,7 +396,7 @@
       "res": "?",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     },
     {
       "time": "17:30",
@@ -411,7 +411,7 @@
       "res": "?",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     },
     {
       "time": "19:00",
@@ -426,7 +426,7 @@
       "res": "?",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     },
     {
       "time": "20:30",
@@ -441,13 +441,13 @@
       "res": "?",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     }
   ],
   "strings": {
-    "settled": 8,
+    "settled": 9,
     "win_pct": "0%",
-    "place_pct": "25%"
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -591,14 +591,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/3",
+      "sp_dec": 4.333333333333334,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Crystal Bee",
       "stake": 0.78,
-      "ret": null,
-      "bank_after": 78.38
+      "ret": 0.0,
+      "bank_after": 77.6
     },
     {
       "time": "16:30",
@@ -615,7 +615,7 @@
       "lost_to": "Moonlight Mirage",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     },
     {
       "time": "18:30",
@@ -632,7 +632,7 @@
       "lost_to": "King Of Chaos",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     },
     {
       "time": "18:30",
@@ -649,7 +649,7 @@
       "lost_to": "King Of Chaos",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     },
     {
       "time": "20:30",
@@ -666,19 +666,19 @@
       "lost_to": "Fleurman",
       "stake": 0.78,
       "ret": null,
-      "bank_after": 78.38
+      "bank_after": 77.6
     }
   ],
   "outsider_score": {
     "strings": 13,
-    "settled": 8,
+    "settled": 9,
     "won": 0,
-    "placed": 2,
+    "placed": 3,
     "unplaced": 6,
     "nr": 0,
-    "pending": 5,
+    "pending": 4,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 33
   },
   "super6": [
     {
@@ -770,9 +770,9 @@
   },
   "bank": {
     "start": 84.33,
-    "end": 78.38,
+    "end": 77.6,
     "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 78.38
+    "season_end": 77.6
   }
 }
