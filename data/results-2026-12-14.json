@@ -1,17 +1,17 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T19:30:18+00:00",
+  "generated": "2026-12-14T21:00:17+00:00",
   "score": {
     "picks": 18,
-    "settled": 17,
-    "won": 2,
+    "settled": 18,
+    "won": 3,
     "placed": 4,
     "unplaced": 11,
     "nr": 0,
     "void": 0,
-    "pending": 1,
-    "win_pct": 12,
-    "place_pct": 35
+    "pending": 0,
+    "win_pct": 17,
+    "place_pct": 39
   },
   "trainers": [
     {
@@ -112,6 +112,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Patrick Morris",
+      "w14": "23.8%",
+      "p14": "71.4%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -131,10 +140,10 @@
     },
     {
       "stars": 3,
-      "n": 9,
-      "w": 1,
-      "win_pct": "11%",
-      "place_pct": "11%"
+      "n": 10,
+      "w": 2,
+      "win_pct": "20%",
+      "place_pct": "20%"
     }
   ],
   "odds": [
@@ -161,10 +170,10 @@
     },
     {
       "label": "10/1+",
-      "n": 5,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 6,
+      "w": 1,
+      "win_pct": "17%",
+      "place_pct": "17%"
     }
   ],
   "fields": [
@@ -177,10 +186,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 5,
-      "w": 1,
-      "win_pct": "20%",
-      "place_pct": "20%"
+      "n": 6,
+      "w": 2,
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "label": "big (13+)",
@@ -453,19 +462,19 @@
       "trainer": "P Morris",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/1",
+      "sp_dec": 11.0,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.72,
-      "ret": null,
-      "bank_after": 72.3
+      "ret": 11.0,
+      "bank_after": 82.58
     }
   ],
   "strings": {
-    "settled": 12,
+    "settled": 13,
     "win_pct": "0%",
-    "place_pct": "33%"
+    "place_pct": "31%"
   },
   "outsiders": [
     {
@@ -677,26 +686,26 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/1",
+      "sp_dec": 8.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Fleurman",
       "stake": 0.72,
-      "ret": null,
-      "bank_after": 72.3
+      "ret": 0.0,
+      "bank_after": 81.86
     }
   ],
   "outsider_score": {
     "strings": 13,
-    "settled": 12,
+    "settled": 13,
     "won": 0,
     "placed": 4,
-    "unplaced": 8,
+    "unplaced": 9,
     "nr": 0,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 31
   },
   "super6": [
     {
@@ -771,26 +780,26 @@
       "trainer": "D M Loughnane",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/1",
+      "sp_dec": 8.0,
+      "pos": 4,
+      "res": "UNPL",
       "score": 4
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
     "placed": 2,
     "win_pct": 0,
-    "place_pct": 40
+    "place_pct": 33
   },
   "bank": {
     "start": 84.33,
-    "end": 72.3,
-    "next_stake": 0.72,
+    "end": 81.86,
+    "next_stake": 0.82,
     "season_start": 10.0,
-    "season_end": 72.3
+    "season_end": 81.86
   }
 }
