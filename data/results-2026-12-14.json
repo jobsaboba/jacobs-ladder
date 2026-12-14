@@ -1,17 +1,17 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T17:30:16+00:00",
+  "generated": "2026-12-14T18:00:17+00:00",
   "score": {
     "picks": 18,
-    "settled": 15,
+    "settled": 16,
     "won": 2,
-    "placed": 3,
+    "placed": 4,
     "unplaced": 10,
     "nr": 0,
     "void": 0,
-    "pending": 3,
-    "win_pct": 13,
-    "place_pct": 33
+    "pending": 2,
+    "win_pct": 12,
+    "place_pct": 38
   },
   "trainers": [
     {
@@ -22,6 +22,15 @@
       "p": 0,
       "u": 1,
       "n": 3
+    },
+    {
+      "name": "Andrew Balding",
+      "w14": "23.1%",
+      "p14": "64.1%",
+      "w": 0,
+      "p": 1,
+      "u": 1,
+      "n": 2
     },
     {
       "name": "Chris Gordon",
@@ -54,15 +63,6 @@
       "name": "William Haggas",
       "w14": "42.9%",
       "p14": "78.6%",
-      "w": 0,
-      "p": 0,
-      "u": 1,
-      "n": 1
-    },
-    {
-      "name": "Andrew Balding",
-      "w14": "23.1%",
-      "p14": "64.1%",
       "w": 0,
       "p": 0,
       "u": 1,
@@ -124,10 +124,10 @@
     },
     {
       "stars": 4,
-      "n": 5,
+      "n": 6,
       "w": 1,
-      "win_pct": "20%",
-      "place_pct": "40%"
+      "win_pct": "17%",
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -147,10 +147,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 5,
+      "n": 6,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "40%"
+      "place_pct": "50%"
     },
     {
       "label": "5/1–10/1",
@@ -170,10 +170,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 8,
+      "n": 9,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "25%"
+      "place_pct": "33%"
     },
     {
       "label": "mid (9–12)",
@@ -423,13 +423,13 @@
       "trainer": "A M Balding",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 3,
+      "res": "PLACE",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.28
+      "ret": 0.0,
+      "bank_after": 74.53
     },
     {
       "time": "19:00",
@@ -444,7 +444,7 @@
       "res": "?",
       "stake": 0.75,
       "ret": null,
-      "bank_after": 75.28
+      "bank_after": 74.53
     },
     {
       "time": "20:30",
@@ -459,7 +459,7 @@
       "res": "?",
       "stake": 0.75,
       "ret": null,
-      "bank_after": 75.28
+      "bank_after": 74.53
     }
   ],
   "strings": {
@@ -650,7 +650,7 @@
       "lost_to": "King Of Chaos",
       "stake": 0.75,
       "ret": null,
-      "bank_after": 75.28
+      "bank_after": 74.53
     },
     {
       "time": "18:30",
@@ -667,7 +667,7 @@
       "lost_to": "King Of Chaos",
       "stake": 0.75,
       "ret": null,
-      "bank_after": 75.28
+      "bank_after": 74.53
     },
     {
       "time": "20:30",
@@ -684,7 +684,7 @@
       "lost_to": "Fleurman",
       "stake": 0.75,
       "ret": null,
-      "bank_after": 75.28
+      "bank_after": 74.53
     }
   ],
   "outsider_score": {
@@ -788,9 +788,9 @@
   },
   "bank": {
     "start": 84.33,
-    "end": 75.28,
+    "end": 74.53,
     "next_stake": 0.75,
     "season_start": 10.0,
-    "season_end": 75.28
+    "season_end": 74.53
   }
 }
