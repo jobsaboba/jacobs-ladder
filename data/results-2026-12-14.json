@@ -1,17 +1,17 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T14:30:17+00:00",
+  "generated": "2026-12-14T15:00:17+00:00",
   "score": {
     "picks": 18,
-    "settled": 9,
+    "settled": 12,
     "won": 2,
-    "placed": 2,
-    "unplaced": 5,
+    "placed": 3,
+    "unplaced": 7,
     "nr": 0,
     "void": 0,
-    "pending": 9,
-    "win_pct": 22,
-    "place_pct": 44
+    "pending": 6,
+    "win_pct": 17,
+    "place_pct": 42
   },
   "trainers": [
     {
@@ -67,29 +67,56 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Nick Gifford",
+      "w14": "30.0%",
+      "p14": "60.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
+    },
+    {
+      "name": "Charlie Johnston",
+      "w14": "18.8%",
+      "p14": "50.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
+    },
+    {
+      "name": "Joseph Patrick O'Brien",
+      "w14": "20.8%",
+      "p14": "54.2%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
     },
     {
       "stars": 4,
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "67%"
+      "win_pct": "25%",
+      "place_pct": "50%"
     },
     {
       "stars": 3,
-      "n": 5,
+      "n": 6,
       "w": 1,
-      "win_pct": "20%",
-      "place_pct": "20%"
+      "win_pct": "17%",
+      "place_pct": "17%"
     }
   ],
   "odds": [
@@ -102,10 +129,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 3,
+      "n": 5,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "40%"
     },
     {
       "label": "5/1–10/1",
@@ -116,7 +143,7 @@
     },
     {
       "label": "10/1+",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -125,17 +152,17 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
+      "n": 8,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "38%"
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
-      "place_pct": "50%"
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "label": "big (13+)",
@@ -290,11 +317,11 @@
       "odds": "9/2",
       "sp": "9/2",
       "sp_dec": 5.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "UNPL",
       "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.42
+      "ret": 0.0,
+      "bank_after": 81.6
     },
     {
       "time": "14:42",
@@ -303,13 +330,13 @@
       "trainer": "C Johnston",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "28/1",
+      "sp_dec": 29.0,
+      "pos": 7,
+      "res": "UNPL",
       "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.42
+      "ret": 0.0,
+      "bank_after": 80.78
     },
     {
       "time": "14:50",
@@ -318,13 +345,13 @@
       "trainer": "J P O'Brien",
       "stars": 5,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.82,
-      "ret": null,
-      "bank_after": 82.42
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 2,
+      "res": "PLACE",
+      "stake": 0.81,
+      "ret": 0.0,
+      "bank_after": 79.97
     },
     {
       "time": "15:12",
@@ -337,9 +364,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "16:30",
@@ -352,9 +379,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "17:00",
@@ -367,9 +394,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "17:30",
@@ -382,9 +409,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "19:00",
@@ -397,9 +424,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "20:30",
@@ -412,9 +439,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     }
   ],
   "strings": {
@@ -552,9 +579,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Graeme The Grey",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "15:30",
@@ -569,9 +596,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Crystal Bee",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "16:30",
@@ -586,9 +613,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Moonlight Mirage",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "18:30",
@@ -603,9 +630,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Chaos",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "18:30",
@@ -620,9 +647,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Chaos",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     },
     {
       "time": "20:30",
@@ -637,9 +664,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Fleurman",
-      "stake": 0.82,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 82.42
+      "bank_after": 79.97
     }
   ],
   "outsider_score": {
@@ -743,9 +770,9 @@
   },
   "bank": {
     "start": 84.33,
-    "end": 82.42,
-    "next_stake": 0.82,
+    "end": 79.97,
+    "next_stake": 0.8,
     "season_start": 10.0,
-    "season_end": 82.42
+    "season_end": 79.97
   }
 }
