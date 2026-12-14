@@ -1,17 +1,17 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T14:00:18+00:00",
+  "generated": "2026-12-14T14:30:17+00:00",
   "score": {
     "picks": 18,
-    "settled": 7,
+    "settled": 9,
     "won": 2,
-    "placed": 1,
-    "unplaced": 4,
+    "placed": 2,
+    "unplaced": 5,
     "nr": 0,
     "void": 0,
-    "pending": 11,
-    "win_pct": 29,
-    "place_pct": 43
+    "pending": 9,
+    "win_pct": 22,
+    "place_pct": 44
   },
   "trainers": [
     {
@@ -22,6 +22,15 @@
       "p": 0,
       "u": 1,
       "n": 3
+    },
+    {
+      "name": "Chris Gordon",
+      "w14": "27.8%",
+      "p14": "50.0%",
+      "w": 0,
+      "p": 1,
+      "u": 1,
+      "n": 2
     },
     {
       "name": "Dylan Cunha",
@@ -62,6 +71,13 @@
   ],
   "stars": [
     {
+      "stars": 5,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
+    {
       "stars": 4,
       "n": 3,
       "w": 1,
@@ -70,18 +86,18 @@
     },
     {
       "stars": 3,
-      "n": 4,
+      "n": 5,
       "w": 1,
-      "win_pct": "25%",
-      "place_pct": "25%"
+      "win_pct": "20%",
+      "place_pct": "20%"
     }
   ],
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
+      "win_pct": "50%",
       "place_pct": "100%"
     },
     {
@@ -97,22 +113,29 @@
       "w": 1,
       "win_pct": "33%",
       "place_pct": "33%"
+    },
+    {
+      "label": "10/1+",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 5,
+      "n": 6,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "20%"
+      "place_pct": "33%"
     },
     {
       "label": "mid (9–12)",
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "label": "big (13+)",
@@ -235,13 +258,13 @@
       "trainer": "C Gordon",
       "stars": 5,
       "odds": "5/2",
-      "sp": "5/2",
-      "sp_dec": 3.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/10",
+      "sp_dec": 2.1,
+      "pos": 3,
+      "res": "PLACE",
       "stake": 0.85,
-      "ret": null,
-      "bank_after": 84.95
+      "ret": 0.0,
+      "bank_after": 84.1
     },
     {
       "time": "14:12",
@@ -250,13 +273,13 @@
       "trainer": "C Gordon",
       "stars": 3,
       "odds": "9/2",
-      "sp": "9/2",
-      "sp_dec": 5.5,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.85,
-      "ret": null,
-      "bank_after": 84.95
+      "sp": "14/1",
+      "sp_dec": 15.0,
+      "pos": 12,
+      "res": "UNPL",
+      "stake": 0.83,
+      "ret": 0.0,
+      "bank_after": 82.42
     },
     {
       "time": "14:30",
@@ -269,9 +292,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "14:42",
@@ -284,9 +307,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "14:50",
@@ -299,9 +322,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "15:12",
@@ -314,9 +337,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "16:30",
@@ -329,9 +352,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "17:00",
@@ -344,9 +367,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "17:30",
@@ -359,9 +382,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "19:00",
@@ -374,9 +397,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "20:30",
@@ -389,15 +412,15 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     }
   ],
   "strings": {
-    "settled": 5,
+    "settled": 7,
     "win_pct": "0%",
-    "place_pct": "40%"
+    "place_pct": "29%"
   },
   "outsiders": [
     {
@@ -493,14 +516,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
+      "sp": "4/1",
+      "sp_dec": 5.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Killarney",
       "stake": 0.85,
-      "ret": null,
-      "bank_after": 84.95
+      "ret": 0.0,
+      "bank_after": 83.25
     },
     {
       "time": "14:12",
@@ -512,8 +535,8 @@
       "odds": "25/1",
       "sp": "25/1",
       "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "stablemate Alashos"
     },
     {
@@ -529,9 +552,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Graeme The Grey",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "15:30",
@@ -546,9 +569,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Crystal Bee",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "16:30",
@@ -563,9 +586,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Moonlight Mirage",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "18:30",
@@ -580,9 +603,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Chaos",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "18:30",
@@ -597,9 +620,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Chaos",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     },
     {
       "time": "20:30",
@@ -614,21 +637,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Fleurman",
-      "stake": 0.85,
+      "stake": 0.82,
       "ret": null,
-      "bank_after": 84.95
+      "bank_after": 82.42
     }
   ],
   "outsider_score": {
     "strings": 13,
-    "settled": 5,
+    "settled": 7,
     "won": 0,
     "placed": 2,
-    "unplaced": 3,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 8,
+    "pending": 6,
     "win_pct": 0,
-    "place_pct": 40
+    "place_pct": 29
   },
   "super6": [
     {
@@ -651,10 +674,10 @@
       "trainer": "A J Honeyball",
       "stars": 4,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
+      "sp": "4/1",
+      "sp_dec": 5.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -712,17 +735,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 100
+    "place_pct": 50
   },
   "bank": {
     "start": 84.33,
-    "end": 84.95,
-    "next_stake": 0.85,
+    "end": 82.42,
+    "next_stake": 0.82,
     "season_start": 10.0,
-    "season_end": 84.95
+    "season_end": 82.42
   }
 }
