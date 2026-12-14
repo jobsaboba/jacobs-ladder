@@ -1,19 +1,28 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T13:00:16+00:00",
+  "generated": "2026-12-14T13:30:16+00:00",
   "score": {
     "picks": 18,
-    "settled": 4,
+    "settled": 5,
     "won": 1,
     "placed": 0,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
     "void": 0,
-    "pending": 14,
-    "win_pct": 25,
-    "place_pct": 25
+    "pending": 13,
+    "win_pct": 20,
+    "place_pct": 20
   },
   "trainers": [
+    {
+      "name": "Jamie and Josh Moore",
+      "w14": "21.9%",
+      "p14": "43.8%",
+      "w": 1,
+      "p": 0,
+      "u": 1,
+      "n": 2
+    },
     {
       "name": "Dylan Cunha",
       "w14": "17.6%",
@@ -40,24 +49,15 @@
       "p": 0,
       "u": 1,
       "n": 1
-    },
-    {
-      "name": "Jamie and Josh Moore",
-      "w14": "21.9%",
-      "p14": "43.8%",
-      "w": 1,
-      "p": 0,
-      "u": 0,
-      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -77,7 +77,7 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -93,7 +93,7 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -174,13 +174,13 @@
       "trainer": "Jamie & Josh Moore",
       "stars": 4,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 3,
+      "res": "UNPL",
       "stake": 0.81,
-      "ret": null,
-      "bank_after": 80.93
+      "ret": 0.0,
+      "bank_after": 80.12
     },
     {
       "time": "13:30",
@@ -193,9 +193,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "13:42",
@@ -208,9 +208,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "14:00",
@@ -223,9 +223,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "14:12",
@@ -238,9 +238,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "14:30",
@@ -253,9 +253,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "14:42",
@@ -268,9 +268,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "14:50",
@@ -283,9 +283,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "15:12",
@@ -298,9 +298,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "16:30",
@@ -313,9 +313,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "17:00",
@@ -328,9 +328,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "17:30",
@@ -343,9 +343,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "19:00",
@@ -358,9 +358,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "20:30",
@@ -373,15 +373,15 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     }
   ],
   "strings": {
-    "settled": 3,
+    "settled": 5,
     "win_pct": "0%",
-    "place_pct": "33%"
+    "place_pct": "40%"
   },
   "outsiders": [
     {
@@ -443,14 +443,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Diplomatic Ash",
       "stake": 0.81,
-      "ret": null,
-      "bank_after": 80.93
+      "ret": 0.0,
+      "bank_after": 79.31
     },
     {
       "time": "13:12",
@@ -460,14 +460,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Sunset On Leros",
-      "stake": 0.81,
-      "ret": null,
-      "bank_after": 80.93
+      "stake": 0.79,
+      "ret": 0.0,
+      "bank_after": 78.52
     },
     {
       "time": "14:00",
@@ -482,9 +482,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Killarney",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "14:12",
@@ -513,9 +513,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Graeme The Grey",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "15:30",
@@ -530,9 +530,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Crystal Bee",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "16:30",
@@ -547,9 +547,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Moonlight Mirage",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "18:30",
@@ -564,9 +564,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Chaos",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "18:30",
@@ -581,9 +581,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Chaos",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     },
     {
       "time": "20:30",
@@ -598,21 +598,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Fleurman",
-      "stake": 0.81,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.93
+      "bank_after": 78.52
     }
   ],
   "outsider_score": {
     "strings": 13,
-    "settled": 3,
+    "settled": 5,
     "won": 0,
-    "placed": 1,
-    "unplaced": 2,
+    "placed": 2,
+    "unplaced": 3,
     "nr": 0,
-    "pending": 10,
+    "pending": 8,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 40
   },
   "super6": [
     {
@@ -704,9 +704,9 @@
   },
   "bank": {
     "start": 84.33,
-    "end": 80.93,
-    "next_stake": 0.81,
+    "end": 78.52,
+    "next_stake": 0.79,
     "season_start": 10.0,
-    "season_end": 80.93
+    "season_end": 78.52
   }
 }
