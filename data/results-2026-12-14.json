@@ -1,17 +1,17 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T17:00:17+00:00",
+  "generated": "2026-12-14T17:30:16+00:00",
   "score": {
     "picks": 18,
-    "settled": 14,
+    "settled": 15,
     "won": 2,
     "placed": 3,
-    "unplaced": 9,
+    "unplaced": 10,
     "nr": 0,
     "void": 0,
-    "pending": 4,
-    "win_pct": 14,
-    "place_pct": 36
+    "pending": 3,
+    "win_pct": 13,
+    "place_pct": 33
   },
   "trainers": [
     {
@@ -103,6 +103,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Richard Hannon",
+      "w14": "17.4%",
+      "p14": "60.9%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -122,10 +131,10 @@
     },
     {
       "stars": 3,
-      "n": 7,
+      "n": 8,
       "w": 1,
-      "win_pct": "14%",
-      "place_pct": "14%"
+      "win_pct": "12%",
+      "place_pct": "12%"
     }
   ],
   "odds": [
@@ -152,7 +161,7 @@
     },
     {
       "label": "10/1+",
-      "n": 4,
+      "n": 5,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -168,10 +177,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 4,
+      "n": 5,
       "w": 1,
-      "win_pct": "25%",
-      "place_pct": "25%"
+      "win_pct": "20%",
+      "place_pct": "20%"
     },
     {
       "label": "big (13+)",
@@ -399,13 +408,13 @@
       "trainer": "R Hannon",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "20/1",
+      "sp_dec": 21.0,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 0.76,
-      "ret": null,
-      "bank_after": 76.04
+      "ret": 0.0,
+      "bank_after": 75.28
     },
     {
       "time": "17:30",
@@ -418,9 +427,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.76,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 76.04
+      "bank_after": 75.28
     },
     {
       "time": "19:00",
@@ -433,9 +442,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.76,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 76.04
+      "bank_after": 75.28
     },
     {
       "time": "20:30",
@@ -448,9 +457,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.76,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 76.04
+      "bank_after": 75.28
     }
   ],
   "strings": {
@@ -639,9 +648,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Chaos",
-      "stake": 0.76,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 76.04
+      "bank_after": 75.28
     },
     {
       "time": "18:30",
@@ -656,9 +665,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Of Chaos",
-      "stake": 0.76,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 76.04
+      "bank_after": 75.28
     },
     {
       "time": "20:30",
@@ -673,9 +682,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Fleurman",
-      "stake": 0.76,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 76.04
+      "bank_after": 75.28
     }
   ],
   "outsider_score": {
@@ -779,9 +788,9 @@
   },
   "bank": {
     "start": 84.33,
-    "end": 76.04,
-    "next_stake": 0.76,
+    "end": 75.28,
+    "next_stake": 0.75,
     "season_start": 10.0,
-    "season_end": 76.04
+    "season_end": 75.28
   }
 }
