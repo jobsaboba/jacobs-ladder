@@ -1,19 +1,28 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T20:30:06+00:00",
+  "generated": "2026-12-15T21:00:11+00:00",
   "score": {
     "picks": 4,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
-    "placed": 1,
+    "placed": 2,
     "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 50
   },
   "trainers": [
+    {
+      "name": "Patrick Morris",
+      "w14": "22.2%",
+      "p14": "72.2%",
+      "w": 0,
+      "p": 2,
+      "u": 0,
+      "n": 2
+    },
     {
       "name": "Marco Botti",
       "w14": "26.7%",
@@ -31,18 +40,16 @@
       "p": 0,
       "u": 1,
       "n": 1
-    },
-    {
-      "name": "Patrick Morris",
-      "w14": "22.2%",
-      "p14": "72.2%",
-      "w": 0,
-      "p": 1,
-      "u": 0,
-      "n": 1
     }
   ],
   "stars": [
+    {
+      "stars": 5,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
     {
       "stars": 4,
       "n": 1,
@@ -59,6 +66,13 @@
     }
   ],
   "odds": [
+    {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
     {
       "label": "2/1–5/1",
       "n": 2,
@@ -77,10 +91,10 @@
   "fields": [
     {
       "label": "mid (9–12)",
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "50%"
     }
   ],
   "picks": [
@@ -136,19 +150,19 @@
       "trainer": "P Morris",
       "stars": 5,
       "odds": "7/4",
-      "sp": "7/4",
-      "sp_dec": 2.75,
-      "pos": 0,
-      "res": "?",
+      "sp": "6/5",
+      "sp_dec": 2.2,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.76,
-      "ret": null,
-      "bank_after": 76.29
+      "ret": 0.0,
+      "bank_after": 75.53
     }
   ],
   "strings": {
-    "settled": 4,
+    "settled": 5,
     "win_pct": "0%",
-    "place_pct": "25%"
+    "place_pct": "20%"
   },
   "outsiders": [
     {
@@ -227,26 +241,26 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 9,
+      "res": "UNPL",
       "lost_to": "Cavalry Call",
       "stake": 0.76,
-      "ret": null,
-      "bank_after": 76.29
+      "ret": 0.0,
+      "bank_after": 74.77
     }
   ],
   "outsider_score": {
     "strings": 5,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 1,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 20
   },
   "super6": [
     {
@@ -269,16 +283,16 @@
       "trainer": "Ollie Sangster",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 9,
+      "res": "UNPL",
       "score": 6
     }
   ],
   "super6_score": {
     "listed": 2,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
@@ -286,9 +300,9 @@
   },
   "bank": {
     "start": 81.86,
-    "end": 76.29,
-    "next_stake": 0.76,
+    "end": 74.77,
+    "next_stake": 0.75,
     "season_start": 10.0,
-    "season_end": 76.29
+    "season_end": 74.77
   }
 }
