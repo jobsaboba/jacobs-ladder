@@ -1,17 +1,17 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T20:00:10+00:00",
+  "generated": "2026-12-15T20:30:06+00:00",
   "score": {
     "picks": 4,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 2,
+    "pending": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 33
   },
   "trainers": [
     {
@@ -31,6 +31,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Patrick Morris",
+      "w14": "22.2%",
+      "p14": "72.2%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -43,19 +52,19 @@
     },
     {
       "stars": 3,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "50%"
     }
   ],
   "odds": [
     {
       "label": "2/1–5/1",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "50%"
     },
     {
       "label": "5/1–10/1",
@@ -68,10 +77,10 @@
   "fields": [
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "33%"
     }
   ],
   "picks": [
@@ -112,13 +121,13 @@
       "trainer": "P Morris",
       "stars": 3,
       "odds": "11/2",
-      "sp": "11/2",
-      "sp_dec": 6.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.78,
-      "ret": null,
-      "bank_after": 77.85
+      "ret": 0.0,
+      "bank_after": 77.07
     },
     {
       "time": "20:30",
@@ -131,15 +140,15 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.78,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 77.85
+      "bank_after": 76.29
     }
   ],
   "strings": {
-    "settled": 3,
+    "settled": 4,
     "win_pct": "0%",
-    "place_pct": "33%"
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -201,14 +210,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 12,
+      "res": "UNPL",
       "lost_to": "Book Of Life",
       "stake": 0.78,
-      "ret": null,
-      "bank_after": 77.85
+      "ret": 0.0,
+      "bank_after": 76.29
     },
     {
       "time": "20:30",
@@ -223,21 +232,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cavalry Call",
-      "stake": 0.78,
+      "stake": 0.76,
       "ret": null,
-      "bank_after": 77.85
+      "bank_after": 76.29
     }
   ],
   "outsider_score": {
     "strings": 5,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
     "placed": 1,
-    "unplaced": 2,
+    "unplaced": 3,
     "nr": 0,
-    "pending": 2,
+    "pending": 1,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 25
   },
   "super6": [
     {
@@ -247,10 +256,10 @@
       "trainer": "S Dixon",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 12,
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -267,12 +276,19 @@
       "score": 6
     }
   ],
-  "super6_score": null,
+  "super6_score": {
+    "listed": 2,
+    "settled": 1,
+    "won": 0,
+    "placed": 0,
+    "win_pct": 0,
+    "place_pct": 0
+  },
   "bank": {
     "start": 81.86,
-    "end": 77.85,
-    "next_stake": 0.78,
+    "end": 76.29,
+    "next_stake": 0.76,
     "season_start": 10.0,
-    "season_end": 77.85
+    "season_end": 76.29
   }
 }
