@@ -1,15 +1,15 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T19:30:06+00:00",
+  "generated": "2026-12-15T20:00:10+00:00",
   "score": {
     "picks": 4,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 0,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -22,9 +22,25 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Scott Dixon",
+      "w14": "25.0%",
+      "p14": "50.0%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
+    {
+      "stars": 4,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
     {
       "stars": 3,
       "n": 1,
@@ -40,12 +56,19 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "mid (9–12)",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -74,13 +97,13 @@
       "trainer": "S Dixon",
       "stars": 4,
       "odds": "11/2",
-      "sp": "11/2",
-      "sp_dec": 6.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 5,
+      "res": "UNPL",
       "stake": 0.79,
-      "ret": null,
-      "bank_after": 78.64
+      "ret": 0.0,
+      "bank_after": 77.85
     },
     {
       "time": "20:00",
@@ -93,9 +116,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.64
+      "bank_after": 77.85
     },
     {
       "time": "20:30",
@@ -108,9 +131,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.64
+      "bank_after": 77.85
     }
   ],
   "strings": {
@@ -183,9 +206,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Book Of Life",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.64
+      "bank_after": 77.85
     },
     {
       "time": "20:30",
@@ -200,9 +223,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cavalry Call",
-      "stake": 0.79,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 78.64
+      "bank_after": 77.85
     }
   ],
   "outsider_score": {
@@ -247,9 +270,9 @@
   "super6_score": null,
   "bank": {
     "start": 81.86,
-    "end": 78.64,
-    "next_stake": 0.79,
+    "end": 77.85,
+    "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 78.64
+    "season_end": 77.85
   }
 }
