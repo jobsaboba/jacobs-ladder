@@ -1,22 +1,56 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T13:00:06+00:00",
+  "generated": "2026-12-15T17:30:09+00:00",
   "score": {
     "picks": 4,
-    "settled": 0,
+    "settled": 1,
     "won": 0,
     "placed": 0,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 4,
-    "win_pct": null,
-    "place_pct": null
+    "pending": 3,
+    "win_pct": 0,
+    "place_pct": 0
   },
-  "trainers": [],
-  "stars": [],
-  "odds": [],
-  "fields": [],
+  "trainers": [
+    {
+      "name": "Marco Botti",
+      "w14": "26.7%",
+      "p14": "66.7%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
+    }
+  ],
+  "stars": [
+    {
+      "stars": 3,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    }
+  ],
+  "odds": [
+    {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    }
+  ],
+  "fields": [
+    {
+      "label": "mid (9–12)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    }
+  ],
   "picks": [
     {
       "time": "17:00",
@@ -25,13 +59,13 @@
       "trainer": "M Botti",
       "stars": 3,
       "odds": "7/2",
-      "sp": "7/2",
-      "sp_dec": 4.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/2",
+      "sp_dec": 3.5,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 0.82,
-      "ret": null,
-      "bank_after": 81.86
+      "ret": 0.0,
+      "bank_after": 81.04
     },
     {
       "time": "19:30",
@@ -44,9 +78,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 81.86
+      "bank_after": 81.04
     },
     {
       "time": "20:00",
@@ -59,9 +93,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 81.86
+      "bank_after": 81.04
     },
     {
       "time": "20:30",
@@ -74,9 +108,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 81.86
+      "bank_after": 81.04
     }
   ],
   "strings": null,
@@ -94,9 +128,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mighty Vega",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 81.86
+      "bank_after": 81.04
     },
     {
       "time": "18:30",
@@ -111,9 +145,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Candy Warhol",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 81.86
+      "bank_after": 81.04
     },
     {
       "time": "19:00",
@@ -128,9 +162,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "On Key",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 81.86
+      "bank_after": 81.04
     },
     {
       "time": "20:00",
@@ -145,9 +179,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Book Of Life",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 81.86
+      "bank_after": 81.04
     },
     {
       "time": "20:30",
@@ -162,9 +196,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cavalry Call",
-      "stake": 0.82,
+      "stake": 0.81,
       "ret": null,
-      "bank_after": 81.86
+      "bank_after": 81.04
     }
   ],
   "outsider_score": {
@@ -209,9 +243,9 @@
   "super6_score": null,
   "bank": {
     "start": 81.86,
-    "end": 81.86,
-    "next_stake": 0.82,
+    "end": 81.04,
+    "next_stake": 0.81,
     "season_start": 10.0,
-    "season_end": 81.86
+    "season_end": 81.04
   }
 }
