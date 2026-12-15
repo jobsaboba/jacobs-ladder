@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T17:30:09+00:00",
+  "generated": "2026-12-15T18:30:07+00:00",
   "score": {
     "picks": 4,
     "settled": 1,
@@ -78,9 +78,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.04
+      "bank_after": 80.23
     },
     {
       "time": "20:00",
@@ -93,9 +93,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.04
+      "bank_after": 80.23
     },
     {
       "time": "20:30",
@@ -108,12 +108,16 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.04
+      "bank_after": 80.23
     }
   ],
-  "strings": null,
+  "strings": {
+    "settled": 1,
+    "win_pct": "0%",
+    "place_pct": "100%"
+  },
   "outsiders": [
     {
       "time": "18:00",
@@ -123,14 +127,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/3",
+      "sp_dec": 4.333333333333334,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Mighty Vega",
       "stake": 0.81,
-      "ret": null,
-      "bank_after": 81.04
+      "ret": 0.0,
+      "bank_after": 80.23
     },
     {
       "time": "18:30",
@@ -145,9 +149,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Candy Warhol",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.04
+      "bank_after": 80.23
     },
     {
       "time": "19:00",
@@ -162,9 +166,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "On Key",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.04
+      "bank_after": 80.23
     },
     {
       "time": "20:00",
@@ -179,9 +183,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Book Of Life",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.04
+      "bank_after": 80.23
     },
     {
       "time": "20:30",
@@ -196,21 +200,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cavalry Call",
-      "stake": 0.81,
+      "stake": 0.8,
       "ret": null,
-      "bank_after": 81.04
+      "bank_after": 80.23
     }
   ],
   "outsider_score": {
     "strings": 5,
-    "settled": 0,
+    "settled": 1,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "unplaced": 0,
     "nr": 0,
-    "pending": 5,
-    "win_pct": null,
-    "place_pct": null
+    "pending": 4,
+    "win_pct": 0,
+    "place_pct": 100
   },
   "super6": [
     {
@@ -243,9 +247,9 @@
   "super6_score": null,
   "bank": {
     "start": 81.86,
-    "end": 81.04,
-    "next_stake": 0.81,
+    "end": 80.23,
+    "next_stake": 0.8,
     "season_start": 10.0,
-    "season_end": 81.04
+    "season_end": 80.23
   }
 }
