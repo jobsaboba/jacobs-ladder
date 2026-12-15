@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T18:30:07+00:00",
+  "generated": "2026-12-15T19:00:06+00:00",
   "score": {
     "picks": 4,
     "settled": 1,
@@ -78,9 +78,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.23
+      "bank_after": 79.43
     },
     {
       "time": "20:00",
@@ -93,9 +93,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.23
+      "bank_after": 79.43
     },
     {
       "time": "20:30",
@@ -108,15 +108,15 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.8,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.23
+      "bank_after": 79.43
     }
   ],
   "strings": {
-    "settled": 1,
+    "settled": 2,
     "win_pct": "0%",
-    "place_pct": "100%"
+    "place_pct": "50%"
   },
   "outsiders": [
     {
@@ -144,14 +144,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Candy Warhol",
       "stake": 0.8,
-      "ret": null,
-      "bank_after": 80.23
+      "ret": 0.0,
+      "bank_after": 79.43
     },
     {
       "time": "19:00",
@@ -166,9 +166,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "On Key",
-      "stake": 0.8,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.23
+      "bank_after": 79.43
     },
     {
       "time": "20:00",
@@ -183,9 +183,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Book Of Life",
-      "stake": 0.8,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.23
+      "bank_after": 79.43
     },
     {
       "time": "20:30",
@@ -200,21 +200,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cavalry Call",
-      "stake": 0.8,
+      "stake": 0.79,
       "ret": null,
-      "bank_after": 80.23
+      "bank_after": 79.43
     }
   ],
   "outsider_score": {
     "strings": 5,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 1,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
-    "pending": 4,
+    "pending": 3,
     "win_pct": 0,
-    "place_pct": 100
+    "place_pct": 50
   },
   "super6": [
     {
@@ -247,9 +247,9 @@
   "super6_score": null,
   "bank": {
     "start": 81.86,
-    "end": 80.23,
-    "next_stake": 0.8,
+    "end": 79.43,
+    "next_stake": 0.79,
     "season_start": 10.0,
-    "season_end": 80.23
+    "season_end": 79.43
   }
 }
