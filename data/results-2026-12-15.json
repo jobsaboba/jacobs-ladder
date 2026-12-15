@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T19:00:06+00:00",
+  "generated": "2026-12-15T19:30:06+00:00",
   "score": {
     "picks": 4,
     "settled": 1,
@@ -80,7 +80,7 @@
       "res": "?",
       "stake": 0.79,
       "ret": null,
-      "bank_after": 79.43
+      "bank_after": 78.64
     },
     {
       "time": "20:00",
@@ -95,7 +95,7 @@
       "res": "?",
       "stake": 0.79,
       "ret": null,
-      "bank_after": 79.43
+      "bank_after": 78.64
     },
     {
       "time": "20:30",
@@ -110,13 +110,13 @@
       "res": "?",
       "stake": 0.79,
       "ret": null,
-      "bank_after": 79.43
+      "bank_after": 78.64
     }
   ],
   "strings": {
-    "settled": 2,
+    "settled": 3,
     "win_pct": "0%",
-    "place_pct": "50%"
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -161,14 +161,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/1",
+      "sp_dec": 8.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "On Key",
       "stake": 0.79,
-      "ret": null,
-      "bank_after": 79.43
+      "ret": 0.0,
+      "bank_after": 78.64
     },
     {
       "time": "20:00",
@@ -185,7 +185,7 @@
       "lost_to": "Book Of Life",
       "stake": 0.79,
       "ret": null,
-      "bank_after": 79.43
+      "bank_after": 78.64
     },
     {
       "time": "20:30",
@@ -202,19 +202,19 @@
       "lost_to": "Cavalry Call",
       "stake": 0.79,
       "ret": null,
-      "bank_after": 79.43
+      "bank_after": 78.64
     }
   ],
   "outsider_score": {
     "strings": 5,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 1,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 50
+    "place_pct": 33
   },
   "super6": [
     {
@@ -247,9 +247,9 @@
   "super6_score": null,
   "bank": {
     "start": 81.86,
-    "end": 79.43,
+    "end": 78.64,
     "next_stake": 0.79,
     "season_start": 10.0,
-    "season_end": 79.43
+    "season_end": 78.64
   }
 }
