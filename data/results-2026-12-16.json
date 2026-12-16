@@ -1,17 +1,17 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T18:30:29+00:00",
+  "generated": "2026-12-16T19:00:30+00:00",
   "score": {
     "picks": 18,
-    "settled": 15,
+    "settled": 16,
     "won": 4,
     "placed": 2,
-    "unplaced": 9,
+    "unplaced": 10,
     "nr": 1,
     "void": 0,
-    "pending": 2,
-    "win_pct": 27,
-    "place_pct": 40
+    "pending": 1,
+    "win_pct": 25,
+    "place_pct": 38
   },
   "trainers": [
     {
@@ -94,6 +94,15 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Ross O'Sullivan",
+      "w14": "21.4%",
+      "p14": "42.9%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -113,7 +122,7 @@
     },
     {
       "stars": 3,
-      "n": 5,
+      "n": 6,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -143,7 +152,7 @@
     },
     {
       "label": "10/1+",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -166,7 +175,7 @@
     },
     {
       "label": "big (13+)",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -405,13 +414,13 @@
       "trainer": "R O'Sullivan",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "14/1",
+      "sp_dec": 15.0,
+      "pos": 11,
+      "res": "UNPL",
       "stake": 0.72,
-      "ret": null,
-      "bank_after": 71.51
+      "ret": 0.0,
+      "bank_after": 70.79
     },
     {
       "time": "19:15",
@@ -424,9 +433,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.51
+      "bank_after": 70.79
     },
     {
       "time": "20:00",
@@ -712,9 +721,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sea Founder",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.51
+      "bank_after": 70.79
     },
     {
       "time": "19:45",
@@ -729,9 +738,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Whisper",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.51
+      "bank_after": 70.79
     },
     {
       "time": "20:00",
@@ -746,9 +755,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Tero D'rosa",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.51
+      "bank_after": 70.79
     },
     {
       "time": "20:00",
@@ -866,9 +875,9 @@
   },
   "bank": {
     "start": 74.77,
-    "end": 71.51,
-    "next_stake": 0.72,
+    "end": 70.79,
+    "next_stake": 0.71,
     "season_start": 10.0,
-    "season_end": 71.51
+    "season_end": 70.79
   }
 }
