@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T20:00:37+00:00",
+  "generated": "2026-12-16T20:30:34+00:00",
   "score": {
     "picks": 18,
     "settled": 17,
@@ -460,9 +460,9 @@
     }
   ],
   "strings": {
-    "settled": 17,
-    "win_pct": "6%",
-    "place_pct": "35%"
+    "settled": 19,
+    "win_pct": "5%",
+    "place_pct": "37%"
   },
   "outsiders": [
     {
@@ -759,14 +759,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Tero D'rosa",
       "stake": 0.69,
-      "ret": null,
-      "bank_after": 68.68
+      "ret": 0.0,
+      "bank_after": 67.99
     },
     {
       "time": "20:00",
@@ -776,23 +776,23 @@
       "string": "2nd",
       "stars": 3,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "stablemate Tero D'rosa"
     }
   ],
   "outsider_score": {
     "strings": 19,
-    "settled": 17,
+    "settled": 19,
     "won": 1,
-    "placed": 5,
-    "unplaced": 11,
+    "placed": 6,
+    "unplaced": 12,
     "nr": 0,
-    "pending": 2,
-    "win_pct": 6,
-    "place_pct": 35
+    "pending": 0,
+    "win_pct": 5,
+    "place_pct": 37
   },
   "super6": [
     {
@@ -884,9 +884,9 @@
   },
   "bank": {
     "start": 74.77,
-    "end": 68.68,
-    "next_stake": 0.69,
+    "end": 67.99,
+    "next_stake": 0.68,
     "season_start": 10.0,
-    "season_end": 68.68
+    "season_end": 67.99
   }
 }
