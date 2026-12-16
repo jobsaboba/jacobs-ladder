@@ -1,17 +1,17 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T15:30:21+00:00",
+  "generated": "2026-12-16T16:00:25+00:00",
   "score": {
     "picks": 18,
-    "settled": 7,
+    "settled": 8,
     "won": 2,
     "placed": 1,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 1,
     "void": 0,
-    "pending": 10,
-    "win_pct": 29,
-    "place_pct": 43
+    "pending": 9,
+    "win_pct": 25,
+    "place_pct": 38
   },
   "trainers": [
     {
@@ -24,6 +24,15 @@
       "n": 2
     },
     {
+      "name": "Charlie Longsdon",
+      "w14": "40.0%",
+      "p14": "53.3%",
+      "w": 1,
+      "p": 0,
+      "u": 1,
+      "n": 2
+    },
+    {
       "name": "Chris Gordon",
       "w14": "21.1%",
       "p14": "57.9%",
@@ -31,15 +40,6 @@
       "p": 0,
       "u": 1,
       "n": 2
-    },
-    {
-      "name": "Charlie Longsdon",
-      "w14": "40.0%",
-      "p14": "53.3%",
-      "w": 1,
-      "p": 0,
-      "u": 0,
-      "n": 1
     },
     {
       "name": "David Loughnane",
@@ -70,10 +70,10 @@
     },
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -86,10 +86,10 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 2,
+      "n": 3,
       "w": 2,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "67%",
+      "place_pct": "67%"
     },
     {
       "label": "2/1–5/1",
@@ -116,10 +116,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 5,
+      "n": 6,
       "w": 2,
-      "win_pct": "40%",
-      "place_pct": "40%"
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "label": "mid (9–12)",
@@ -242,13 +242,13 @@
       "trainer": "C E Longsdon",
       "stars": 4,
       "odds": "5/4",
-      "sp": "5/4",
-      "sp_dec": 2.25,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/8",
+      "sp_dec": 2.875,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.4
+      "ret": 0.0,
+      "bank_after": 74.65
     },
     {
       "time": "16:10",
@@ -261,9 +261,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "16:40",
@@ -276,9 +276,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "16:45",
@@ -291,9 +291,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "17:00",
@@ -306,9 +306,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "17:10",
@@ -321,9 +321,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "17:30",
@@ -336,9 +336,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "18:15",
@@ -351,9 +351,9 @@
       "sp_dec": 2.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "18:30",
@@ -366,9 +366,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "19:15",
@@ -381,9 +381,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "20:00",
@@ -399,9 +399,9 @@
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "14%",
-    "place_pct": "29%"
+    "settled": 8,
+    "win_pct": "12%",
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -528,14 +528,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Patricia R",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.4
+      "ret": 0.0,
+      "bank_after": 73.9
     },
     {
       "time": "16:10",
@@ -550,9 +550,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Two Of A Kind",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "16:40",
@@ -567,9 +567,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ridger",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "16:40",
@@ -584,9 +584,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ridger",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "16:45",
@@ -601,9 +601,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Drink Free",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "16:45",
@@ -618,9 +618,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Drink Free",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "16:45",
@@ -635,9 +635,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Drink Free",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "17:45",
@@ -652,9 +652,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Dambuster",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "19:15",
@@ -669,9 +669,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Sea Founder",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "19:45",
@@ -686,9 +686,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Whisper",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "20:00",
@@ -703,9 +703,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Tero D'rosa",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.4
+      "bank_after": 73.9
     },
     {
       "time": "20:00",
@@ -724,14 +724,14 @@
   ],
   "outsider_score": {
     "strings": 19,
-    "settled": 7,
+    "settled": 8,
     "won": 1,
     "placed": 1,
-    "unplaced": 5,
+    "unplaced": 6,
     "nr": 0,
-    "pending": 12,
-    "win_pct": 14,
-    "place_pct": 29
+    "pending": 11,
+    "win_pct": 12,
+    "place_pct": 25
   },
   "super6": [
     {
@@ -823,9 +823,9 @@
   },
   "bank": {
     "start": 74.77,
-    "end": 75.4,
-    "next_stake": 0.75,
+    "end": 73.9,
+    "next_stake": 0.74,
     "season_start": 10.0,
-    "season_end": 75.4
+    "season_end": 73.9
   }
 }
