@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T19:30:32+00:00",
+  "generated": "2026-12-16T20:00:37+00:00",
   "score": {
     "picks": 18,
     "settled": 17,
@@ -460,9 +460,9 @@
     }
   ],
   "strings": {
-    "settled": 16,
+    "settled": 17,
     "win_pct": "6%",
-    "place_pct": "31%"
+    "place_pct": "35%"
   },
   "outsiders": [
     {
@@ -742,14 +742,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "33/1",
-      "sp": "33/1",
-      "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/1",
+      "sp_dec": 12.0,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Berkshire Whisper",
       "stake": 0.69,
-      "ret": null,
-      "bank_after": 69.37
+      "ret": 0.0,
+      "bank_after": 68.68
     },
     {
       "time": "20:00",
@@ -766,7 +766,7 @@
       "lost_to": "Tero D'rosa",
       "stake": 0.69,
       "ret": null,
-      "bank_after": 69.37
+      "bank_after": 68.68
     },
     {
       "time": "20:00",
@@ -785,14 +785,14 @@
   ],
   "outsider_score": {
     "strings": 19,
-    "settled": 16,
+    "settled": 17,
     "won": 1,
-    "placed": 4,
+    "placed": 5,
     "unplaced": 11,
     "nr": 0,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 6,
-    "place_pct": 31
+    "place_pct": 35
   },
   "super6": [
     {
@@ -884,9 +884,9 @@
   },
   "bank": {
     "start": 74.77,
-    "end": 69.37,
+    "end": 68.68,
     "next_stake": 0.69,
     "season_start": 10.0,
-    "season_end": 69.37
+    "season_end": 68.68
   }
 }
