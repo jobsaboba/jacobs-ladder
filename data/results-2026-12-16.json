@@ -1,17 +1,17 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T18:00:23+00:00",
+  "generated": "2026-12-16T18:30:29+00:00",
   "score": {
     "picks": 18,
-    "settled": 14,
+    "settled": 15,
     "won": 4,
     "placed": 2,
-    "unplaced": 8,
+    "unplaced": 9,
     "nr": 1,
     "void": 0,
-    "pending": 3,
-    "win_pct": 29,
-    "place_pct": 43
+    "pending": 2,
+    "win_pct": 27,
+    "place_pct": 40
   },
   "trainers": [
     {
@@ -51,6 +51,15 @@
       "n": 2
     },
     {
+      "name": "Andrew Balding",
+      "w14": "25.8%",
+      "p14": "58.1%",
+      "w": 0,
+      "p": 1,
+      "u": 1,
+      "n": 2
+    },
+    {
       "name": "Joseph Patrick O'Brien",
       "w14": "20.8%",
       "p14": "58.3%",
@@ -78,15 +87,6 @@
       "n": 1
     },
     {
-      "name": "Andrew Balding",
-      "w14": "25.8%",
-      "p14": "58.1%",
-      "w": 0,
-      "p": 1,
-      "u": 0,
-      "n": 1
-    },
-    {
       "name": "Scott Dixon",
       "w14": "26.3%",
       "p14": "52.6%",
@@ -99,10 +99,10 @@
   "stars": [
     {
       "stars": 5,
-      "n": 6,
+      "n": 7,
       "w": 3,
-      "win_pct": "50%",
-      "place_pct": "67%"
+      "win_pct": "43%",
+      "place_pct": "57%"
     },
     {
       "stars": 4,
@@ -122,10 +122,10 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 5,
+      "n": 6,
       "w": 3,
-      "win_pct": "60%",
-      "place_pct": "80%"
+      "win_pct": "50%",
+      "place_pct": "67%"
     },
     {
       "label": "2/1–5/1",
@@ -152,10 +152,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 7,
+      "n": 8,
       "w": 2,
-      "win_pct": "29%",
-      "place_pct": "29%"
+      "win_pct": "25%",
+      "place_pct": "25%"
     },
     {
       "label": "mid (9–12)",
@@ -390,13 +390,13 @@
       "trainer": "A M Balding",
       "stars": 5,
       "odds": "5/4",
-      "sp": "5/4",
-      "sp_dec": 2.25,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/8",
+      "sp_dec": 2.375,
+      "pos": 3,
+      "res": "UNPL",
       "stake": 0.72,
-      "ret": null,
-      "bank_after": 72.23
+      "ret": 0.0,
+      "bank_after": 71.51
     },
     {
       "time": "18:30",
@@ -411,7 +411,7 @@
       "res": "?",
       "stake": 0.72,
       "ret": null,
-      "bank_after": 72.23
+      "bank_after": 71.51
     },
     {
       "time": "19:15",
@@ -426,7 +426,7 @@
       "res": "?",
       "stake": 0.72,
       "ret": null,
-      "bank_after": 72.23
+      "bank_after": 71.51
     },
     {
       "time": "20:00",
@@ -714,7 +714,7 @@
       "lost_to": "Sea Founder",
       "stake": 0.72,
       "ret": null,
-      "bank_after": 72.23
+      "bank_after": 71.51
     },
     {
       "time": "19:45",
@@ -731,7 +731,7 @@
       "lost_to": "Berkshire Whisper",
       "stake": 0.72,
       "ret": null,
-      "bank_after": 72.23
+      "bank_after": 71.51
     },
     {
       "time": "20:00",
@@ -748,7 +748,7 @@
       "lost_to": "Tero D'rosa",
       "stake": 0.72,
       "ret": null,
-      "bank_after": 72.23
+      "bank_after": 71.51
     },
     {
       "time": "20:00",
@@ -866,9 +866,9 @@
   },
   "bank": {
     "start": 74.77,
-    "end": 72.23,
+    "end": 71.51,
     "next_stake": 0.72,
     "season_start": 10.0,
-    "season_end": 72.23
+    "season_end": 71.51
   }
 }
