@@ -1,17 +1,17 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T16:00:28+00:00",
+  "generated": "2026-12-17T17:30:28+00:00",
   "score": {
     "picks": 16,
-    "settled": 11,
+    "settled": 12,
     "won": 2,
     "placed": 4,
-    "unplaced": 5,
+    "unplaced": 6,
     "nr": 0,
     "void": 0,
-    "pending": 5,
-    "win_pct": 18,
-    "place_pct": 55
+    "pending": 4,
+    "win_pct": 17,
+    "place_pct": 50
   },
   "trainers": [
     {
@@ -22,6 +22,15 @@
       "p": 1,
       "u": 2,
       "n": 4
+    },
+    {
+      "name": "Richard Hannon",
+      "w14": "18.8%",
+      "p14": "68.8%",
+      "w": 0,
+      "p": 0,
+      "u": 2,
+      "n": 2
     },
     {
       "name": "Andrew Balding",
@@ -48,15 +57,6 @@
       "w": 0,
       "p": 1,
       "u": 0,
-      "n": 1
-    },
-    {
-      "name": "Richard Hannon",
-      "w14": "18.8%",
-      "p14": "68.8%",
-      "w": 0,
-      "p": 0,
-      "u": 1,
       "n": 1
     },
     {
@@ -90,10 +90,10 @@
   "stars": [
     {
       "stars": 5,
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "33%"
     },
     {
       "stars": 4,
@@ -113,10 +113,10 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "33%"
     },
     {
       "label": "2/1–5/1",
@@ -143,10 +143,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 8,
+      "n": 9,
       "w": 2,
-      "win_pct": "25%",
-      "place_pct": "50%"
+      "win_pct": "22%",
+      "place_pct": "44%"
     },
     {
       "label": "mid (9–12)",
@@ -336,13 +336,13 @@
       "trainer": "R Hannon",
       "stars": 5,
       "odds": "13/8",
-      "sp": "13/8",
-      "sp_dec": 2.625,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/11",
+      "sp_dec": 1.9090909090909092,
+      "pos": 2,
+      "res": "UNPL",
       "stake": 0.78,
-      "ret": null,
-      "bank_after": 77.71
+      "ret": 0.0,
+      "bank_after": 76.93
     },
     {
       "time": "17:30",
@@ -355,9 +355,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "18:30",
@@ -370,9 +370,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "19:30",
@@ -385,9 +385,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "20:30",
@@ -400,15 +400,15 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     }
   ],
   "strings": {
-    "settled": 8,
-    "win_pct": "12%",
-    "place_pct": "25%"
+    "settled": 9,
+    "win_pct": "11%",
+    "place_pct": "22%"
   },
   "outsiders": [
     {
@@ -555,10 +555,10 @@
       "string": "2nd",
       "stars": 3,
       "odds": "7/2",
-      "sp": "7/2",
-      "sp_dec": 4.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "stablemate Urumita"
     },
     {
@@ -574,9 +574,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "17:30",
@@ -591,9 +591,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "17:30",
@@ -608,9 +608,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "18:00",
@@ -625,9 +625,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Milky Way Kid",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "18:30",
@@ -642,9 +642,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "El Presidente",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "19:30",
@@ -659,9 +659,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alondra",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "20:30",
@@ -676,9 +676,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Train In Vain",
-      "stake": 0.78,
+      "stake": 0.77,
       "ret": null,
-      "bank_after": 77.71
+      "bank_after": 76.93
     },
     {
       "time": "20:30",
@@ -697,14 +697,14 @@
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 8,
+    "settled": 9,
     "won": 1,
     "placed": 1,
-    "unplaced": 6,
+    "unplaced": 7,
     "nr": 0,
-    "pending": 9,
-    "win_pct": 12,
-    "place_pct": 25
+    "pending": 8,
+    "win_pct": 11,
+    "place_pct": 22
   },
   "super6": [
     {
@@ -796,9 +796,9 @@
   },
   "bank": {
     "start": 67.99,
-    "end": 77.71,
-    "next_stake": 0.78,
+    "end": 76.93,
+    "next_stake": 0.77,
     "season_start": 10.0,
-    "season_end": 77.71
+    "season_end": 76.93
   }
 }
