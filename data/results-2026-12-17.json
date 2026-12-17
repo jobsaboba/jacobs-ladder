@@ -1,17 +1,17 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T19:00:28+00:00",
+  "generated": "2026-12-17T20:00:22+00:00",
   "score": {
     "picks": 16,
-    "settled": 14,
+    "settled": 15,
     "won": 2,
     "placed": 5,
-    "unplaced": 7,
+    "unplaced": 8,
     "nr": 0,
     "void": 0,
-    "pending": 2,
-    "win_pct": 14,
-    "place_pct": 50
+    "pending": 1,
+    "win_pct": 13,
+    "place_pct": 47
   },
   "trainers": [
     {
@@ -94,6 +94,15 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Scott Dixon",
+      "w14": "23.8%",
+      "p14": "52.4%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -113,10 +122,10 @@
     },
     {
       "stars": 3,
-      "n": 5,
+      "n": 6,
       "w": 2,
-      "win_pct": "40%",
-      "place_pct": "60%"
+      "win_pct": "33%",
+      "place_pct": "50%"
     }
   ],
   "odds": [
@@ -136,7 +145,7 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -152,10 +161,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 10,
+      "n": 11,
       "w": 2,
-      "win_pct": "20%",
-      "place_pct": "50%"
+      "win_pct": "18%",
+      "place_pct": "45%"
     },
     {
       "label": "mid (9–12)",
@@ -390,13 +399,13 @@
       "trainer": "S Dixon",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 7,
+      "res": "UNPL",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.15
+      "ret": 0.0,
+      "bank_after": 74.4
     },
     {
       "time": "20:30",
@@ -409,15 +418,15 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.15
+      "bank_after": 73.65
     }
   ],
   "strings": {
-    "settled": 14,
-    "win_pct": "14%",
-    "place_pct": "21%"
+    "settled": 15,
+    "win_pct": "13%",
+    "place_pct": "20%"
   },
   "outsiders": [
     {
@@ -663,14 +672,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "50/1",
+      "sp_dec": 51.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Alondra",
       "stake": 0.75,
-      "ret": null,
-      "bank_after": 75.15
+      "ret": 0.0,
+      "bank_after": 73.65
     },
     {
       "time": "20:30",
@@ -685,9 +694,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Train In Vain",
-      "stake": 0.75,
+      "stake": 0.74,
       "ret": null,
-      "bank_after": 75.15
+      "bank_after": 73.65
     },
     {
       "time": "20:30",
@@ -706,14 +715,14 @@
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 14,
+    "settled": 15,
     "won": 2,
     "placed": 1,
-    "unplaced": 11,
+    "unplaced": 12,
     "nr": 0,
-    "pending": 3,
-    "win_pct": 14,
-    "place_pct": 21
+    "pending": 2,
+    "win_pct": 13,
+    "place_pct": 20
   },
   "super6": [
     {
@@ -805,9 +814,9 @@
   },
   "bank": {
     "start": 67.99,
-    "end": 75.15,
-    "next_stake": 0.75,
+    "end": 73.65,
+    "next_stake": 0.74,
     "season_start": 10.0,
-    "season_end": 75.15
+    "season_end": 73.65
   }
 }
