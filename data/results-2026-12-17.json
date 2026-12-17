@@ -1,17 +1,17 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T13:00:17+00:00",
+  "generated": "2026-12-17T13:30:19+00:00",
   "score": {
     "picks": 16,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
     "placed": 4,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 11,
+    "pending": 10,
     "win_pct": 0,
-    "place_pct": 80
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -49,15 +49,24 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Richard Hannon",
+      "w14": "18.8%",
+      "p14": "68.8%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "50%"
     },
     {
       "stars": 4,
@@ -88,15 +97,22 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "67%"
+      "place_pct": "50%"
     },
     {
       "label": "mid (9–12)",
@@ -196,13 +212,13 @@
       "trainer": "R Hannon",
       "stars": 5,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/2",
+      "sp_dec": 6.5,
+      "pos": 3,
+      "res": "UNPL",
       "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.73
+      "ret": 0.0,
+      "bank_after": 62.1
     },
     {
       "time": "13:40",
@@ -215,9 +231,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "13:51",
@@ -230,9 +246,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "14:10",
@@ -245,9 +261,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "15:15",
@@ -260,9 +276,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "15:27",
@@ -275,9 +291,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "17:00",
@@ -290,9 +306,9 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "17:30",
@@ -305,9 +321,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "18:30",
@@ -320,9 +336,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "19:30",
@@ -335,9 +351,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "20:30",
@@ -350,15 +366,15 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     }
   ],
   "strings": {
-    "settled": 3,
+    "settled": 6,
     "win_pct": "0%",
-    "place_pct": "0%"
+    "place_pct": "17%"
   },
   "outsiders": [
     {
@@ -420,14 +436,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "17/2",
+      "sp_dec": 9.5,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Cuban Cloud",
       "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.73
+      "ret": 0.0,
+      "bank_after": 61.47
     },
     {
       "time": "13:10",
@@ -437,14 +453,14 @@
       "string": "1st",
       "stars": 1,
       "odds": "100/1",
-      "sp": "100/1",
-      "sp_dec": 101.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "300/1",
+      "sp_dec": 301.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Cuban Cloud",
       "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.73
+      "ret": 0.0,
+      "bank_after": 60.84
     },
     {
       "time": "13:21",
@@ -454,14 +470,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "25/1",
+      "sp_dec": 26.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Noble Fleet",
-      "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.73
+      "stake": 0.61,
+      "ret": 0.0,
+      "bank_after": 60.23
     },
     {
       "time": "14:10",
@@ -476,9 +492,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Musical Soldier",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "15:10",
@@ -493,9 +509,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Beach Partee",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "17:00",
@@ -524,9 +540,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "17:30",
@@ -541,9 +557,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "17:30",
@@ -558,9 +574,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "18:00",
@@ -575,9 +591,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Milky Way Kid",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "18:30",
@@ -592,9 +608,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "El Presidente",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "19:30",
@@ -609,9 +625,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alondra",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "20:30",
@@ -626,9 +642,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Train In Vain",
-      "stake": 0.63,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 62.73
+      "bank_after": 60.23
     },
     {
       "time": "20:30",
@@ -647,14 +663,14 @@
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 3,
+    "settled": 6,
     "won": 0,
-    "placed": 0,
-    "unplaced": 3,
+    "placed": 1,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 14,
+    "pending": 11,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 17
   },
   "super6": [
     {
@@ -677,10 +693,10 @@
       "trainer": "R Hughes",
       "stars": 3,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "17/2",
+      "sp_dec": 9.5,
+      "pos": 4,
+      "res": "UNPL",
       "score": 7
     },
     {
@@ -690,10 +706,10 @@
       "trainer": "W Greatrex",
       "stars": 3,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "25/1",
+      "sp_dec": 26.0,
+      "pos": 3,
+      "res": "PLACE",
       "score": 8
     },
     {
@@ -738,17 +754,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 1,
+    "settled": 3,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 33
   },
   "bank": {
     "start": 67.99,
-    "end": 62.73,
-    "next_stake": 0.63,
+    "end": 60.23,
+    "next_stake": 0.6,
     "season_start": 10.0,
-    "season_end": 62.73
+    "season_end": 60.23
   }
 }
