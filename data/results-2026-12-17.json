@@ -1,27 +1,27 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T14:30:20+00:00",
+  "generated": "2026-12-17T15:30:23+00:00",
   "score": {
     "picks": 16,
-    "settled": 9,
-    "won": 1,
+    "settled": 10,
+    "won": 2,
     "placed": 4,
     "unplaced": 4,
     "nr": 0,
     "void": 0,
-    "pending": 7,
-    "win_pct": 11,
-    "place_pct": 56
+    "pending": 6,
+    "win_pct": 20,
+    "place_pct": 60
   },
   "trainers": [
     {
       "name": "Jamie Snowden",
       "w14": "35.0%",
       "p14": "85.0%",
-      "w": 0,
+      "w": 1,
       "p": 1,
       "u": 2,
-      "n": 3
+      "n": 4
     },
     {
       "name": "Andrew Balding",
@@ -95,10 +95,10 @@
     },
     {
       "stars": 3,
-      "n": 3,
-      "w": 1,
-      "win_pct": "33%",
-      "place_pct": "67%"
+      "n": 4,
+      "w": 2,
+      "win_pct": "50%",
+      "place_pct": "75%"
     }
   ],
   "odds": [
@@ -111,10 +111,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 5,
-      "w": 1,
-      "win_pct": "20%",
-      "place_pct": "80%"
+      "n": 6,
+      "w": 2,
+      "win_pct": "33%",
+      "place_pct": "83%"
     },
     {
       "label": "5/1–10/1",
@@ -134,10 +134,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
-      "w": 1,
-      "win_pct": "17%",
-      "place_pct": "50%"
+      "n": 7,
+      "w": 2,
+      "win_pct": "29%",
+      "place_pct": "57%"
     },
     {
       "label": "mid (9–12)",
@@ -297,13 +297,13 @@
       "trainer": "Jamie Snowden",
       "stars": 3,
       "odds": "5/2",
-      "sp": "5/2",
-      "sp_dec": 3.5,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.61,
-      "ret": null,
-      "bank_after": 61.1
+      "sp": "11/4",
+      "sp_dec": 3.75,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.75,
+      "ret": 3.75,
+      "bank_after": 78.49
     },
     {
       "time": "15:27",
@@ -316,9 +316,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "17:00",
@@ -331,9 +331,9 @@
       "sp_dec": 2.625,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "17:30",
@@ -346,9 +346,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "18:30",
@@ -361,9 +361,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "19:30",
@@ -376,9 +376,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "20:30",
@@ -391,15 +391,15 @@
       "sp_dec": 3.25,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "0%",
-    "place_pct": "14%"
+    "settled": 8,
+    "win_pct": "12%",
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -529,14 +529,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "14/1",
+      "sp_dec": 15.0,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Beach Partee",
       "stake": 0.61,
-      "ret": null,
-      "bank_after": 61.1
+      "ret": 15.0,
+      "bank_after": 75.49
     },
     {
       "time": "17:00",
@@ -565,9 +565,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "17:30",
@@ -582,9 +582,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "17:30",
@@ -599,9 +599,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Berkshire Dream",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "18:00",
@@ -616,9 +616,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Milky Way Kid",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "18:30",
@@ -633,9 +633,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "El Presidente",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "19:30",
@@ -650,9 +650,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alondra",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "20:30",
@@ -667,9 +667,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Train In Vain",
-      "stake": 0.61,
+      "stake": 0.78,
       "ret": null,
-      "bank_after": 61.1
+      "bank_after": 78.49
     },
     {
       "time": "20:30",
@@ -688,14 +688,14 @@
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 7,
-    "won": 0,
+    "settled": 8,
+    "won": 1,
     "placed": 1,
     "unplaced": 6,
     "nr": 0,
-    "pending": 10,
-    "win_pct": 0,
-    "place_pct": 14
+    "pending": 9,
+    "win_pct": 12,
+    "place_pct": 25
   },
   "super6": [
     {
@@ -787,9 +787,9 @@
   },
   "bank": {
     "start": 67.99,
-    "end": 61.1,
-    "next_stake": 0.61,
+    "end": 78.49,
+    "next_stake": 0.78,
     "season_start": 10.0,
-    "season_end": 61.1
+    "season_end": 78.49
   }
 }
