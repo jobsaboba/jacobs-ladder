@@ -1,17 +1,17 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T20:00:31+00:00",
+  "generated": "2026-12-18T20:30:31+00:00",
   "score": {
     "picks": 16,
-    "settled": 14,
+    "settled": 15,
     "won": 1,
     "placed": 5,
-    "unplaced": 8,
+    "unplaced": 9,
     "nr": 1,
     "void": 0,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 7,
-    "place_pct": 43
+    "place_pct": 40
   },
   "trainers": [
     {
@@ -112,6 +112,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Andrew Slattery",
+      "w14": "23.1%",
+      "p14": "46.2%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -131,10 +140,10 @@
     },
     {
       "stars": 3,
-      "n": 7,
+      "n": 8,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "29%"
+      "place_pct": "25%"
     }
   ],
   "odds": [
@@ -154,10 +163,10 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "25%"
     },
     {
       "label": "10/1+",
@@ -170,10 +179,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
+      "n": 7,
       "w": 1,
-      "win_pct": "17%",
-      "place_pct": "50%"
+      "win_pct": "14%",
+      "place_pct": "43%"
     },
     {
       "label": "mid (9–12)",
@@ -422,11 +431,11 @@
       "odds": "7/1",
       "sp": "6/1",
       "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 5,
+      "res": "UNPL",
       "stake": 0.58,
-      "ret": null,
-      "bank_after": 57.64
+      "ret": 0.0,
+      "bank_after": 57.06
     }
   ],
   "strings": {
@@ -881,9 +890,9 @@
   },
   "bank": {
     "start": 72.17,
-    "end": 57.64,
-    "next_stake": 0.58,
+    "end": 57.06,
+    "next_stake": 0.57,
     "season_start": 10.0,
-    "season_end": 57.64
+    "season_end": 57.06
   }
 }
