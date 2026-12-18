@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T18:30:28+00:00",
+  "generated": "2026-12-18T19:00:31+00:00",
   "score": {
     "picks": 16,
     "settled": 14,
@@ -170,10 +170,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 7,
+      "n": 6,
       "w": 1,
-      "win_pct": "14%",
-      "place_pct": "43%"
+      "win_pct": "17%",
+      "place_pct": "50%"
     },
     {
       "label": "mid (9–12)",
@@ -184,10 +184,10 @@
     },
     {
       "label": "big (13+)",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "50%"
     }
   ],
   "picks": [
@@ -407,7 +407,7 @@
       "odds": "7/2",
       "sp": "13/2",
       "sp_dec": 7.5,
-      "pos": 0,
+      "pos": 9,
       "res": "UNPL",
       "stake": 0.59,
       "ret": 0.0,
@@ -426,13 +426,13 @@
       "res": "?",
       "stake": 0.58,
       "ret": null,
-      "bank_after": 58.22
+      "bank_after": 57.64
     }
   ],
   "strings": {
-    "settled": 18,
+    "settled": 19,
     "win_pct": "0%",
-    "place_pct": "17%"
+    "place_pct": "16%"
   },
   "outsiders": [
     {
@@ -699,7 +699,7 @@
       "odds": "3/1",
       "sp": "8/1",
       "sp_dec": 9.0,
-      "pos": 0,
+      "pos": 10,
       "res": "UNPL",
       "lost_to": "Three Graces",
       "stake": 0.59,
@@ -730,7 +730,7 @@
       "odds": "10/1",
       "sp": "16/1",
       "sp_dec": 17.0,
-      "pos": 0,
+      "pos": 7,
       "res": "UNPL",
       "lost_to": "stablemate Three Graces"
     },
@@ -744,7 +744,7 @@
       "odds": "33/1",
       "sp": "33/1",
       "sp_dec": 34.0,
-      "pos": 0,
+      "pos": 13,
       "res": "UNPL",
       "lost_to": "Three Graces"
     },
@@ -770,26 +770,26 @@
       "string": "1st",
       "stars": 3,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 11,
+      "res": "UNPL",
       "lost_to": "Far Ahead",
       "stake": 0.58,
-      "ret": null,
-      "bank_after": 58.22
+      "ret": 0.0,
+      "bank_after": 57.64
     }
   ],
   "outsider_score": {
     "strings": 22,
-    "settled": 18,
+    "settled": 19,
     "won": 0,
     "placed": 3,
-    "unplaced": 15,
+    "unplaced": 16,
     "nr": 3,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 0,
-    "place_pct": 17
+    "place_pct": 16
   },
   "super6": [
     {
@@ -866,7 +866,7 @@
       "odds": "3/1",
       "sp": "8/1",
       "sp_dec": 9.0,
-      "pos": 0,
+      "pos": 10,
       "res": "UNPL",
       "score": 6
     }
@@ -881,9 +881,9 @@
   },
   "bank": {
     "start": 72.17,
-    "end": 58.22,
+    "end": 57.64,
     "next_stake": 0.58,
     "season_start": 10.0,
-    "season_end": 58.22
+    "season_end": 57.64
   }
 }
