@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T19:00:31+00:00",
+  "generated": "2026-12-18T20:00:31+00:00",
   "score": {
     "picks": 16,
     "settled": 14,
@@ -420,8 +420,8 @@
       "trainer": "A Slattery",
       "stars": 3,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
+      "sp": "6/1",
+      "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
       "stake": 0.58,
