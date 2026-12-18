@@ -1,17 +1,17 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T18:00:28+00:00",
+  "generated": "2026-12-18T18:30:28+00:00",
   "score": {
     "picks": 16,
-    "settled": 12,
+    "settled": 14,
     "won": 1,
     "placed": 5,
-    "unplaced": 6,
+    "unplaced": 8,
     "nr": 1,
     "void": 0,
-    "pending": 3,
-    "win_pct": 8,
-    "place_pct": 50
+    "pending": 1,
+    "win_pct": 7,
+    "place_pct": 43
   },
   "trainers": [
     {
@@ -94,15 +94,33 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Charlie Johnston",
+      "w14": "25.0%",
+      "p14": "43.8%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
+    },
+    {
+      "name": "Joseph Patrick O'Brien",
+      "w14": "21.7%",
+      "p14": "52.2%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "33%"
     },
     {
       "stars": 4,
@@ -113,10 +131,10 @@
     },
     {
       "stars": 3,
-      "n": 6,
+      "n": 7,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "29%"
     }
   ],
   "odds": [
@@ -136,14 +154,14 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "33%"
     },
     {
       "label": "10/1+",
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -152,17 +170,17 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
+      "n": 7,
       "w": 1,
-      "win_pct": "17%",
-      "place_pct": "50%"
+      "win_pct": "14%",
+      "place_pct": "43%"
     },
     {
       "label": "mid (9–12)",
-      "n": 5,
+      "n": 6,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "40%"
+      "place_pct": "33%"
     },
     {
       "label": "big (13+)",
@@ -372,13 +390,13 @@
       "trainer": "C Johnston",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 0.6,
-      "ret": null,
-      "bank_after": 60.0
+      "ret": 0.0,
+      "bank_after": 59.4
     },
     {
       "time": "18:20",
@@ -387,13 +405,13 @@
       "trainer": "J P O'Brien",
       "stars": 5,
       "odds": "7/2",
-      "sp": "7/2",
-      "sp_dec": 4.5,
+      "sp": "13/2",
+      "sp_dec": 7.5,
       "pos": 0,
-      "res": "?",
-      "stake": 0.6,
-      "ret": null,
-      "bank_after": 60.0
+      "res": "UNPL",
+      "stake": 0.59,
+      "ret": 0.0,
+      "bank_after": 58.81
     },
     {
       "time": "20:00",
@@ -406,15 +424,15 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.6,
+      "stake": 0.58,
       "ret": null,
-      "bank_after": 60.0
+      "bank_after": 58.22
     }
   ],
   "strings": {
-    "settled": 14,
+    "settled": 18,
     "win_pct": "0%",
-    "place_pct": "21%"
+    "place_pct": "17%"
   },
   "outsiders": [
     {
@@ -679,14 +697,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
+      "sp": "8/1",
+      "sp_dec": 9.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Three Graces",
-      "stake": 0.6,
-      "ret": null,
-      "bank_after": 60.0
+      "stake": 0.59,
+      "ret": 0.0,
+      "bank_after": 58.22
     },
     {
       "time": "18:20",
@@ -696,10 +714,10 @@
       "string": "2nd",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "28/1",
+      "sp_dec": 29.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "stablemate Three Graces"
     },
     {
@@ -710,10 +728,10 @@
       "string": "3rd",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "16/1",
+      "sp_dec": 17.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "stablemate Three Graces"
     },
     {
@@ -727,7 +745,7 @@
       "sp": "33/1",
       "sp_dec": 34.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Three Graces"
     },
     {
@@ -757,21 +775,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Far Ahead",
-      "stake": 0.6,
+      "stake": 0.58,
       "ret": null,
-      "bank_after": 60.0
+      "bank_after": 58.22
     }
   ],
   "outsider_score": {
     "strings": 22,
-    "settled": 14,
+    "settled": 18,
     "won": 0,
     "placed": 3,
-    "unplaced": 11,
+    "unplaced": 15,
     "nr": 3,
-    "pending": 5,
+    "pending": 1,
     "win_pct": 0,
-    "place_pct": 21
+    "place_pct": 17
   },
   "super6": [
     {
@@ -846,26 +864,26 @@
       "trainer": "Robson Aguiar",
       "stars": 3,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
+      "sp": "8/1",
+      "sp_dec": 9.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "score": 6
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 20
   },
   "bank": {
     "start": 72.17,
-    "end": 60.0,
-    "next_stake": 0.6,
+    "end": 58.22,
+    "next_stake": 0.58,
     "season_start": 10.0,
-    "season_end": 60.0
+    "season_end": 58.22
   }
 }
