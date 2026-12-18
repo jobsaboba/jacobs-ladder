@@ -1,17 +1,17 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T17:00:23+00:00",
+  "generated": "2026-12-18T17:30:23+00:00",
   "score": {
     "picks": 16,
-    "settled": 8,
+    "settled": 10,
     "won": 1,
     "placed": 3,
-    "unplaced": 4,
+    "unplaced": 6,
     "nr": 1,
     "void": 0,
-    "pending": 7,
-    "win_pct": 12,
-    "place_pct": 50
+    "pending": 5,
+    "win_pct": 10,
+    "place_pct": 40
   },
   "trainers": [
     {
@@ -76,6 +76,24 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Marco Botti",
+      "w14": "30.8%",
+      "p14": "76.9%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
+    },
+    {
+      "name": "Ross O'Sullivan",
+      "w14": "20.0%",
+      "p14": "46.7%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -95,10 +113,10 @@
     },
     {
       "stars": 3,
-      "n": 3,
+      "n": 5,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "20%"
     }
   ],
   "odds": [
@@ -111,10 +129,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "67%"
     },
     {
       "label": "5/1–10/1",
@@ -125,7 +143,7 @@
     },
     {
       "label": "10/1+",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -134,17 +152,17 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "33%"
+      "win_pct": "25%",
+      "place_pct": "25%"
     },
     {
       "label": "mid (9–12)",
-      "n": 4,
+      "n": 5,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "40%"
     },
     {
       "label": "big (13+)",
@@ -294,13 +312,13 @@
       "trainer": "M Botti",
       "stars": 3,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 0.62,
-      "ret": null,
-      "bank_after": 62.46
+      "ret": 0.0,
+      "bank_after": 61.84
     },
     {
       "time": "17:20",
@@ -309,13 +327,13 @@
       "trainer": "R O'Sullivan",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "20/1",
+      "sp_dec": 21.0,
+      "pos": 11,
+      "res": "UNPL",
       "stake": 0.62,
-      "ret": null,
-      "bank_after": 62.46
+      "ret": 0.0,
+      "bank_after": 61.22
     },
     {
       "time": "17:30",
@@ -328,9 +346,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.46
+      "bank_after": 61.22
     },
     {
       "time": "17:40",
@@ -343,9 +361,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.46
+      "bank_after": 61.22
     },
     {
       "time": "18:00",
@@ -358,9 +376,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.46
+      "bank_after": 61.22
     },
     {
       "time": "18:20",
@@ -373,9 +391,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.46
+      "bank_after": 61.22
     },
     {
       "time": "20:00",
@@ -388,15 +406,15 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.46
+      "bank_after": 61.22
     }
   ],
   "strings": {
-    "settled": 13,
+    "settled": 14,
     "win_pct": "0%",
-    "place_pct": "23%"
+    "place_pct": "21%"
   },
   "outsiders": [
     {
@@ -647,10 +665,10 @@
       "string": "2nd",
       "stars": 2,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "50/1",
+      "sp_dec": 51.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "stablemate Vessel"
     },
     {
@@ -666,9 +684,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Three Graces",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.46
+      "bank_after": 61.22
     },
     {
       "time": "18:20",
@@ -739,21 +757,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Far Ahead",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.46
+      "bank_after": 61.22
     }
   ],
   "outsider_score": {
     "strings": 22,
-    "settled": 13,
+    "settled": 14,
     "won": 0,
     "placed": 3,
-    "unplaced": 10,
+    "unplaced": 11,
     "nr": 3,
-    "pending": 6,
+    "pending": 5,
     "win_pct": 0,
-    "place_pct": 23
+    "place_pct": 21
   },
   "super6": [
     {
@@ -845,9 +863,9 @@
   },
   "bank": {
     "start": 72.17,
-    "end": 62.46,
-    "next_stake": 0.62,
+    "end": 61.22,
+    "next_stake": 0.61,
     "season_start": 10.0,
-    "season_end": 62.46
+    "season_end": 61.22
   }
 }
