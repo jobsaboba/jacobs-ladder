@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T14:00:21+00:00",
+  "generated": "2026-12-18T14:30:20+00:00",
   "score": {
     "picks": 16,
     "settled": 2,
@@ -123,9 +123,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "15:08",
@@ -138,9 +138,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "15:15",
@@ -153,9 +153,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "15:30",
@@ -168,9 +168,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "15:40",
@@ -183,9 +183,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "16:10",
@@ -198,9 +198,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "16:20",
@@ -213,9 +213,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "17:00",
@@ -228,9 +228,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "17:20",
@@ -243,9 +243,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "17:30",
@@ -258,9 +258,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "17:40",
@@ -273,9 +273,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "18:00",
@@ -288,9 +288,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "18:20",
@@ -303,9 +303,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "20:00",
@@ -318,15 +318,15 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     }
   ],
   "strings": {
-    "settled": 2,
+    "settled": 4,
     "win_pct": "0%",
-    "place_pct": "50%"
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -373,12 +373,12 @@
       "odds": "14/1",
       "sp": "80/1",
       "sp_dec": 81.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Fille Imbassee",
       "stake": 0.72,
-      "ret": null,
-      "bank_after": 71.95
+      "ret": 0.0,
+      "bank_after": 71.23
     },
     {
       "time": "14:20",
@@ -388,14 +388,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "5/1",
+      "sp_dec": 6.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Le Tiep's Sacre",
-      "stake": 0.72,
-      "ret": null,
-      "bank_after": 71.95
+      "stake": 0.71,
+      "ret": 0.0,
+      "bank_after": 70.52
     },
     {
       "time": "14:55",
@@ -424,9 +424,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kind Intention",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "14:55",
@@ -455,9 +455,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Kind Intention",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "14:55",
@@ -486,9 +486,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ballycrystal Boy",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "15:40",
@@ -503,9 +503,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Hello You Ten",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "15:40",
@@ -534,9 +534,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Hello You Ten",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "16:20",
@@ -565,9 +565,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Black Gem",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "17:00",
@@ -596,9 +596,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Three Graces",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     },
     {
       "time": "18:20",
@@ -669,21 +669,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Far Ahead",
-      "stake": 0.72,
+      "stake": 0.71,
       "ret": null,
-      "bank_after": 71.95
+      "bank_after": 70.52
     }
   ],
   "outsider_score": {
     "strings": 22,
-    "settled": 2,
+    "settled": 4,
     "won": 0,
     "placed": 1,
-    "unplaced": 1,
+    "unplaced": 3,
     "nr": 3,
-    "pending": 17,
+    "pending": 15,
     "win_pct": 0,
-    "place_pct": 50
+    "place_pct": 25
   },
   "super6": [
     {
@@ -708,8 +708,8 @@
       "odds": "14/1",
       "sp": "80/1",
       "sp_dec": 81.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 7,
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -719,10 +719,10 @@
       "trainer": "Jamie & Josh Moore",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "5/1",
+      "sp_dec": 6.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -767,17 +767,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 1,
+    "settled": 3,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 100
+    "place_pct": 33
   },
   "bank": {
     "start": 72.17,
-    "end": 71.95,
-    "next_stake": 0.72,
+    "end": 70.52,
+    "next_stake": 0.71,
     "season_start": 10.0,
-    "season_end": 71.95
+    "season_end": 70.52
   }
 }
