@@ -1,19 +1,28 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T17:30:23+00:00",
+  "generated": "2026-12-18T18:00:28+00:00",
   "score": {
     "picks": 16,
-    "settled": 10,
+    "settled": 12,
     "won": 1,
-    "placed": 3,
+    "placed": 5,
     "unplaced": 6,
     "nr": 1,
     "void": 0,
-    "pending": 5,
-    "win_pct": 10,
-    "place_pct": 40
+    "pending": 3,
+    "win_pct": 8,
+    "place_pct": 50
   },
   "trainers": [
+    {
+      "name": "Julie Camacho",
+      "w14": "25.0%",
+      "p14": "33.3%",
+      "w": 0,
+      "p": 2,
+      "u": 1,
+      "n": 3
+    },
     {
       "name": "Jamie Snowden",
       "w14": "30.0%",
@@ -39,15 +48,6 @@
       "w": 0,
       "p": 1,
       "u": 0,
-      "n": 1
-    },
-    {
-      "name": "Julie Camacho",
-      "w14": "25.0%",
-      "p14": "33.3%",
-      "w": 0,
-      "p": 0,
-      "u": 1,
       "n": 1
     },
     {
@@ -106,17 +106,17 @@
     },
     {
       "stars": 4,
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "67%"
+      "win_pct": "25%",
+      "place_pct": "75%"
     },
     {
       "stars": 3,
-      "n": 5,
+      "n": 6,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "20%"
+      "place_pct": "33%"
     }
   ],
   "odds": [
@@ -129,10 +129,10 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 3,
+      "n": 5,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "67%"
+      "place_pct": "80%"
     },
     {
       "label": "5/1–10/1",
@@ -152,10 +152,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 4,
+      "n": 6,
       "w": 1,
-      "win_pct": "25%",
-      "place_pct": "25%"
+      "win_pct": "17%",
+      "place_pct": "50%"
     },
     {
       "label": "mid (9–12)",
@@ -342,13 +342,13 @@
       "trainer": "Miss J A Camacho",
       "stars": 3,
       "odds": "10/3",
-      "sp": "10/3",
-      "sp_dec": 4.333333333333334,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.61,
-      "ret": null,
-      "bank_after": 61.22
+      "ret": 0.0,
+      "bank_after": 60.61
     },
     {
       "time": "17:40",
@@ -357,13 +357,13 @@
       "trainer": "Miss J A Camacho",
       "stars": 4,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/2",
+      "sp_dec": 4.5,
+      "pos": 3,
+      "res": "PLACE",
       "stake": 0.61,
-      "ret": null,
-      "bank_after": 61.22
+      "ret": 0.0,
+      "bank_after": 60.0
     },
     {
       "time": "18:00",
@@ -376,9 +376,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 61.22
+      "bank_after": 60.0
     },
     {
       "time": "18:20",
@@ -391,9 +391,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 61.22
+      "bank_after": 60.0
     },
     {
       "time": "20:00",
@@ -406,9 +406,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 61.22
+      "bank_after": 60.0
     }
   ],
   "strings": {
@@ -684,9 +684,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Three Graces",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 61.22
+      "bank_after": 60.0
     },
     {
       "time": "18:20",
@@ -757,9 +757,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Far Ahead",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 61.22
+      "bank_after": 60.0
     }
   ],
   "outsider_score": {
@@ -863,9 +863,9 @@
   },
   "bank": {
     "start": 72.17,
-    "end": 61.22,
-    "next_stake": 0.61,
+    "end": 60.0,
+    "next_stake": 0.6,
     "season_start": 10.0,
-    "season_end": 61.22
+    "season_end": 60.0
   }
 }
