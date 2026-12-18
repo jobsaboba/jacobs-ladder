@@ -1,16 +1,16 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T14:30:20+00:00",
+  "generated": "2026-12-18T15:00:21+00:00",
   "score": {
     "picks": 16,
-    "settled": 2,
+    "settled": 3,
     "won": 1,
-    "placed": 1,
+    "placed": 2,
     "unplaced": 0,
     "nr": 0,
     "void": 0,
-    "pending": 14,
-    "win_pct": 50,
+    "pending": 13,
+    "win_pct": 33,
     "place_pct": 100
   },
   "trainers": [
@@ -31,6 +31,15 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Sam England",
+      "w14": "41.7%",
+      "p14": "58.3%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -43,9 +52,9 @@
     },
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
+      "win_pct": "50%",
       "place_pct": "100%"
     }
   ],
@@ -59,7 +68,7 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
@@ -75,7 +84,7 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "100%"
@@ -121,11 +130,11 @@
       "odds": "4/1",
       "sp": "4/1",
       "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.71,
-      "ret": null,
-      "bank_after": 70.52
+      "ret": 0.0,
+      "bank_after": 69.81
     },
     {
       "time": "15:08",
@@ -138,9 +147,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "15:15",
@@ -153,9 +162,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "15:30",
@@ -168,9 +177,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "15:40",
@@ -183,9 +192,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "16:10",
@@ -198,9 +207,9 @@
       "sp_dec": 3.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "16:20",
@@ -213,9 +222,9 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "17:00",
@@ -228,9 +237,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "17:20",
@@ -243,9 +252,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "17:30",
@@ -258,9 +267,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "17:40",
@@ -273,9 +282,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "18:00",
@@ -288,9 +297,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "18:20",
@@ -303,9 +312,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "20:00",
@@ -318,9 +327,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     }
   ],
   "strings": {
@@ -419,14 +428,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
+      "sp": "8/1",
+      "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Kind Intention",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "14:55",
@@ -436,8 +445,8 @@
       "string": "2nd",
       "stars": 3,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
+      "sp": "33/1",
+      "sp_dec": 34.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Kind Intention"
@@ -450,14 +459,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
+      "sp": "40/1",
+      "sp_dec": 41.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Kind Intention",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "14:55",
@@ -467,8 +476,8 @@
       "string": "2nd",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
+      "sp": "20/1",
+      "sp_dec": 21.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Kind Intention"
@@ -486,9 +495,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Ballycrystal Boy",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "15:40",
@@ -503,9 +512,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Hello You Ten",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "15:40",
@@ -534,9 +543,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Hello You Ten",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "16:20",
@@ -565,9 +574,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Black Gem",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "17:00",
@@ -596,9 +605,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Three Graces",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     },
     {
       "time": "18:20",
@@ -669,9 +678,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Far Ahead",
-      "stake": 0.71,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 70.52
+      "bank_after": 69.81
     }
   ],
   "outsider_score": {
@@ -775,9 +784,9 @@
   },
   "bank": {
     "start": 72.17,
-    "end": 70.52,
-    "next_stake": 0.71,
+    "end": 69.81,
+    "next_stake": 0.7,
     "season_start": 10.0,
-    "season_end": 70.52
+    "season_end": 69.81
   }
 }
