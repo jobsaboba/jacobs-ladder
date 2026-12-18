@@ -1,17 +1,17 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T16:00:22+00:00",
+  "generated": "2026-12-18T16:30:23+00:00",
   "score": {
     "picks": 16,
-    "settled": 7,
+    "settled": 8,
     "won": 1,
     "placed": 3,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 1,
     "void": 0,
-    "pending": 8,
-    "win_pct": 14,
-    "place_pct": 57
+    "pending": 7,
+    "win_pct": 12,
+    "place_pct": 50
   },
   "trainers": [
     {
@@ -67,6 +67,15 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Andrew Balding",
+      "w14": "25.0%",
+      "p14": "65.6%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -79,10 +88,10 @@
     },
     {
       "stars": 4,
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
-      "place_pct": "100%"
+      "win_pct": "33%",
+      "place_pct": "67%"
     },
     {
       "stars": 3,
@@ -116,7 +125,7 @@
     },
     {
       "label": "10/1+",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -125,10 +134,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
-      "place_pct": "50%"
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "label": "mid (9–12)",
@@ -258,13 +267,13 @@
       "trainer": "A M Balding",
       "stars": 4,
       "odds": "11/4",
-      "sp": "11/4",
-      "sp_dec": 3.75,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/1",
+      "sp_dec": 11.0,
+      "pos": 4,
+      "res": "UNPL",
       "stake": 0.64,
-      "ret": null,
-      "bank_after": 63.73
+      "ret": 0.0,
+      "bank_after": 63.09
     },
     {
       "time": "16:20",
@@ -289,9 +298,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     },
     {
       "time": "17:20",
@@ -304,9 +313,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     },
     {
       "time": "17:30",
@@ -319,9 +328,9 @@
       "sp_dec": 4.333333333333334,
       "pos": 0,
       "res": "?",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     },
     {
       "time": "17:40",
@@ -334,9 +343,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     },
     {
       "time": "18:00",
@@ -349,9 +358,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     },
     {
       "time": "18:20",
@@ -364,9 +373,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     },
     {
       "time": "20:00",
@@ -379,9 +388,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     }
   ],
   "strings": {
@@ -626,9 +635,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Black Gem",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     },
     {
       "time": "17:00",
@@ -657,9 +666,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Three Graces",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     },
     {
       "time": "18:20",
@@ -730,9 +739,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Far Ahead",
-      "stake": 0.64,
+      "stake": 0.63,
       "ret": null,
-      "bank_after": 63.73
+      "bank_after": 63.09
     }
   ],
   "outsider_score": {
@@ -836,9 +845,9 @@
   },
   "bank": {
     "start": 72.17,
-    "end": 63.73,
-    "next_stake": 0.64,
+    "end": 63.09,
+    "next_stake": 0.63,
     "season_start": 10.0,
-    "season_end": 63.73
+    "season_end": 63.09
   }
 }
