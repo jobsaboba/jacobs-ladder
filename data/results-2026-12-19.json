@@ -1,19 +1,28 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T15:30:24+00:00",
+  "generated": "2026-12-19T16:00:28+00:00",
   "score": {
     "picks": 11,
-    "settled": 6,
-    "won": 1,
+    "settled": 8,
+    "won": 2,
     "placed": 2,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 1,
     "void": 0,
-    "pending": 4,
-    "win_pct": 17,
+    "pending": 2,
+    "win_pct": 25,
     "place_pct": 50
   },
   "trainers": [
+    {
+      "name": "Charlie Johnston",
+      "w14": "22.2%",
+      "p14": "44.4%",
+      "w": 2,
+      "p": 1,
+      "u": 0,
+      "n": 3
+    },
     {
       "name": "Nicky Richards",
       "w14": "26.7%",
@@ -21,15 +30,6 @@
       "w": 0,
       "p": 1,
       "u": 1,
-      "n": 2
-    },
-    {
-      "name": "Charlie Johnston",
-      "w14": "22.2%",
-      "p14": "44.4%",
-      "w": 1,
-      "p": 1,
-      "u": 0,
       "n": 2
     },
     {
@@ -49,15 +49,24 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "K R Burke",
+      "w14": "33.3%",
+      "p14": "77.8%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 4,
+      "n": 5,
       "w": 1,
-      "win_pct": "25%",
-      "place_pct": "50%"
+      "win_pct": "20%",
+      "place_pct": "40%"
     },
     {
       "stars": 4,
@@ -65,6 +74,13 @@
       "w": 0,
       "win_pct": "0%",
       "place_pct": "50%"
+    },
+    {
+      "stars": 3,
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
     }
   ],
   "odds": [
@@ -77,18 +93,25 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 5,
+      "n": 6,
       "w": 1,
-      "win_pct": "20%",
-      "place_pct": "40%"
+      "win_pct": "17%",
+      "place_pct": "33%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 4,
-      "w": 1,
-      "win_pct": "25%",
+      "n": 6,
+      "w": 2,
+      "win_pct": "33%",
       "place_pct": "50%"
     },
     {
@@ -216,13 +239,13 @@
       "trainer": "C Johnston",
       "stars": 3,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.61,
-      "ret": null,
-      "bank_after": 60.52
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.6,
+      "ret": 6.0,
+      "bank_after": 65.31
     },
     {
       "time": "15:55",
@@ -231,13 +254,13 @@
       "trainer": "K R Burke",
       "stars": 5,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.61,
-      "ret": null,
-      "bank_after": 60.52
+      "sp": "9/4",
+      "sp_dec": 3.25,
+      "pos": 4,
+      "res": "UNPL",
+      "stake": 0.65,
+      "ret": 0.0,
+      "bank_after": 64.66
     },
     {
       "time": "16:45",
@@ -250,9 +273,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 60.52
+      "bank_after": 64.66
     },
     {
       "time": "18:45",
@@ -265,15 +288,15 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 60.52
+      "bank_after": 64.66
     }
   ],
   "strings": {
-    "settled": 12,
+    "settled": 13,
     "win_pct": "8%",
-    "place_pct": "42%"
+    "place_pct": "38%"
   },
   "outsiders": [
     {
@@ -479,14 +502,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "17/2",
+      "sp_dec": 9.5,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Cosmic Connection",
       "stake": 0.61,
-      "ret": null,
-      "bank_after": 60.52
+      "ret": 0.0,
+      "bank_after": 59.91
     },
     {
       "time": "17:00",
@@ -501,9 +524,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Aurelune",
-      "stake": 0.61,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 60.52
+      "bank_after": 64.66
     },
     {
       "time": "17:15",
@@ -518,9 +541,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Bajan Bandit",
-      "stake": 0.61,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 60.52
+      "bank_after": 64.66
     },
     {
       "time": "17:15",
@@ -549,9 +572,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Bajan Bandit",
-      "stake": 0.61,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 60.52
+      "bank_after": 64.66
     },
     {
       "time": "17:30",
@@ -566,9 +589,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mister Moet",
-      "stake": 0.61,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 60.52
+      "bank_after": 64.66
     },
     {
       "time": "18:00",
@@ -583,9 +606,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Candy Warhol",
-      "stake": 0.61,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 60.52
+      "bank_after": 64.66
     },
     {
       "time": "19:15",
@@ -600,21 +623,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Great Success",
-      "stake": 0.61,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 60.52
+      "bank_after": 64.66
     }
   ],
   "outsider_score": {
     "strings": 20,
-    "settled": 12,
+    "settled": 13,
     "won": 1,
     "placed": 4,
-    "unplaced": 7,
+    "unplaced": 8,
     "nr": 1,
-    "pending": 7,
+    "pending": 6,
     "win_pct": 8,
-    "place_pct": 42
+    "place_pct": 38
   },
   "super6": [
     {
@@ -663,10 +686,10 @@
       "trainer": "C Gordon",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "17/2",
+      "sp_dec": 9.5,
+      "pos": 10,
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -698,17 +721,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 3,
+    "settled": 4,
     "won": 1,
     "placed": 1,
-    "win_pct": 33,
-    "place_pct": 67
+    "win_pct": 25,
+    "place_pct": 50
   },
   "bank": {
     "start": 57.06,
-    "end": 60.52,
-    "next_stake": 0.61,
+    "end": 64.66,
+    "next_stake": 0.65,
     "season_start": 10.0,
-    "season_end": 60.52
+    "season_end": 64.66
   }
 }
