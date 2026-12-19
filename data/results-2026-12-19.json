@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T18:00:25+00:00",
+  "generated": "2026-12-19T18:30:27+00:00",
   "score": {
     "picks": 11,
     "settled": 9,
@@ -290,13 +290,13 @@
       "res": "?",
       "stake": 0.61,
       "ret": null,
-      "bank_after": 61.49
+      "bank_after": 60.88
     }
   ],
   "strings": {
-    "settled": 17,
+    "settled": 18,
     "win_pct": "6%",
-    "place_pct": "29%"
+    "place_pct": "28%"
   },
   "outsiders": [
     {
@@ -601,14 +601,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 8,
+      "res": "UNPL",
       "lost_to": "Candy Warhol",
       "stake": 0.61,
-      "ret": null,
-      "bank_after": 61.49
+      "ret": 0.0,
+      "bank_after": 60.88
     },
     {
       "time": "19:15",
@@ -625,19 +625,19 @@
       "lost_to": "Great Success",
       "stake": 0.61,
       "ret": null,
-      "bank_after": 61.49
+      "bank_after": 60.88
     }
   ],
   "outsider_score": {
     "strings": 20,
-    "settled": 17,
+    "settled": 18,
     "won": 1,
     "placed": 4,
-    "unplaced": 12,
+    "unplaced": 13,
     "nr": 1,
-    "pending": 2,
+    "pending": 1,
     "win_pct": 6,
-    "place_pct": 29
+    "place_pct": 28
   },
   "super6": [
     {
@@ -729,9 +729,9 @@
   },
   "bank": {
     "start": 57.06,
-    "end": 61.49,
+    "end": 60.88,
     "next_stake": 0.61,
     "season_start": 10.0,
-    "season_end": 61.49
+    "season_end": 60.88
   }
 }
