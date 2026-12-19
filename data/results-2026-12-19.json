@@ -1,17 +1,17 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T16:00:28+00:00",
+  "generated": "2026-12-19T17:00:24+00:00",
   "score": {
     "picks": 11,
-    "settled": 8,
+    "settled": 9,
     "won": 2,
     "placed": 2,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 1,
     "void": 0,
-    "pending": 2,
-    "win_pct": 25,
-    "place_pct": 50
+    "pending": 1,
+    "win_pct": 22,
+    "place_pct": 44
   },
   "trainers": [
     {
@@ -33,6 +33,15 @@
       "n": 2
     },
     {
+      "name": "K R Burke",
+      "w14": "33.3%",
+      "p14": "77.8%",
+      "w": 0,
+      "p": 0,
+      "u": 2,
+      "n": 2
+    },
+    {
       "name": "Joseph Patrick O'Brien",
       "w14": "21.1%",
       "p14": "52.6%",
@@ -45,15 +54,6 @@
       "name": "Emmet Mullins",
       "w14": "30.0%",
       "p14": "50.0%",
-      "w": 0,
-      "p": 0,
-      "u": 1,
-      "n": 1
-    },
-    {
-      "name": "K R Burke",
-      "w14": "33.3%",
-      "p14": "77.8%",
       "w": 0,
       "p": 0,
       "u": 1,
@@ -77,10 +77,10 @@
     },
     {
       "stars": 3,
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "50%"
     }
   ],
   "odds": [
@@ -100,19 +100,19 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "50%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 6,
+      "n": 7,
       "w": 2,
-      "win_pct": "33%",
-      "place_pct": "50%"
+      "win_pct": "29%",
+      "place_pct": "43%"
     },
     {
       "label": "mid (9–12)",
@@ -269,13 +269,13 @@
       "trainer": "K R Burke",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "13/2",
+      "sp_dec": 7.5,
+      "pos": 5,
+      "res": "UNPL",
       "stake": 0.65,
-      "ret": null,
-      "bank_after": 64.66
+      "ret": 0.0,
+      "bank_after": 64.01
     },
     {
       "time": "18:45",
@@ -288,9 +288,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.65,
+      "stake": 0.64,
       "ret": null,
-      "bank_after": 64.66
+      "bank_after": 64.01
     }
   ],
   "strings": {
@@ -524,9 +524,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Aurelune",
-      "stake": 0.65,
+      "stake": 0.64,
       "ret": null,
-      "bank_after": 64.66
+      "bank_after": 64.01
     },
     {
       "time": "17:15",
@@ -541,9 +541,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Bajan Bandit",
-      "stake": 0.65,
+      "stake": 0.64,
       "ret": null,
-      "bank_after": 64.66
+      "bank_after": 64.01
     },
     {
       "time": "17:15",
@@ -572,9 +572,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Bajan Bandit",
-      "stake": 0.65,
+      "stake": 0.64,
       "ret": null,
-      "bank_after": 64.66
+      "bank_after": 64.01
     },
     {
       "time": "17:30",
@@ -589,9 +589,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mister Moet",
-      "stake": 0.65,
+      "stake": 0.64,
       "ret": null,
-      "bank_after": 64.66
+      "bank_after": 64.01
     },
     {
       "time": "18:00",
@@ -606,9 +606,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Candy Warhol",
-      "stake": 0.65,
+      "stake": 0.64,
       "ret": null,
-      "bank_after": 64.66
+      "bank_after": 64.01
     },
     {
       "time": "19:15",
@@ -623,9 +623,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Great Success",
-      "stake": 0.65,
+      "stake": 0.64,
       "ret": null,
-      "bank_after": 64.66
+      "bank_after": 64.01
     }
   ],
   "outsider_score": {
@@ -729,9 +729,9 @@
   },
   "bank": {
     "start": 57.06,
-    "end": 64.66,
-    "next_stake": 0.65,
+    "end": 64.01,
+    "next_stake": 0.64,
     "season_start": 10.0,
-    "season_end": 64.66
+    "season_end": 64.01
   }
 }
