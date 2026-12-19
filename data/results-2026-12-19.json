@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T17:00:24+00:00",
+  "generated": "2026-12-19T17:30:30+00:00",
   "score": {
     "picks": 11,
     "settled": 9,
@@ -288,15 +288,15 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.64,
+      "stake": 0.62,
       "ret": null,
-      "bank_after": 64.01
+      "bank_after": 62.11
     }
   ],
   "strings": {
-    "settled": 13,
-    "win_pct": "8%",
-    "place_pct": "38%"
+    "settled": 16,
+    "win_pct": "6%",
+    "place_pct": "31%"
   },
   "outsiders": [
     {
@@ -519,14 +519,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "25/1",
+      "sp_dec": 26.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Aurelune",
       "stake": 0.64,
-      "ret": null,
-      "bank_after": 64.01
+      "ret": 0.0,
+      "bank_after": 63.37
     },
     {
       "time": "17:15",
@@ -536,14 +536,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/2",
+      "sp_dec": 8.5,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Bajan Bandit",
-      "stake": 0.64,
-      "ret": null,
-      "bank_after": 64.01
+      "stake": 0.63,
+      "ret": 0.0,
+      "bank_after": 62.74
     },
     {
       "time": "17:15",
@@ -567,14 +567,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "20/1",
+      "sp_dec": 21.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Bajan Bandit",
-      "stake": 0.64,
-      "ret": null,
-      "bank_after": 64.01
+      "stake": 0.63,
+      "ret": 0.0,
+      "bank_after": 62.11
     },
     {
       "time": "17:30",
@@ -589,9 +589,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mister Moet",
-      "stake": 0.64,
+      "stake": 0.62,
       "ret": null,
-      "bank_after": 64.01
+      "bank_after": 62.11
     },
     {
       "time": "18:00",
@@ -606,9 +606,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Candy Warhol",
-      "stake": 0.64,
+      "stake": 0.62,
       "ret": null,
-      "bank_after": 64.01
+      "bank_after": 62.11
     },
     {
       "time": "19:15",
@@ -623,21 +623,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Great Success",
-      "stake": 0.64,
+      "stake": 0.62,
       "ret": null,
-      "bank_after": 64.01
+      "bank_after": 62.11
     }
   ],
   "outsider_score": {
     "strings": 20,
-    "settled": 13,
+    "settled": 16,
     "won": 1,
     "placed": 4,
-    "unplaced": 8,
+    "unplaced": 11,
     "nr": 1,
-    "pending": 6,
-    "win_pct": 8,
-    "place_pct": 38
+    "pending": 3,
+    "win_pct": 6,
+    "place_pct": 31
   },
   "super6": [
     {
@@ -699,10 +699,10 @@
       "trainer": "P Morris",
       "stars": 4,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "15/2",
+      "sp_dec": 8.5,
+      "pos": 4,
+      "res": "UNPL",
       "score": 10
     },
     {
@@ -721,17 +721,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 4,
+    "settled": 5,
     "won": 1,
     "placed": 1,
-    "win_pct": 25,
-    "place_pct": 50
+    "win_pct": 20,
+    "place_pct": 40
   },
   "bank": {
     "start": 57.06,
-    "end": 64.01,
-    "next_stake": 0.64,
+    "end": 62.11,
+    "next_stake": 0.62,
     "season_start": 10.0,
-    "season_end": 64.01
+    "season_end": 62.11
   }
 }
