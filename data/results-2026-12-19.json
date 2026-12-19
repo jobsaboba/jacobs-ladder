@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T14:30:23+00:00",
+  "generated": "2026-12-19T15:00:21+00:00",
   "score": {
     "picks": 11,
     "settled": 4,
@@ -190,9 +190,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "15:15",
@@ -205,9 +205,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "15:40",
@@ -220,9 +220,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "15:55",
@@ -235,9 +235,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "16:45",
@@ -250,9 +250,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "18:45",
@@ -265,15 +265,15 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "14%",
-    "place_pct": "14%"
+    "settled": 8,
+    "win_pct": "12%",
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -394,14 +394,14 @@
       "string": "1st",
       "stars": 1,
       "odds": "33/1",
-      "sp": "33/1",
-      "sp_dec": 34.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "14/1",
+      "sp_dec": 15.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Fortunedefortunata",
       "stake": 0.61,
-      "ret": null,
-      "bank_after": 60.82
+      "ret": 0.0,
+      "bank_after": 60.21
     },
     {
       "time": "15:05",
@@ -416,9 +416,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Suddenly I See",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "15:10",
@@ -433,9 +433,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Intakt",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "15:19",
@@ -450,9 +450,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alondra",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "15:19",
@@ -467,9 +467,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alondra",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "15:30",
@@ -484,9 +484,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cosmic Connection",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "17:00",
@@ -501,9 +501,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Aurelune",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "17:15",
@@ -518,9 +518,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Bajan Bandit",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "17:15",
@@ -549,9 +549,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Bajan Bandit",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "17:30",
@@ -566,9 +566,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mister Moet",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "18:00",
@@ -583,9 +583,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Candy Warhol",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     },
     {
       "time": "19:15",
@@ -600,21 +600,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Great Success",
-      "stake": 0.61,
+      "stake": 0.6,
       "ret": null,
-      "bank_after": 60.82
+      "bank_after": 60.21
     }
   ],
   "outsider_score": {
     "strings": 20,
-    "settled": 7,
+    "settled": 8,
     "won": 1,
-    "placed": 0,
+    "placed": 1,
     "unplaced": 6,
     "nr": 1,
-    "pending": 12,
-    "win_pct": 14,
-    "place_pct": 14
+    "pending": 11,
+    "win_pct": 12,
+    "place_pct": 25
   },
   "super6": [
     {
@@ -706,9 +706,9 @@
   },
   "bank": {
     "start": 57.06,
-    "end": 60.82,
-    "next_stake": 0.61,
+    "end": 60.21,
+    "next_stake": 0.6,
     "season_start": 10.0,
-    "season_end": 60.82
+    "season_end": 60.21
   }
 }
