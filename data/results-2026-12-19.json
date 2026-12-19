@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T17:30:30+00:00",
+  "generated": "2026-12-19T18:00:25+00:00",
   "score": {
     "picks": 11,
     "settled": 9,
@@ -288,15 +288,15 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.11
+      "bank_after": 61.49
     }
   ],
   "strings": {
-    "settled": 16,
+    "settled": 17,
     "win_pct": "6%",
-    "place_pct": "31%"
+    "place_pct": "29%"
   },
   "outsiders": [
     {
@@ -584,14 +584,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "16/1",
+      "sp_dec": 17.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Mister Moet",
       "stake": 0.62,
-      "ret": null,
-      "bank_after": 62.11
+      "ret": 0.0,
+      "bank_after": 61.49
     },
     {
       "time": "18:00",
@@ -606,9 +606,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Candy Warhol",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.11
+      "bank_after": 61.49
     },
     {
       "time": "19:15",
@@ -623,21 +623,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Great Success",
-      "stake": 0.62,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.11
+      "bank_after": 61.49
     }
   ],
   "outsider_score": {
     "strings": 20,
-    "settled": 16,
+    "settled": 17,
     "won": 1,
     "placed": 4,
-    "unplaced": 11,
+    "unplaced": 12,
     "nr": 1,
-    "pending": 3,
+    "pending": 2,
     "win_pct": 6,
-    "place_pct": 31
+    "place_pct": 29
   },
   "super6": [
     {
@@ -712,26 +712,26 @@
       "trainer": "S Dixon",
       "stars": 2,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "16/1",
+      "sp_dec": 17.0,
+      "pos": 7,
+      "res": "UNPL",
       "score": 6
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 5,
+    "settled": 6,
     "won": 1,
     "placed": 1,
-    "win_pct": 20,
-    "place_pct": 40
+    "win_pct": 17,
+    "place_pct": 33
   },
   "bank": {
     "start": 57.06,
-    "end": 62.11,
-    "next_stake": 0.62,
+    "end": 61.49,
+    "next_stake": 0.61,
     "season_start": 10.0,
-    "season_end": 62.11
+    "season_end": 61.49
   }
 }
