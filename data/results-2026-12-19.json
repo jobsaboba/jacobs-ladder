@@ -1,17 +1,17 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T14:00:20+00:00",
+  "generated": "2026-12-19T14:30:23+00:00",
   "score": {
     "picks": 11,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
-    "placed": 1,
+    "placed": 2,
     "unplaced": 2,
     "nr": 1,
     "void": 0,
-    "pending": 7,
+    "pending": 6,
     "win_pct": 0,
-    "place_pct": 33
+    "place_pct": 50
   },
   "trainers": [
     {
@@ -40,6 +40,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Charlie Johnston",
+      "w14": "22.2%",
+      "p14": "44.4%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -52,10 +61,10 @@
     },
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "50%"
     }
   ],
   "odds": [
@@ -68,19 +77,33 @@
     },
     {
       "label": "2/1–5/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "33%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "33%"
+      "place_pct": "50%"
+    },
+    {
+      "label": "mid (9–12)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
+    {
+      "label": "big (13+)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "picks": [
@@ -135,7 +158,7 @@
       "odds": "7/1",
       "sp": "4/1",
       "sp_dec": 5.0,
-      "pos": 0,
+      "pos": 5,
       "res": "UNPL",
       "stake": 0.63,
       "ret": 0.0,
@@ -148,13 +171,13 @@
       "trainer": "C Johnston",
       "stars": 4,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.69
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 2,
+      "res": "PLACE",
+      "stake": 0.62,
+      "ret": 0.0,
+      "bank_after": 61.44
     },
     {
       "time": "15:05",
@@ -167,9 +190,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "15:15",
@@ -182,9 +205,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "15:40",
@@ -197,9 +220,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "15:55",
@@ -212,9 +235,9 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "16:45",
@@ -227,9 +250,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "18:45",
@@ -242,15 +265,15 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     }
   ],
   "strings": {
-    "settled": 3,
-    "win_pct": "33%",
-    "place_pct": "33%"
+    "settled": 7,
+    "win_pct": "14%",
+    "place_pct": "14%"
   },
   "outsiders": [
     {
@@ -309,14 +332,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "16/1",
+      "sp_dec": 17.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Highbourne Karisma",
       "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.69
+      "ret": 0.0,
+      "bank_after": 62.06
     },
     {
       "time": "14:09",
@@ -326,14 +349,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Diablesa",
-      "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.69
+      "stake": 0.62,
+      "ret": 0.0,
+      "bank_after": 60.82
     },
     {
       "time": "14:09",
@@ -343,10 +366,10 @@
       "string": "2nd",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 8,
+      "res": "UNPL",
       "lost_to": "Diablesa"
     },
     {
@@ -357,10 +380,10 @@
       "string": "3rd",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "50/1",
+      "sp_dec": 51.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Diablesa"
     },
     {
@@ -376,9 +399,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Fortunedefortunata",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "15:05",
@@ -393,9 +416,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Suddenly I See",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "15:10",
@@ -410,9 +433,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Intakt",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "15:19",
@@ -427,9 +450,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alondra",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "15:19",
@@ -444,9 +467,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Alondra",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "15:30",
@@ -461,9 +484,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cosmic Connection",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "17:00",
@@ -478,9 +501,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Aurelune",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "17:15",
@@ -495,9 +518,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Bajan Bandit",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "17:15",
@@ -526,9 +549,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Bajan Bandit",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "17:30",
@@ -543,9 +566,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mister Moet",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "18:00",
@@ -560,9 +583,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Candy Warhol",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     },
     {
       "time": "19:15",
@@ -577,21 +600,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Great Success",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.69
+      "bank_after": 60.82
     }
   ],
   "outsider_score": {
     "strings": 20,
-    "settled": 3,
+    "settled": 7,
     "won": 1,
     "placed": 0,
-    "unplaced": 2,
+    "unplaced": 6,
     "nr": 1,
-    "pending": 16,
-    "win_pct": 33,
-    "place_pct": 33
+    "pending": 12,
+    "win_pct": 14,
+    "place_pct": 14
   },
   "super6": [
     {
@@ -614,10 +637,10 @@
       "trainer": "A M Balding",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/1",
+      "sp_dec": 10.0,
+      "pos": 7,
+      "res": "UNPL",
       "score": 6
     },
     {
@@ -675,17 +698,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 1,
+    "settled": 2,
     "won": 1,
     "placed": 0,
-    "win_pct": 100,
-    "place_pct": 100
+    "win_pct": 50,
+    "place_pct": 50
   },
   "bank": {
     "start": 57.06,
-    "end": 62.69,
-    "next_stake": 0.63,
+    "end": 60.82,
+    "next_stake": 0.61,
     "season_start": 10.0,
-    "season_end": 62.69
+    "season_end": 60.82
   }
 }
