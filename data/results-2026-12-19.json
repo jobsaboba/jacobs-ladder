@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T19:00:28+00:00",
+  "generated": "2026-12-19T19:30:29+00:00",
   "score": {
     "picks": 11,
     "settled": 10,
@@ -303,9 +303,9 @@
     }
   ],
   "strings": {
-    "settled": 18,
-    "win_pct": "6%",
-    "place_pct": "28%"
+    "settled": 19,
+    "win_pct": "5%",
+    "place_pct": "26%"
   },
   "outsiders": [
     {
@@ -627,26 +627,26 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "20/1",
+      "sp_dec": 21.0,
+      "pos": 13,
+      "res": "UNPL",
       "lost_to": "Great Success",
       "stake": 0.6,
-      "ret": null,
-      "bank_after": 60.27
+      "ret": 0.0,
+      "bank_after": 59.67
     }
   ],
   "outsider_score": {
     "strings": 20,
-    "settled": 18,
+    "settled": 19,
     "won": 1,
     "placed": 4,
-    "unplaced": 13,
+    "unplaced": 14,
     "nr": 1,
-    "pending": 1,
-    "win_pct": 6,
-    "place_pct": 28
+    "pending": 0,
+    "win_pct": 5,
+    "place_pct": 26
   },
   "super6": [
     {
@@ -738,9 +738,9 @@
   },
   "bank": {
     "start": 57.06,
-    "end": 60.27,
+    "end": 59.67,
     "next_stake": 0.6,
     "season_start": 10.0,
-    "season_end": 60.27
+    "season_end": 59.67
   }
 }
