@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-20",
+  "racemetrics_stamp": "20 December 2026 at 05:03",
+  "generated": "2026-12-20T05:15:18+00:00",
+  "super6": [
+    {
+      "race_id": 954247,
+      "course": "Lingfield",
+      "time": "13:03",
+      "race": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+      "horse": "Goldsmith Avenue",
+      "jockey": "S D Bowen",
+      "trainer": "Ollie Sangster",
+      "section": "super6",
+      "stars": 1,
+      "odds": "100/1",
+      "comment": "Hasn't gone with any encouragement on either of her starts to date and is impossible to fancy here.",
+      "string_rank": 1,
+      "hot_jockey": false,
+      "jockey_sr": "",
+      "string": "1st",
+      "score": 4
+    }
+  ],
+  "finals": [
+    {
+      "race_id": 954247,
+      "course": "Lingfield",
+      "time": "13:03",
+      "race": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+      "horse": "Goldsmith Avenue",
+      "jockey": "S D Bowen",
+      "trainer": "Ollie Sangster",
+      "section": "watch",
+      "stars": 1,
+      "odds": "100/1",
+      "comment": "Hasn't gone with any encouragement on either of her starts to date and is impossible to fancy here.",
+      "string_rank": 1,
+      "hot_jockey": false,
+      "jockey_sr": "",
+      "string": "1st",
+      "lost_to": "Goldsmith Avenue"
+    }
+  ],
+  "dropped": [
+    {
+      "race_id": 954247,
+      "course": "Lingfield",
+      "time": "13:03",
+      "race": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+      "horse": "Goldsmith Avenue",
+      "jockey": "S D Bowen",
+      "trainer": "Ollie Sangster",
+      "section": "main",
+      "stars": 1,
+      "odds": "100/1",
+      "comment": "Hasn't gone with any encouragement on either of her starts to date and is impossible to fancy here.",
+      "string_rank": 1,
+      "hot_jockey": false,
+      "jockey_sr": "",
+      "lost_to": "Goldsmith Avenue"
+    }
+  ],
+  "bank": {
+    "start": 59.67,
+    "next_stake": 0.6,
+    "season_start": 10.0,
+    "season_end": 59.67
+  }
+}
