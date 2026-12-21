@@ -1,17 +1,17 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T19:30:18+00:00",
+  "generated": "2026-12-21T20:30:13+00:00",
   "score": {
     "picks": 10,
-    "settled": 9,
-    "won": 2,
+    "settled": 10,
+    "won": 3,
     "placed": 3,
     "unplaced": 4,
     "nr": 0,
     "void": 0,
-    "pending": 1,
-    "win_pct": 22,
-    "place_pct": 56
+    "pending": 0,
+    "win_pct": 30,
+    "place_pct": 60
   },
   "trainers": [
     {
@@ -22,6 +22,15 @@
       "p": 1,
       "u": 0,
       "n": 3
+    },
+    {
+      "name": "Patrick Morris",
+      "w14": "20.0%",
+      "p14": "66.7%",
+      "w": 1,
+      "p": 0,
+      "u": 1,
+      "n": 2
     },
     {
       "name": "Harry Derham",
@@ -36,15 +45,6 @@
       "name": "Neil Mulholland",
       "w14": "25.0%",
       "p14": "42.9%",
-      "w": 0,
-      "p": 0,
-      "u": 1,
-      "n": 1
-    },
-    {
-      "name": "Patrick Morris",
-      "w14": "20.0%",
-      "p14": "66.7%",
       "w": 0,
       "p": 0,
       "u": 1,
@@ -81,9 +81,9 @@
   "stars": [
     {
       "stars": 5,
-      "n": 2,
-      "w": 1,
-      "win_pct": "50%",
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
       "place_pct": "100%"
     },
     {
@@ -102,6 +102,13 @@
     }
   ],
   "odds": [
+    {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "label": "2/1–5/1",
       "n": 6,
@@ -134,10 +141,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 3,
+      "w": 1,
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "label": "big (13+)",
@@ -290,13 +297,13 @@
       "trainer": "P Morris",
       "stars": 5,
       "odds": "2/1",
-      "sp": "2/1",
-      "sp_dec": 3.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "6/5",
+      "sp_dec": 2.2,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.66,
-      "ret": null,
-      "bank_after": 66.27
+      "ret": 2.2,
+      "bank_after": 67.81
     }
   ],
   "strings": {
@@ -383,9 +390,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cy Twombly",
-      "stake": 0.66,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 66.27
+      "bank_after": 67.81
     }
   ],
   "outsider_score": {
@@ -450,9 +457,9 @@
   },
   "bank": {
     "start": 59.67,
-    "end": 66.27,
-    "next_stake": 0.66,
+    "end": 67.81,
+    "next_stake": 0.68,
     "season_start": 10.0,
-    "season_end": 66.27
+    "season_end": 67.81
   }
 }
