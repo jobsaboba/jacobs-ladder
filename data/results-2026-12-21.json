@@ -1,17 +1,17 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T15:30:13+00:00",
+  "generated": "2026-12-21T17:00:13+00:00",
   "score": {
     "picks": 10,
-    "settled": 5,
+    "settled": 6,
     "won": 2,
     "placed": 2,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 5,
-    "win_pct": 40,
-    "place_pct": 80
+    "pending": 4,
+    "win_pct": 33,
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -40,6 +40,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Patrick Morris",
+      "w14": "20.0%",
+      "p14": "66.7%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -59,19 +68,19 @@
     },
     {
       "stars": 3,
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "50%"
     }
   ],
   "odds": [
     {
       "label": "2/1–5/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "67%"
     },
     {
       "label": "5/1–10/1",
@@ -95,6 +104,13 @@
       "w": 2,
       "win_pct": "50%",
       "place_pct": "75%"
+    },
+    {
+      "label": "mid (9–12)",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     },
     {
       "label": "big (13+)",
@@ -187,13 +203,13 @@
       "trainer": "P Morris",
       "stars": 3,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/3",
+      "sp_dec": 4.333333333333334,
+      "pos": 6,
+      "res": "UNPL",
       "stake": 0.7,
-      "ret": null,
-      "bank_after": 69.69
+      "ret": 0.0,
+      "bank_after": 68.99
     },
     {
       "time": "17:00",
@@ -206,9 +222,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.7,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 69.69
+      "bank_after": 68.99
     },
     {
       "time": "17:30",
@@ -221,9 +237,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.7,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 69.69
+      "bank_after": 68.99
     },
     {
       "time": "19:00",
@@ -236,9 +252,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.7,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 69.69
+      "bank_after": 68.99
     },
     {
       "time": "20:00",
@@ -251,9 +267,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.7,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 69.69
+      "bank_after": 68.99
     }
   ],
   "strings": {
@@ -323,9 +339,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Milkin It",
-      "stake": 0.7,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 69.69
+      "bank_after": 68.99
     },
     {
       "time": "20:30",
@@ -340,9 +356,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cy Twombly",
-      "stake": 0.7,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 69.69
+      "bank_after": 68.99
     }
   ],
   "outsider_score": {
@@ -407,9 +423,9 @@
   },
   "bank": {
     "start": 59.67,
-    "end": 69.69,
-    "next_stake": 0.7,
+    "end": 68.99,
+    "next_stake": 0.69,
     "season_start": 10.0,
-    "season_end": 69.69
+    "season_end": 68.99
   }
 }
