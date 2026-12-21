@@ -1,27 +1,27 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T14:00:16+00:00",
+  "generated": "2026-12-21T14:30:14+00:00",
   "score": {
     "picks": 10,
-    "settled": 3,
-    "won": 1,
+    "settled": 5,
+    "won": 2,
     "placed": 2,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 7,
-    "win_pct": 33,
-    "place_pct": 100
+    "pending": 5,
+    "win_pct": 40,
+    "place_pct": 80
   },
   "trainers": [
     {
       "name": "Olly Murphy",
       "w14": "15.9%",
       "p14": "52.3%",
-      "w": 1,
+      "w": 2,
       "p": 1,
       "u": 0,
-      "n": 2
+      "n": 3
     },
     {
       "name": "Harry Derham",
@@ -31,22 +31,31 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Neil Mulholland",
+      "w14": "25.0%",
+      "p14": "42.9%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
       "place_pct": "100%"
     },
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "100%"
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -66,19 +75,26 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
+    },
+    {
+      "label": "10/1+",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 2,
-      "w": 1,
+      "n": 4,
+      "w": 2,
       "win_pct": "50%",
-      "place_pct": "100%"
+      "place_pct": "75%"
     },
     {
       "label": "big (13+)",
@@ -141,13 +157,13 @@
       "trainer": "N P Mulholland",
       "stars": 4,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
+      "sp": "12/1",
+      "sp_dec": 13.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "stake": 0.66,
-      "ret": null,
-      "bank_after": 65.7
+      "ret": 0.0,
+      "bank_after": 65.04
     },
     {
       "time": "14:20",
@@ -156,13 +172,13 @@
       "trainer": "O Murphy",
       "stars": 5,
       "odds": "5/2",
-      "sp": "5/2",
-      "sp_dec": 3.5,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.66,
-      "ret": null,
-      "bank_after": 65.7
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.65,
+      "ret": 6.0,
+      "bank_after": 70.39
     },
     {
       "time": "16:30",
@@ -175,9 +191,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.66,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 65.7
+      "bank_after": 70.39
     },
     {
       "time": "17:00",
@@ -190,9 +206,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.66,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 65.7
+      "bank_after": 70.39
     },
     {
       "time": "17:30",
@@ -205,9 +221,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.66,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 65.7
+      "bank_after": 70.39
     },
     {
       "time": "19:00",
@@ -220,9 +236,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.66,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 65.7
+      "bank_after": 70.39
     },
     {
       "time": "20:00",
@@ -235,9 +251,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.66,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 65.7
+      "bank_after": 70.39
     }
   ],
   "strings": {
@@ -290,9 +306,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Henrysbrotherjack",
-      "stake": 0.66,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 65.7
+      "bank_after": 70.39
     },
     {
       "time": "18:30",
@@ -307,9 +323,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Milkin It",
-      "stake": 0.66,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 65.7
+      "bank_after": 70.39
     },
     {
       "time": "20:30",
@@ -324,9 +340,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cy Twombly",
-      "stake": 0.66,
+      "stake": 0.7,
       "ret": null,
-      "bank_after": 65.7
+      "bank_after": 70.39
     }
   ],
   "outsider_score": {
@@ -391,9 +407,9 @@
   },
   "bank": {
     "start": 59.67,
-    "end": 65.7,
-    "next_stake": 0.66,
+    "end": 70.39,
+    "next_stake": 0.7,
     "season_start": 10.0,
-    "season_end": 65.7
+    "season_end": 70.39
   }
 }
