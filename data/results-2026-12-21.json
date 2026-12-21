@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T15:00:13+00:00",
+  "generated": "2026-12-21T15:30:13+00:00",
   "score": {
     "picks": 10,
     "settled": 5,
@@ -303,7 +303,7 @@
       "odds": "14/1",
       "sp": "8/1",
       "sp_dec": 9.0,
-      "pos": 0,
+      "pos": 6,
       "res": "UNPL",
       "lost_to": "Henrysbrotherjack",
       "stake": 0.7,
@@ -379,7 +379,7 @@
       "odds": "14/1",
       "sp": "8/1",
       "sp_dec": 9.0,
-      "pos": 0,
+      "pos": 6,
       "res": "UNPL",
       "score": 8
     },
