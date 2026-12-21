@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T18:00:13+00:00",
+  "generated": "2026-12-21T19:00:18+00:00",
   "score": {
     "picks": 10,
     "settled": 8,
@@ -270,9 +270,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.68,
+      "stake": 0.67,
       "ret": null,
-      "bank_after": 67.62
+      "bank_after": 66.94
     },
     {
       "time": "20:00",
@@ -285,15 +285,15 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.68,
+      "stake": 0.67,
       "ret": null,
-      "bank_after": 67.62
+      "bank_after": 66.94
     }
   ],
   "strings": {
-    "settled": 3,
-    "win_pct": "33%",
-    "place_pct": "33%"
+    "settled": 4,
+    "win_pct": "25%",
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -352,14 +352,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "50/1",
-      "sp": "50/1",
-      "sp_dec": 51.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "40/1",
+      "sp_dec": 41.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Milkin It",
       "stake": 0.68,
-      "ret": null,
-      "bank_after": 67.62
+      "ret": 0.0,
+      "bank_after": 66.94
     },
     {
       "time": "20:30",
@@ -374,21 +374,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cy Twombly",
-      "stake": 0.68,
+      "stake": 0.67,
       "ret": null,
-      "bank_after": 67.62
+      "bank_after": 66.94
     }
   ],
   "outsider_score": {
     "strings": 5,
-    "settled": 3,
+    "settled": 4,
     "won": 1,
     "placed": 0,
-    "unplaced": 2,
+    "unplaced": 3,
     "nr": 0,
-    "pending": 2,
-    "win_pct": 33,
-    "place_pct": 33
+    "pending": 1,
+    "win_pct": 25,
+    "place_pct": 25
   },
   "super6": [
     {
@@ -441,9 +441,9 @@
   },
   "bank": {
     "start": 59.67,
-    "end": 67.62,
-    "next_stake": 0.68,
+    "end": 66.94,
+    "next_stake": 0.67,
     "season_start": 10.0,
-    "season_end": 67.62
+    "season_end": 66.94
   }
 }
