@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T14:30:14+00:00",
+  "generated": "2026-12-21T15:00:13+00:00",
   "score": {
     "picks": 10,
     "settled": 5,
@@ -193,7 +193,7 @@
       "res": "?",
       "stake": 0.7,
       "ret": null,
-      "bank_after": 70.39
+      "bank_after": 69.69
     },
     {
       "time": "17:00",
@@ -208,7 +208,7 @@
       "res": "?",
       "stake": 0.7,
       "ret": null,
-      "bank_after": 70.39
+      "bank_after": 69.69
     },
     {
       "time": "17:30",
@@ -223,7 +223,7 @@
       "res": "?",
       "stake": 0.7,
       "ret": null,
-      "bank_after": 70.39
+      "bank_after": 69.69
     },
     {
       "time": "19:00",
@@ -238,7 +238,7 @@
       "res": "?",
       "stake": 0.7,
       "ret": null,
-      "bank_after": 70.39
+      "bank_after": 69.69
     },
     {
       "time": "20:00",
@@ -253,13 +253,13 @@
       "res": "?",
       "stake": 0.7,
       "ret": null,
-      "bank_after": 70.39
+      "bank_after": 69.69
     }
   ],
   "strings": {
-    "settled": 2,
-    "win_pct": "50%",
-    "place_pct": "50%"
+    "settled": 3,
+    "win_pct": "33%",
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -301,14 +301,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "8/1",
+      "sp_dec": 9.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Henrysbrotherjack",
       "stake": 0.7,
-      "ret": null,
-      "bank_after": 70.39
+      "ret": 0.0,
+      "bank_after": 69.69
     },
     {
       "time": "18:30",
@@ -325,7 +325,7 @@
       "lost_to": "Milkin It",
       "stake": 0.7,
       "ret": null,
-      "bank_after": 70.39
+      "bank_after": 69.69
     },
     {
       "time": "20:30",
@@ -342,19 +342,19 @@
       "lost_to": "Cy Twombly",
       "stake": 0.7,
       "ret": null,
-      "bank_after": 70.39
+      "bank_after": 69.69
     }
   ],
   "outsider_score": {
     "strings": 5,
-    "settled": 2,
+    "settled": 3,
     "won": 1,
     "placed": 0,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
-    "pending": 3,
-    "win_pct": 50,
-    "place_pct": 50
+    "pending": 2,
+    "win_pct": 33,
+    "place_pct": 33
   },
   "super6": [
     {
@@ -377,10 +377,10 @@
       "trainer": "O Murphy",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "8/1",
+      "sp_dec": 9.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -399,17 +399,17 @@
   ],
   "super6_score": {
     "listed": 3,
-    "settled": 1,
+    "settled": 2,
     "won": 1,
     "placed": 0,
-    "win_pct": 100,
-    "place_pct": 100
+    "win_pct": 50,
+    "place_pct": 50
   },
   "bank": {
     "start": 59.67,
-    "end": 70.39,
+    "end": 69.69,
     "next_stake": 0.7,
     "season_start": 10.0,
-    "season_end": 70.39
+    "season_end": 69.69
   }
 }
