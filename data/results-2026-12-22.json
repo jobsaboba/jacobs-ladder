@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-22T13:00:05+00:00",
+  "score": {
+    "picks": 5,
+    "settled": 1,
+    "won": 1,
+    "placed": 0,
+    "unplaced": 0,
+    "nr": 0,
+    "void": 0,
+    "pending": 4,
+    "win_pct": 100,
+    "place_pct": 100
+  },
+  "trainers": [
+    {
+      "name": "Charlie Longsdon",
+      "w14": "28.6%",
+      "p14": "57.1%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
+    }
+  ],
+  "stars": [
+    {
+      "stars": 5,
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    }
+  ],
+  "odds": [
+    {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    }
+  ],
+  "fields": [
+    {
+      "label": "small (≤8)",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    }
+  ],
+  "picks": [
+    {
+      "time": "12:15",
+      "meeting": "Sedgefield",
+      "horse": "Mysterland",
+      "trainer": "C E Longsdon",
+      "stars": 5,
+      "odds": "3/1",
+      "sp": "2/1",
+      "sp_dec": 3.0,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.71,
+      "ret": 3.0,
+      "bank_after": 73.75
+    },
+    {
+      "time": "14:45",
+      "meeting": "Sedgefield",
+      "horse": "Luckie Devil",
+      "trainer": "N G Richards",
+      "stars": 5,
+      "odds": "6/4",
+      "sp": "6/4",
+      "sp_dec": 2.5,
+      "pos": 0,
+      "res": "?",
+      "stake": 0.74,
+      "ret": null,
+      "bank_after": 73.75
+    },
+    {
+      "time": "16:30",
+      "meeting": "Wolverhampton",
+      "horse": "Why Not Win",
+      "trainer": "C Johnston",
+      "stars": 4,
+      "odds": "5/2",
+      "sp": "5/2",
+      "sp_dec": 3.5,
+      "pos": 0,
+      "res": "?",
+      "stake": 0.74,
+      "ret": null,
+      "bank_after": 73.75
+    },
+    {
+      "time": "17:30",
+      "meeting": "Wolverhampton",
+      "horse": "Samra Green",
+      "trainer": "K R Burke",
+      "stars": 4,
+      "odds": "6/4",
+      "sp": "6/4",
+      "sp_dec": 2.5,
+      "pos": 0,
+      "res": "?",
+      "stake": 0.74,
+      "ret": null,
+      "bank_after": 73.75
+    },
+    {
+      "time": "19:30",
+      "meeting": "Wolverhampton",
+      "horse": "Mighty Vega",
+      "trainer": "S Dixon",
+      "stars": 4,
+      "odds": "15/2",
+      "sp": "15/2",
+      "sp_dec": 8.5,
+      "pos": 0,
+      "res": "?",
+      "stake": 0.74,
+      "ret": null,
+      "bank_after": 73.75
+    }
+  ],
+  "strings": null,
+  "outsiders": [],
+  "outsider_score": {
+    "strings": 0,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "unplaced": 0,
+    "nr": 0,
+    "pending": 0,
+    "win_pct": null,
+    "place_pct": null
+  },
+  "super6": [],
+  "super6_score": null,
+  "bank": {
+    "start": 71.46,
+    "end": 73.75,
+    "next_stake": 0.74,
+    "season_start": 10.0,
+    "season_end": 73.75
+  }
+}
