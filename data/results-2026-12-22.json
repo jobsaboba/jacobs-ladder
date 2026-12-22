@@ -1,15 +1,15 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T13:00:05+00:00",
+  "generated": "2026-12-22T15:00:06+00:00",
   "score": {
     "picks": 5,
-    "settled": 1,
-    "won": 1,
+    "settled": 2,
+    "won": 2,
     "placed": 0,
     "unplaced": 0,
     "nr": 0,
     "void": 0,
-    "pending": 4,
+    "pending": 3,
     "win_pct": 100,
     "place_pct": 100
   },
@@ -22,18 +22,34 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Nicky Richards",
+      "w14": "33.3%",
+      "p14": "58.3%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
     }
   ],
   "odds": [
+    {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "label": "2/1–5/1",
       "n": 1,
@@ -45,8 +61,8 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
     }
@@ -74,13 +90,13 @@
       "trainer": "N G Richards",
       "stars": 5,
       "odds": "6/4",
-      "sp": "6/4",
-      "sp_dec": 2.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "6/5",
+      "sp_dec": 2.2,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.74,
-      "ret": null,
-      "bank_after": 73.75
+      "ret": 2.2,
+      "bank_after": 75.21
     },
     {
       "time": "16:30",
@@ -93,9 +109,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.74,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 73.75
+      "bank_after": 75.21
     },
     {
       "time": "17:30",
@@ -108,9 +124,9 @@
       "sp_dec": 2.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.74,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 73.75
+      "bank_after": 75.21
     },
     {
       "time": "19:30",
@@ -123,9 +139,9 @@
       "sp_dec": 8.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.74,
+      "stake": 0.75,
       "ret": null,
-      "bank_after": 73.75
+      "bank_after": 75.21
     }
   ],
   "strings": null,
@@ -145,9 +161,9 @@
   "super6_score": null,
   "bank": {
     "start": 71.46,
-    "end": 73.75,
-    "next_stake": 0.74,
+    "end": 75.21,
+    "next_stake": 0.75,
     "season_start": 10.0,
-    "season_end": 73.75
+    "season_end": 75.21
   }
 }
