@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T15:30:32+00:00",
+  "generated": "2026-12-26T16:00:27+00:00",
   "score": {
     "picks": 10,
     "settled": 9,
@@ -125,17 +125,17 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 7,
+      "n": 6,
       "w": 1,
-      "win_pct": "14%",
-      "place_pct": "29%"
+      "win_pct": "17%",
+      "place_pct": "33%"
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
-      "place_pct": "50%"
+      "win_pct": "33%",
+      "place_pct": "33%"
     }
   ],
   "picks": [
@@ -285,15 +285,15 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.71
+      "bank_after": 60.84
     }
   ],
   "strings": {
-    "settled": 14,
+    "settled": 17,
     "win_pct": "0%",
-    "place_pct": "14%"
+    "place_pct": "12%"
   },
   "outsiders": [
     {
@@ -536,14 +536,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Champion Lawman",
       "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.71
+      "ret": 0.0,
+      "bank_after": 62.08
     },
     {
       "time": "15:39",
@@ -553,14 +553,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "50/1",
+      "sp_dec": 51.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Champion Lawman",
       "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.71
+      "ret": 0.0,
+      "bank_after": 61.45
     },
     {
       "time": "15:40",
@@ -570,14 +570,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
+      "sp": "22/1",
+      "sp_dec": 23.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Mayhem Mya",
-      "stake": 0.63,
-      "ret": null,
-      "bank_after": 62.71
+      "stake": 0.61,
+      "ret": 0.0,
+      "bank_after": 60.84
     },
     {
       "time": "16:30",
@@ -592,9 +592,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Solarize",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.71
+      "bank_after": 60.84
     },
     {
       "time": "17:30",
@@ -609,21 +609,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Wadacre Geisha",
-      "stake": 0.63,
+      "stake": 0.61,
       "ret": null,
-      "bank_after": 62.71
+      "bank_after": 60.84
     }
   ],
   "outsider_score": {
     "strings": 19,
-    "settled": 14,
+    "settled": 17,
     "won": 0,
     "placed": 2,
-    "unplaced": 12,
+    "unplaced": 15,
     "nr": 0,
-    "pending": 5,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 14
+    "place_pct": 12
   },
   "super6": [
     {
@@ -698,26 +698,26 @@
       "trainer": "C Johnston",
       "stars": 3,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "22/1",
+      "sp_dec": 23.0,
+      "pos": 7,
+      "res": "UNPL",
       "score": 8
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
     "placed": 2,
     "win_pct": 0,
-    "place_pct": 40
+    "place_pct": 33
   },
   "bank": {
     "start": 72.98,
-    "end": 62.71,
-    "next_stake": 0.63,
+    "end": 60.84,
+    "next_stake": 0.61,
     "season_start": 10.0,
-    "season_end": 62.71
+    "season_end": 60.84
   }
 }
