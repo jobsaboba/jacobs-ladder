@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T13:30:20+00:00",
+  "generated": "2026-12-26T14:00:19+00:00",
   "score": {
     "picks": 10,
     "settled": 4,
@@ -167,9 +167,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "14:10",
@@ -182,9 +182,9 @@
       "sp_dec": 2.375,
       "pos": 0,
       "res": "?",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "14:25",
@@ -197,9 +197,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "15:17",
@@ -212,9 +212,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "15:22",
@@ -227,9 +227,9 @@
       "sp_dec": 7.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "16:30",
@@ -242,15 +242,15 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     }
   ],
   "strings": {
-    "settled": 5,
+    "settled": 6,
     "win_pct": "0%",
-    "place_pct": "20%"
+    "place_pct": "17%"
   },
   "outsiders": [
     {
@@ -345,12 +345,12 @@
       "odds": "10/1",
       "sp": "14/1",
       "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Talk In The Park",
       "stake": 0.69,
-      "ret": null,
-      "bank_after": 69.01
+      "ret": 0.0,
+      "bank_after": 68.32
     },
     {
       "time": "14:00",
@@ -365,9 +365,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Warrant Holder",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "14:00",
@@ -382,9 +382,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Warrant Holder",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "14:00",
@@ -413,9 +413,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Wait For This",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "14:15",
@@ -430,9 +430,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Twoshotsoftequila",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "14:35",
@@ -447,9 +447,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Factual",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "14:43",
@@ -464,9 +464,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Found A Diamond",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "15:17",
@@ -481,9 +481,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Dilrisk",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "15:39",
@@ -498,9 +498,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Champion Lawman",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "15:39",
@@ -515,9 +515,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Champion Lawman",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "15:40",
@@ -532,9 +532,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mayhem Mya",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "16:30",
@@ -549,9 +549,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Solarize",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     },
     {
       "time": "17:30",
@@ -566,21 +566,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Wadacre Geisha",
-      "stake": 0.69,
+      "stake": 0.68,
       "ret": null,
-      "bank_after": 69.01
+      "bank_after": 68.32
     }
   ],
   "outsider_score": {
     "strings": 19,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
     "placed": 1,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 0,
-    "pending": 14,
+    "pending": 13,
     "win_pct": 0,
-    "place_pct": 20
+    "place_pct": 17
   },
   "super6": [
     {
@@ -605,8 +605,8 @@
       "odds": "10/1",
       "sp": "14/1",
       "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 4,
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -664,17 +664,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 100
+    "place_pct": 50
   },
   "bank": {
     "start": 72.98,
-    "end": 69.01,
-    "next_stake": 0.69,
+    "end": 68.32,
+    "next_stake": 0.68,
     "season_start": 10.0,
-    "season_end": 69.01
+    "season_end": 68.32
   }
 }
