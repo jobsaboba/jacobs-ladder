@@ -1,16 +1,16 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T13:00:19+00:00",
+  "generated": "2026-12-26T13:30:20+00:00",
   "score": {
     "picks": 10,
-    "settled": 2,
+    "settled": 4,
     "won": 1,
-    "placed": 0,
-    "unplaced": 1,
+    "placed": 1,
+    "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 8,
-    "win_pct": 50,
+    "pending": 6,
+    "win_pct": 25,
     "place_pct": 50
   },
   "trainers": [
@@ -19,9 +19,9 @@
       "w14": "37.5%",
       "p14": "75.0%",
       "w": 1,
-      "p": 0,
+      "p": 1,
       "u": 0,
-      "n": 1
+      "n": 2
     },
     {
       "name": "Harry Derham",
@@ -29,8 +29,8 @@
       "p14": "76.9%",
       "w": 0,
       "p": 0,
-      "u": 1,
-      "n": 1
+      "u": 2,
+      "n": 2
     }
   ],
   "stars": [
@@ -43,9 +43,16 @@
     },
     {
       "stars": 4,
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
+      "win_pct": "50%",
+      "place_pct": "50%"
+    },
+    {
+      "stars": 3,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
       "place_pct": "100%"
     }
   ],
@@ -56,9 +63,30 @@
       "w": 1,
       "win_pct": "50%",
       "place_pct": "50%"
+    },
+    {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
     }
   ],
   "fields": [
+    {
+      "label": "small (≤8)",
+      "n": 2,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "50%"
+    },
     {
       "label": "mid (9–12)",
       "n": 2,
@@ -105,13 +133,13 @@
       "trainer": "Jamie Snowden",
       "stars": 3,
       "odds": "9/2",
-      "sp": "9/2",
-      "sp_dec": 5.5,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.71,
-      "ret": null,
-      "bank_after": 71.12
+      "sp": "13/2",
+      "sp_dec": 7.5,
+      "pos": 3,
+      "res": "PLACE",
+      "stake": 0.7,
+      "ret": 0.0,
+      "bank_after": 69.71
     },
     {
       "time": "13:20",
@@ -120,13 +148,13 @@
       "trainer": "Harry Derham",
       "stars": 4,
       "odds": "11/8",
-      "sp": "11/8",
-      "sp_dec": 2.375,
+      "sp": "2/1",
+      "sp_dec": 3.0,
       "pos": 0,
-      "res": "?",
-      "stake": 0.71,
-      "ret": null,
-      "bank_after": 71.12
+      "res": "UNPL",
+      "stake": 0.7,
+      "ret": 0.0,
+      "bank_after": 69.01
     },
     {
       "time": "14:00",
@@ -139,9 +167,9 @@
       "sp_dec": 2.75,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "14:10",
@@ -154,9 +182,9 @@
       "sp_dec": 2.375,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "14:25",
@@ -169,9 +197,9 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "15:17",
@@ -184,9 +212,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "15:22",
@@ -199,9 +227,9 @@
       "sp_dec": 7.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "16:30",
@@ -214,15 +242,15 @@
       "sp_dec": 4.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     }
   ],
   "strings": {
-    "settled": 4,
+    "settled": 5,
     "win_pct": "0%",
-    "place_pct": "25%"
+    "place_pct": "20%"
   },
   "outsiders": [
     {
@@ -300,12 +328,12 @@
       "odds": "20/1",
       "sp": "50/1",
       "sp_dec": 51.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 8,
+      "res": "UNPL",
       "lost_to": "Danteslastword",
       "stake": 0.71,
-      "ret": null,
-      "bank_after": 71.12
+      "ret": 0.0,
+      "bank_after": 70.41
     },
     {
       "time": "13:23",
@@ -315,14 +343,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "14/1",
+      "sp_dec": 15.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Talk In The Park",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "14:00",
@@ -337,9 +365,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Warrant Holder",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "14:00",
@@ -354,9 +382,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Warrant Holder",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "14:00",
@@ -385,9 +413,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Wait For This",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "14:15",
@@ -402,9 +430,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Twoshotsoftequila",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "14:35",
@@ -419,9 +447,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Factual",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "14:43",
@@ -436,9 +464,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Found A Diamond",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "15:17",
@@ -453,9 +481,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Dilrisk",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "15:39",
@@ -470,9 +498,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Champion Lawman",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "15:39",
@@ -487,9 +515,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Champion Lawman",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "15:40",
@@ -504,9 +532,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Mayhem Mya",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "16:30",
@@ -521,9 +549,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Solarize",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     },
     {
       "time": "17:30",
@@ -538,21 +566,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Wadacre Geisha",
-      "stake": 0.71,
+      "stake": 0.69,
       "ret": null,
-      "bank_after": 71.12
+      "bank_after": 69.01
     }
   ],
   "outsider_score": {
     "strings": 19,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 1,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
-    "pending": 15,
+    "pending": 14,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 20
   },
   "super6": [
     {
@@ -575,8 +603,8 @@
       "trainer": "R O'Sullivan",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
+      "sp": "14/1",
+      "sp_dec": 15.0,
       "pos": 0,
       "res": "?",
       "score": 8
@@ -644,9 +672,9 @@
   },
   "bank": {
     "start": 72.98,
-    "end": 71.12,
-    "next_stake": 0.71,
+    "end": 69.01,
+    "next_stake": 0.69,
     "season_start": 10.0,
-    "season_end": 71.12
+    "season_end": 69.01
   }
 }
