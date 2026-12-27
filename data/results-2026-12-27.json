@@ -1,19 +1,28 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T14:00:25+00:00",
+  "generated": "2026-12-27T14:30:24+00:00",
   "score": {
     "picks": 14,
-    "settled": 8,
+    "settled": 9,
     "won": 2,
-    "placed": 4,
+    "placed": 5,
     "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 6,
-    "win_pct": 25,
-    "place_pct": 75
+    "pending": 5,
+    "win_pct": 22,
+    "place_pct": 78
   },
   "trainers": [
+    {
+      "name": "Harry Derham",
+      "w14": "25.0%",
+      "p14": "75.0%",
+      "w": 0,
+      "p": 2,
+      "u": 1,
+      "n": 3
+    },
     {
       "name": "Jamie Snowden",
       "w14": "42.9%",
@@ -22,15 +31,6 @@
       "p": 0,
       "u": 1,
       "n": 3
-    },
-    {
-      "name": "Harry Derham",
-      "w14": "25.0%",
-      "p14": "75.0%",
-      "w": 0,
-      "p": 1,
-      "u": 1,
-      "n": 2
     },
     {
       "name": "Emma Lavelle",
@@ -61,6 +61,13 @@
     }
   ],
   "stars": [
+    {
+      "stars": 5,
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
     {
       "stars": 4,
       "n": 5,
@@ -93,10 +100,10 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "50%"
     },
     {
       "label": "10/1+",
@@ -116,9 +123,9 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
+      "n": 3,
       "w": 1,
-      "win_pct": "50%",
+      "win_pct": "33%",
       "place_pct": "100%"
     },
     {
@@ -257,13 +264,13 @@
       "trainer": "Harry Derham",
       "stars": 5,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "6/1",
+      "sp_dec": 7.0,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.55,
-      "ret": null,
-      "bank_after": 54.65
+      "ret": 0.0,
+      "bank_after": 54.1
     },
     {
       "time": "14:25",
@@ -272,13 +279,13 @@
       "trainer": "R Menzies",
       "stars": 3,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
+      "sp": "7/1",
+      "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "14:30",
@@ -291,9 +298,9 @@
       "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "15:15",
@@ -306,9 +313,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "15:30",
@@ -321,9 +328,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "15:37",
@@ -336,13 +343,13 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     }
   ],
   "strings": {
-    "settled": 9,
+    "settled": 10,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -502,14 +509,14 @@
       "string": "1st",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Katie's Melody",
       "stake": 0.55,
-      "ret": null,
-      "bank_after": 54.65
+      "ret": 0.0,
+      "bank_after": 53.55
     },
     {
       "time": "14:35",
@@ -524,9 +531,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Slurricane",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "14:40",
@@ -541,9 +548,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Nels Son",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "15:05",
@@ -558,9 +565,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Forever Perfect",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "15:05",
@@ -575,9 +582,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Forever Perfect",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "15:05",
@@ -606,9 +613,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Gallivanted",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     },
     {
       "time": "15:37",
@@ -623,19 +630,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Basics",
-      "stake": 0.55,
+      "stake": 0.54,
       "ret": null,
-      "bank_after": 54.65
+      "bank_after": 53.55
     }
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 9,
+    "settled": 10,
     "won": 0,
     "placed": 0,
-    "unplaced": 9,
+    "unplaced": 10,
     "nr": 1,
-    "pending": 7,
+    "pending": 6,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -673,10 +680,10 @@
       "trainer": "Miss E C Lavelle",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 4,
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -721,7 +728,7 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
@@ -729,9 +736,9 @@
   },
   "bank": {
     "start": 59.02,
-    "end": 54.65,
-    "next_stake": 0.55,
+    "end": 53.55,
+    "next_stake": 0.54,
     "season_start": 10.0,
-    "season_end": 54.65
+    "season_end": 53.55
   }
 }
