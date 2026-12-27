@@ -1,19 +1,28 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T13:00:21+00:00",
+  "generated": "2026-12-27T13:30:20+00:00",
   "score": {
     "picks": 14,
-    "settled": 4,
+    "settled": 5,
     "won": 2,
     "placed": 1,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 10,
-    "win_pct": 50,
-    "place_pct": 75
+    "pending": 9,
+    "win_pct": 40,
+    "place_pct": 60
   },
   "trainers": [
+    {
+      "name": "Jamie Snowden",
+      "w14": "42.9%",
+      "p14": "78.6%",
+      "w": 2,
+      "p": 0,
+      "u": 1,
+      "n": 3
+    },
     {
       "name": "Harry Derham",
       "w14": "25.0%",
@@ -22,24 +31,15 @@
       "p": 1,
       "u": 1,
       "n": 2
-    },
-    {
-      "name": "Jamie Snowden",
-      "w14": "42.9%",
-      "p14": "78.6%",
-      "w": 2,
-      "p": 0,
-      "u": 0,
-      "n": 2
     }
   ],
   "stars": [
     {
       "stars": 4,
-      "n": 3,
+      "n": 4,
       "w": 2,
-      "win_pct": "67%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "75%"
     },
     {
       "stars": 3,
@@ -58,6 +58,13 @@
       "place_pct": "100%"
     },
     {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
+    {
       "label": "10/1+",
       "n": 1,
       "w": 0,
@@ -68,10 +75,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "label": "mid (9–12)",
@@ -156,13 +163,13 @@
       "trainer": "Jamie Snowden",
       "stars": 4,
       "odds": "11/2",
-      "sp": "11/2",
-      "sp_dec": 6.5,
+      "sp": "6/1",
+      "sp_dec": 7.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "stake": 0.59,
-      "ret": null,
-      "bank_after": 58.66
+      "ret": 0.0,
+      "bank_after": 58.07
     },
     {
       "time": "13:30",
@@ -175,9 +182,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "13:50",
@@ -190,9 +197,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "13:55",
@@ -205,9 +212,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "14:05",
@@ -220,9 +227,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "14:25",
@@ -235,9 +242,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "14:30",
@@ -250,9 +257,9 @@
       "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "15:15",
@@ -265,9 +272,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "15:30",
@@ -280,9 +287,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "15:37",
@@ -295,13 +302,13 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     }
   ],
   "strings": {
-    "settled": 6,
+    "settled": 8,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -410,14 +417,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "40/1",
+      "sp_dec": 41.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Leonato",
       "stake": 0.59,
-      "ret": null,
-      "bank_after": 58.66
+      "ret": 0.0,
+      "bank_after": 57.48
     },
     {
       "time": "13:17",
@@ -427,14 +434,14 @@
       "string": "1st",
       "stars": 1,
       "odds": "66/1",
-      "sp": "66/1",
-      "sp_dec": 67.0,
+      "sp": "250/1",
+      "sp_dec": 251.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Leonato",
       "stake": 0.59,
-      "ret": null,
-      "bank_after": 58.66
+      "ret": 0.0,
+      "bank_after": 56.89
     },
     {
       "time": "13:45",
@@ -449,9 +456,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "King Califet",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "14:05",
@@ -466,9 +473,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Katie's Melody",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "14:35",
@@ -483,9 +490,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Slurricane",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "14:40",
@@ -500,9 +507,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Nels Son",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "15:05",
@@ -517,9 +524,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Forever Perfect",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "15:05",
@@ -534,9 +541,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Forever Perfect",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "15:05",
@@ -565,9 +572,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Gallivanted",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     },
     {
       "time": "15:37",
@@ -582,19 +589,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Basics",
-      "stake": 0.59,
+      "stake": 0.57,
       "ret": null,
-      "bank_after": 58.66
+      "bank_after": 56.89
     }
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 6,
+    "settled": 8,
     "won": 0,
     "placed": 0,
-    "unplaced": 6,
+    "unplaced": 8,
     "nr": 1,
-    "pending": 10,
+    "pending": 8,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -688,9 +695,9 @@
   },
   "bank": {
     "start": 59.02,
-    "end": 58.66,
-    "next_stake": 0.59,
+    "end": 56.89,
+    "next_stake": 0.57,
     "season_start": 10.0,
-    "season_end": 58.66
+    "season_end": 56.89
   }
 }
