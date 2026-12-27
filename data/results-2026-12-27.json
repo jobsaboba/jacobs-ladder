@@ -1,17 +1,17 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T14:30:24+00:00",
+  "generated": "2026-12-27T15:00:20+00:00",
   "score": {
     "picks": 14,
-    "settled": 9,
-    "won": 2,
+    "settled": 11,
+    "won": 3,
     "placed": 5,
-    "unplaced": 2,
+    "unplaced": 3,
     "nr": 0,
     "void": 0,
-    "pending": 5,
-    "win_pct": 22,
-    "place_pct": 78
+    "pending": 3,
+    "win_pct": 27,
+    "place_pct": 73
   },
   "trainers": [
     {
@@ -58,14 +58,32 @@
       "p": 1,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Rebecca Menzies",
+      "w14": "17.6%",
+      "p14": "35.3%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
+    },
+    {
+      "name": "K R Burke",
+      "w14": "50.0%",
+      "p14": "80.0%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
       "place_pct": "100%"
     },
     {
@@ -77,18 +95,18 @@
     },
     {
       "stars": 3,
-      "n": 3,
+      "n": 4,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "67%"
+      "place_pct": "50%"
     }
   ],
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 3,
-      "w": 2,
-      "win_pct": "67%",
+      "n": 4,
+      "w": 3,
+      "win_pct": "75%",
       "place_pct": "100%"
     },
     {
@@ -100,10 +118,10 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "33%"
     },
     {
       "label": "10/1+",
@@ -116,10 +134,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 5,
-      "w": 1,
-      "win_pct": "20%",
-      "place_pct": "80%"
+      "n": 7,
+      "w": 2,
+      "win_pct": "29%",
+      "place_pct": "71%"
     },
     {
       "label": "mid (9–12)",
@@ -281,11 +299,11 @@
       "odds": "5/1",
       "sp": "7/1",
       "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "pos": 6,
+      "res": "UNPL",
       "stake": 0.54,
-      "ret": null,
-      "bank_after": 53.55
+      "ret": 0.0,
+      "bank_after": 53.01
     },
     {
       "time": "14:30",
@@ -294,13 +312,13 @@
       "trainer": "K R Burke",
       "stars": 5,
       "odds": "11/10",
-      "sp": "11/10",
-      "sp_dec": 2.1,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.54,
-      "ret": null,
-      "bank_after": 53.55
+      "sp": "2/5",
+      "sp_dec": 1.4,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.53,
+      "ret": 1.4,
+      "bank_after": 53.88
     },
     {
       "time": "15:15",
@@ -313,9 +331,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.54,
+      "stake": 0.53,
       "ret": null,
-      "bank_after": 53.55
+      "bank_after": 52.81
     },
     {
       "time": "15:30",
@@ -328,9 +346,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.54,
+      "stake": 0.53,
       "ret": null,
-      "bank_after": 53.55
+      "bank_after": 52.81
     },
     {
       "time": "15:37",
@@ -343,13 +361,13 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.54,
+      "stake": 0.53,
       "ret": null,
-      "bank_after": 53.55
+      "bank_after": 52.81
     }
   ],
   "strings": {
-    "settled": 10,
+    "settled": 12,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -526,14 +544,14 @@
       "string": "1st",
       "stars": 5,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/1",
+      "sp_dec": 12.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Slurricane",
       "stake": 0.54,
-      "ret": null,
-      "bank_after": 53.55
+      "ret": 0.0,
+      "bank_after": 53.34
     },
     {
       "time": "14:40",
@@ -543,14 +561,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
+      "sp": "33/1",
+      "sp_dec": 34.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Nels Son",
-      "stake": 0.54,
-      "ret": null,
-      "bank_after": 53.55
+      "stake": 0.53,
+      "ret": 0.0,
+      "bank_after": 52.81
     },
     {
       "time": "15:05",
@@ -565,9 +583,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Forever Perfect",
-      "stake": 0.54,
+      "stake": 0.53,
       "ret": null,
-      "bank_after": 53.55
+      "bank_after": 52.81
     },
     {
       "time": "15:05",
@@ -582,9 +600,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Forever Perfect",
-      "stake": 0.54,
+      "stake": 0.53,
       "ret": null,
-      "bank_after": 53.55
+      "bank_after": 52.81
     },
     {
       "time": "15:05",
@@ -613,9 +631,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Gallivanted",
-      "stake": 0.54,
+      "stake": 0.53,
       "ret": null,
-      "bank_after": 53.55
+      "bank_after": 52.81
     },
     {
       "time": "15:37",
@@ -630,19 +648,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Basics",
-      "stake": 0.54,
+      "stake": 0.53,
       "ret": null,
-      "bank_after": 53.55
+      "bank_after": 52.81
     }
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 10,
+    "settled": 12,
     "won": 0,
     "placed": 0,
-    "unplaced": 10,
+    "unplaced": 12,
     "nr": 1,
-    "pending": 6,
+    "pending": 4,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -693,10 +711,10 @@
       "trainer": "R O'Sullivan",
       "stars": 5,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/1",
+      "sp_dec": 12.0,
+      "pos": 10,
+      "res": "UNPL",
       "score": 12
     },
     {
@@ -728,7 +746,7 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
@@ -736,9 +754,9 @@
   },
   "bank": {
     "start": 59.02,
-    "end": 53.55,
-    "next_stake": 0.54,
+    "end": 52.81,
+    "next_stake": 0.53,
     "season_start": 10.0,
-    "season_end": 53.55
+    "season_end": 52.81
   }
 }
