@@ -1,17 +1,17 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T13:30:20+00:00",
+  "generated": "2026-12-27T14:00:25+00:00",
   "score": {
     "picks": 14,
-    "settled": 5,
+    "settled": 8,
     "won": 2,
-    "placed": 1,
+    "placed": 4,
     "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 9,
-    "win_pct": 40,
-    "place_pct": 60
+    "pending": 6,
+    "win_pct": 25,
+    "place_pct": 75
   },
   "trainers": [
     {
@@ -31,22 +31,49 @@
       "p": 1,
       "u": 1,
       "n": 2
+    },
+    {
+      "name": "Emma Lavelle",
+      "w14": "28.6%",
+      "p14": "64.3%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
+    },
+    {
+      "name": "Nicky Richards",
+      "w14": "37.5%",
+      "p14": "50.0%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
+    },
+    {
+      "name": "John Mackie",
+      "w14": "33.3%",
+      "p14": "44.4%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 4,
-      "n": 4,
+      "n": 5,
       "w": 2,
-      "win_pct": "50%",
-      "place_pct": "75%"
+      "win_pct": "40%",
+      "place_pct": "80%"
     },
     {
       "stars": 3,
-      "n": 1,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "67%"
     }
   ],
   "odds": [
@@ -58,6 +85,13 @@
       "place_pct": "100%"
     },
     {
+      "label": "2/1–5/1",
+      "n": 2,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
+    {
       "label": "5/1–10/1",
       "n": 1,
       "w": 0,
@@ -66,19 +100,19 @@
     },
     {
       "label": "10/1+",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "0%"
+      "place_pct": "50%"
     }
   ],
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 2,
+      "n": 5,
       "w": 1,
-      "win_pct": "50%",
-      "place_pct": "50%"
+      "win_pct": "20%",
+      "place_pct": "80%"
     },
     {
       "label": "mid (9–12)",
@@ -178,13 +212,13 @@
       "trainer": "Miss E C Lavelle",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 3,
+      "res": "PLACE",
       "stake": 0.57,
-      "ret": null,
-      "bank_after": 56.89
+      "ret": 0.0,
+      "bank_after": 56.32
     },
     {
       "time": "13:50",
@@ -193,13 +227,13 @@
       "trainer": "N G Richards",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.57,
-      "ret": null,
-      "bank_after": 56.89
+      "sp": "2/1",
+      "sp_dec": 3.0,
+      "pos": 2,
+      "res": "PLACE",
+      "stake": 0.56,
+      "ret": 0.0,
+      "bank_after": 55.2
     },
     {
       "time": "13:55",
@@ -208,13 +242,13 @@
       "trainer": "J Mackie",
       "stars": 3,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.57,
-      "ret": null,
-      "bank_after": 56.89
+      "sp": "14/1",
+      "sp_dec": 15.0,
+      "pos": 3,
+      "res": "PLACE",
+      "stake": 0.55,
+      "ret": 0.0,
+      "bank_after": 54.65
     },
     {
       "time": "14:05",
@@ -227,9 +261,9 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "14:25",
@@ -242,9 +276,9 @@
       "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "14:30",
@@ -257,9 +291,9 @@
       "sp_dec": 2.1,
       "pos": 0,
       "res": "?",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "15:15",
@@ -272,9 +306,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "15:30",
@@ -287,9 +321,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "15:37",
@@ -302,13 +336,13 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     }
   ],
   "strings": {
-    "settled": 8,
+    "settled": 9,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -454,11 +488,11 @@
       "sp": "12/1",
       "sp_dec": 13.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "King Califet",
-      "stake": 0.57,
-      "ret": null,
-      "bank_after": 56.89
+      "stake": 0.56,
+      "ret": 0.0,
+      "bank_after": 55.76
     },
     {
       "time": "14:05",
@@ -473,9 +507,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Katie's Melody",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "14:35",
@@ -490,9 +524,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Slurricane",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "14:40",
@@ -507,9 +541,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Nels Son",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "15:05",
@@ -524,9 +558,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Forever Perfect",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "15:05",
@@ -541,9 +575,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Forever Perfect",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "15:05",
@@ -572,9 +606,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Gallivanted",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     },
     {
       "time": "15:37",
@@ -589,19 +623,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Basics",
-      "stake": 0.57,
+      "stake": 0.55,
       "ret": null,
-      "bank_after": 56.89
+      "bank_after": 54.65
     }
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 8,
+    "settled": 9,
     "won": 0,
     "placed": 0,
-    "unplaced": 8,
+    "unplaced": 9,
     "nr": 1,
-    "pending": 8,
+    "pending": 7,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -695,9 +729,9 @@
   },
   "bank": {
     "start": 59.02,
-    "end": 56.89,
-    "next_stake": 0.57,
+    "end": 54.65,
+    "next_stake": 0.55,
     "season_start": 10.0,
-    "season_end": 56.89
+    "season_end": 54.65
   }
 }
