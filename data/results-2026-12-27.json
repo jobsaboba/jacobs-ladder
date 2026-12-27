@@ -1,17 +1,17 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T15:00:20+00:00",
+  "generated": "2026-12-27T15:30:24+00:00",
   "score": {
     "picks": 14,
-    "settled": 11,
+    "settled": 12,
     "won": 3,
     "placed": 5,
-    "unplaced": 3,
+    "unplaced": 4,
     "nr": 0,
     "void": 0,
-    "pending": 3,
-    "win_pct": 27,
-    "place_pct": 73
+    "pending": 2,
+    "win_pct": 25,
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -20,8 +20,8 @@
       "p14": "75.0%",
       "w": 0,
       "p": 2,
-      "u": 1,
-      "n": 3
+      "u": 2,
+      "n": 4
     },
     {
       "name": "Jamie Snowden",
@@ -95,10 +95,10 @@
     },
     {
       "stars": 3,
-      "n": 4,
+      "n": 5,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "40%"
     }
   ],
   "odds": [
@@ -125,10 +125,10 @@
     },
     {
       "label": "10/1+",
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
-      "place_pct": "50%"
+      "place_pct": "33%"
     }
   ],
   "fields": [
@@ -141,10 +141,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "100%"
+      "win_pct": "25%",
+      "place_pct": "75%"
     },
     {
       "label": "big (13+)",
@@ -327,13 +327,13 @@
       "trainer": "Harry Derham",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
+      "sp": "33/1",
+      "sp_dec": 34.0,
       "pos": 0,
-      "res": "?",
-      "stake": 0.53,
-      "ret": null,
-      "bank_after": 52.81
+      "res": "UNPL",
+      "stake": 0.52,
+      "ret": 0.0,
+      "bank_after": 51.23
     },
     {
       "time": "15:30",
@@ -346,9 +346,9 @@
       "sp_dec": 7.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.53,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 52.81
+      "bank_after": 50.71
     },
     {
       "time": "15:37",
@@ -361,15 +361,15 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.53,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 52.81
+      "bank_after": 50.71
     }
   ],
   "strings": {
-    "settled": 12,
+    "settled": 15,
     "win_pct": "0%",
-    "place_pct": "0%"
+    "place_pct": "13%"
   },
   "outsiders": [
     {
@@ -578,14 +578,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "14/1",
+      "sp_dec": 15.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Forever Perfect",
       "stake": 0.53,
-      "ret": null,
-      "bank_after": 52.81
+      "ret": 0.0,
+      "bank_after": 52.28
     },
     {
       "time": "15:05",
@@ -595,14 +595,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/1",
+      "sp_dec": 8.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Forever Perfect",
       "stake": 0.53,
-      "ret": null,
-      "bank_after": 52.81
+      "ret": 0.0,
+      "bank_after": 51.75
     },
     {
       "time": "15:05",
@@ -626,14 +626,14 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Gallivanted",
-      "stake": 0.53,
-      "ret": null,
-      "bank_after": 52.81
+      "stake": 0.52,
+      "ret": 0.0,
+      "bank_after": 50.71
     },
     {
       "time": "15:37",
@@ -648,21 +648,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Basics",
-      "stake": 0.53,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 52.81
+      "bank_after": 50.71
     }
   ],
   "outsider_score": {
     "strings": 17,
-    "settled": 12,
+    "settled": 15,
     "won": 0,
-    "placed": 0,
-    "unplaced": 12,
+    "placed": 2,
+    "unplaced": 13,
     "nr": 1,
-    "pending": 4,
+    "pending": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 13
   },
   "super6": [
     {
@@ -724,10 +724,10 @@
       "trainer": "R Menzies",
       "stars": 3,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "14/1",
+      "sp_dec": 15.0,
+      "pos": 4,
+      "res": "UNPL",
       "score": 8
     },
     {
@@ -737,26 +737,26 @@
       "trainer": "N P Mulholland",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 2,
+      "res": "PLACE",
       "score": 6
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 4,
+    "settled": 6,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 17
   },
   "bank": {
     "start": 59.02,
-    "end": 52.81,
-    "next_stake": 0.53,
+    "end": 50.71,
+    "next_stake": 0.51,
     "season_start": 10.0,
-    "season_end": 52.81
+    "season_end": 50.71
   }
 }
