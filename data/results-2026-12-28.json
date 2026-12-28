@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated": "2026-12-28T16:30:17+00:00",
+  "generated": "2026-12-28T17:30:20+00:00",
   "score": {
     "picks": 10,
     "settled": 10,
@@ -300,9 +300,9 @@
     }
   ],
   "strings": {
-    "settled": 9,
-    "win_pct": "0%",
-    "place_pct": "11%"
+    "settled": 10,
+    "win_pct": "10%",
+    "place_pct": "20%"
   },
   "outsiders": [
     {
@@ -480,26 +480,26 @@
       "string": "1st",
       "stars": 4,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/2",
+      "sp_dec": 3.5,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Senor Cortez",
       "stake": 0.47,
-      "ret": null,
-      "bank_after": 47.49
+      "ret": 3.5,
+      "bank_after": 50.52
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 9,
-    "won": 0,
+    "settled": 10,
+    "won": 1,
     "placed": 1,
     "unplaced": 8,
     "nr": 1,
-    "pending": 1,
-    "win_pct": 0,
-    "place_pct": 11
+    "pending": 0,
+    "win_pct": 10,
+    "place_pct": 20
   },
   "super6": [
     {
@@ -548,26 +548,26 @@
       "trainer": "D Donovan",
       "stars": 4,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/2",
+      "sp_dec": 3.5,
+      "pos": 1,
+      "res": "WIN",
       "score": 10
     }
   ],
   "super6_score": {
     "listed": 4,
-    "settled": 3,
-    "won": 0,
+    "settled": 4,
+    "won": 1,
     "placed": 1,
-    "win_pct": 0,
-    "place_pct": 33
+    "win_pct": 25,
+    "place_pct": 50
   },
   "bank": {
     "start": 52.87,
-    "end": 47.49,
-    "next_stake": 0.47,
+    "end": 50.52,
+    "next_stake": 0.51,
     "season_start": 10.0,
-    "season_end": 47.49
+    "season_end": 50.52
   }
 }
