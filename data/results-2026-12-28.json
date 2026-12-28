@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated": "2026-12-28T15:00:18+00:00",
+  "generated": "2026-12-28T15:30:16+00:00",
   "score": {
     "picks": 10,
     "settled": 9,
@@ -287,13 +287,13 @@
       "res": "?",
       "stake": 0.48,
       "ret": null,
-      "bank_after": 48.45
+      "bank_after": 47.97
     }
   ],
   "strings": {
-    "settled": 8,
+    "settled": 9,
     "win_pct": "0%",
-    "place_pct": "12%"
+    "place_pct": "11%"
   },
   "outsiders": [
     {
@@ -454,14 +454,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
+      "sp": "14/1",
+      "sp_dec": 15.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Blue Las",
       "stake": 0.48,
-      "ret": null,
-      "bank_after": 48.45
+      "ret": 0.0,
+      "bank_after": 47.97
     },
     {
       "time": "17:00",
@@ -478,19 +478,19 @@
       "lost_to": "Senor Cortez",
       "stake": 0.48,
       "ret": null,
-      "bank_after": 48.45
+      "bank_after": 47.97
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 8,
+    "settled": 9,
     "won": 0,
     "placed": 1,
-    "unplaced": 7,
+    "unplaced": 8,
     "nr": 1,
-    "pending": 2,
+    "pending": 1,
     "win_pct": 0,
-    "place_pct": 12
+    "place_pct": 11
   },
   "super6": [
     {
@@ -556,9 +556,9 @@
   },
   "bank": {
     "start": 52.87,
-    "end": 48.45,
+    "end": 47.97,
     "next_stake": 0.48,
     "season_start": 10.0,
-    "season_end": 48.45
+    "season_end": 47.97
   }
 }
