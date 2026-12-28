@@ -1,17 +1,17 @@
 {
   "date": "2026-12-28",
-  "generated": "2026-12-28T14:00:12+00:00",
+  "generated": "2026-12-28T14:30:14+00:00",
   "score": {
     "picks": 10,
-    "settled": 5,
+    "settled": 7,
     "won": 3,
-    "placed": 0,
+    "placed": 2,
     "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 5,
-    "win_pct": 60,
-    "place_pct": 60
+    "pending": 3,
+    "win_pct": 43,
+    "place_pct": 71
   },
   "trainers": [
     {
@@ -40,14 +40,32 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "T Ellis",
+      "w14": "36.4%",
+      "p14": "54.5%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
+    },
+    {
+      "name": "Emma Lavelle",
+      "w14": "25.0%",
+      "p14": "56.3%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 3,
+      "n": 5,
       "w": 3,
-      "win_pct": "100%",
+      "win_pct": "60%",
       "place_pct": "100%"
     },
     {
@@ -67,6 +85,13 @@
       "place_pct": "100%"
     },
     {
+      "label": "2/1–5/1",
+      "n": 2,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "100%"
+    },
+    {
       "label": "10/1+",
       "n": 2,
       "w": 0,
@@ -77,9 +102,9 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 2,
+      "n": 4,
       "w": 2,
-      "win_pct": "100%",
+      "win_pct": "50%",
       "place_pct": "100%"
     },
     {
@@ -180,13 +205,13 @@
       "trainer": "T Ellis",
       "stars": 5,
       "odds": "2/1",
-      "sp": "2/1",
-      "sp_dec": 3.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/2",
+      "sp_dec": 3.5,
+      "pos": 2,
+      "res": "PLACE",
       "stake": 0.51,
-      "ret": null,
-      "bank_after": 50.94
+      "ret": 0.0,
+      "bank_after": 50.43
     },
     {
       "time": "14:20",
@@ -195,13 +220,13 @@
       "trainer": "Miss E C Lavelle",
       "stars": 5,
       "odds": "5/2",
-      "sp": "5/2",
-      "sp_dec": 3.5,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.51,
-      "ret": null,
-      "bank_after": 50.94
+      "sp": "3/1",
+      "sp_dec": 4.0,
+      "pos": 2,
+      "res": "PLACE",
+      "stake": 0.5,
+      "ret": 0.0,
+      "bank_after": 49.93
     },
     {
       "time": "14:40",
@@ -214,9 +239,9 @@
       "sp_dec": 7.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.51,
+      "stake": 0.5,
       "ret": null,
-      "bank_after": 50.94
+      "bank_after": 49.93
     },
     {
       "time": "14:50",
@@ -229,9 +254,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.51,
+      "stake": 0.5,
       "ret": null,
-      "bank_after": 50.94
+      "bank_after": 49.93
     },
     {
       "time": "16:00",
@@ -244,9 +269,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.51,
+      "stake": 0.5,
       "ret": null,
-      "bank_after": 50.94
+      "bank_after": 49.93
     }
   ],
   "strings": {
@@ -401,9 +426,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Afif",
-      "stake": 0.51,
+      "stake": 0.5,
       "ret": null,
-      "bank_after": 50.94
+      "bank_after": 49.93
     },
     {
       "time": "15:00",
@@ -418,9 +443,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Blue Las",
-      "stake": 0.51,
+      "stake": 0.5,
       "ret": null,
-      "bank_after": 50.94
+      "bank_after": 49.93
     },
     {
       "time": "17:00",
@@ -435,9 +460,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Senor Cortez",
-      "stake": 0.51,
+      "stake": 0.5,
       "ret": null,
-      "bank_after": 50.94
+      "bank_after": 49.93
     }
   ],
   "outsider_score": {
@@ -515,9 +540,9 @@
   },
   "bank": {
     "start": 52.87,
-    "end": 50.94,
-    "next_stake": 0.51,
+    "end": 49.93,
+    "next_stake": 0.5,
     "season_start": 10.0,
-    "season_end": 50.94
+    "season_end": 49.93
   }
 }
