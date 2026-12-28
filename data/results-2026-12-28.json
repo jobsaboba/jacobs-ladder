@@ -1,19 +1,37 @@
 {
   "date": "2026-12-28",
-  "generated": "2026-12-28T13:00:13+00:00",
+  "generated": "2026-12-28T13:30:13+00:00",
   "score": {
     "picks": 10,
-    "settled": 3,
-    "won": 2,
+    "settled": 5,
+    "won": 3,
     "placed": 0,
-    "unplaced": 1,
+    "unplaced": 2,
     "nr": 0,
     "void": 0,
-    "pending": 7,
-    "win_pct": 67,
-    "place_pct": 67
+    "pending": 5,
+    "win_pct": 60,
+    "place_pct": 60
   },
   "trainers": [
+    {
+      "name": "Jamie Snowden",
+      "w14": "30.8%",
+      "p14": "76.9%",
+      "w": 2,
+      "p": 0,
+      "u": 0,
+      "n": 2
+    },
+    {
+      "name": "Harry Derham",
+      "w14": "21.4%",
+      "p14": "64.3%",
+      "w": 0,
+      "p": 0,
+      "u": 2,
+      "n": 2
+    },
     {
       "name": "Olly Murphy",
       "w14": "23.5%",
@@ -22,37 +40,19 @@
       "p": 0,
       "u": 0,
       "n": 1
-    },
-    {
-      "name": "Jamie Snowden",
-      "w14": "30.8%",
-      "p14": "76.9%",
-      "w": 1,
-      "p": 0,
-      "u": 0,
-      "n": 1
-    },
-    {
-      "name": "Harry Derham",
-      "w14": "21.4%",
-      "p14": "64.3%",
-      "w": 0,
-      "p": 0,
-      "u": 1,
-      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 2,
-      "w": 2,
+      "n": 3,
+      "w": 3,
       "win_pct": "100%",
       "place_pct": "100%"
     },
     {
       "stars": 3,
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -61,14 +61,14 @@
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 2,
-      "w": 2,
+      "n": 3,
+      "w": 3,
       "win_pct": "100%",
       "place_pct": "100%"
     },
     {
       "label": "10/1+",
-      "n": 1,
+      "n": 2,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -77,17 +77,17 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
     },
     {
       "label": "mid (9–12)",
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "label": "big (13+)",
@@ -150,13 +150,13 @@
       "trainer": "Harry Derham",
       "stars": 3,
       "odds": "11/2",
-      "sp": "11/2",
-      "sp_dec": 6.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 10,
+      "res": "UNPL",
       "stake": 0.52,
-      "ret": null,
-      "bank_after": 52.37
+      "ret": 0.0,
+      "bank_after": 51.85
     },
     {
       "time": "13:17",
@@ -165,13 +165,13 @@
       "trainer": "Jamie Snowden",
       "stars": 5,
       "odds": "4/9",
-      "sp": "4/9",
-      "sp_dec": 1.4444444444444444,
-      "pos": 0,
-      "res": "?",
-      "stake": 0.52,
-      "ret": null,
-      "bank_after": 52.37
+      "sp": "2/13",
+      "sp_dec": 1.1538461538461537,
+      "pos": 1,
+      "res": "WIN",
+      "stake": 0.51,
+      "ret": 1.15,
+      "bank_after": 51.97
     },
     {
       "time": "14:05",
@@ -186,7 +186,7 @@
       "res": "?",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     },
     {
       "time": "14:20",
@@ -201,7 +201,7 @@
       "res": "?",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     },
     {
       "time": "14:40",
@@ -216,7 +216,7 @@
       "res": "?",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     },
     {
       "time": "14:50",
@@ -231,7 +231,7 @@
       "res": "?",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     },
     {
       "time": "16:00",
@@ -246,11 +246,11 @@
       "res": "?",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     }
   ],
   "strings": {
-    "settled": 4,
+    "settled": 5,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -345,14 +345,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "17/2",
+      "sp_dec": 9.5,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Pure Carbon",
       "stake": 0.52,
-      "ret": null,
-      "bank_after": 52.37
+      "ret": 0.0,
+      "bank_after": 51.33
     },
     {
       "time": "13:30",
@@ -369,7 +369,7 @@
       "lost_to": "Easy To Follow",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     },
     {
       "time": "13:38",
@@ -386,7 +386,7 @@
       "lost_to": "Jack Andrea",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     },
     {
       "time": "14:50",
@@ -403,7 +403,7 @@
       "lost_to": "Afif",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     },
     {
       "time": "15:00",
@@ -420,7 +420,7 @@
       "lost_to": "Blue Las",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     },
     {
       "time": "17:00",
@@ -437,17 +437,17 @@
       "lost_to": "Senor Cortez",
       "stake": 0.52,
       "ret": null,
-      "bank_after": 52.37
+      "bank_after": 51.97
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 0,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 1,
-    "pending": 6,
+    "pending": 5,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -515,9 +515,9 @@
   },
   "bank": {
     "start": 52.87,
-    "end": 52.37,
+    "end": 51.97,
     "next_stake": 0.52,
     "season_start": 10.0,
-    "season_end": 52.37
+    "season_end": 51.97
   }
 }
