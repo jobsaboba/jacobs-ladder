@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generated": "2026-12-28T13:30:13+00:00",
+  "generated": "2026-12-28T14:00:12+00:00",
   "score": {
     "picks": 10,
     "settled": 5,
@@ -184,9 +184,9 @@
       "sp_dec": 3.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.52,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 51.97
+      "bank_after": 50.94
     },
     {
       "time": "14:20",
@@ -199,9 +199,9 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.52,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 51.97
+      "bank_after": 50.94
     },
     {
       "time": "14:40",
@@ -214,9 +214,9 @@
       "sp_dec": 7.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.52,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 51.97
+      "bank_after": 50.94
     },
     {
       "time": "14:50",
@@ -229,9 +229,9 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.52,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 51.97
+      "bank_after": 50.94
     },
     {
       "time": "16:00",
@@ -244,13 +244,13 @@
       "sp_dec": 8.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.52,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 51.97
+      "bank_after": 50.94
     }
   ],
   "strings": {
-    "settled": 5,
+    "settled": 7,
     "win_pct": "0%",
     "place_pct": "0%"
   },
@@ -362,14 +362,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Easy To Follow",
       "stake": 0.52,
-      "ret": null,
-      "bank_after": 51.97
+      "ret": 0.0,
+      "bank_after": 51.45
     },
     {
       "time": "13:38",
@@ -379,14 +379,14 @@
       "string": "1st",
       "stars": 2,
       "odds": "66/1",
-      "sp": "66/1",
-      "sp_dec": 67.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "40/1",
+      "sp_dec": 41.0,
+      "pos": 13,
+      "res": "UNPL",
       "lost_to": "Jack Andrea",
-      "stake": 0.52,
-      "ret": null,
-      "bank_after": 51.97
+      "stake": 0.51,
+      "ret": 0.0,
+      "bank_after": 50.94
     },
     {
       "time": "14:50",
@@ -401,9 +401,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Afif",
-      "stake": 0.52,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 51.97
+      "bank_after": 50.94
     },
     {
       "time": "15:00",
@@ -418,9 +418,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Blue Las",
-      "stake": 0.52,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 51.97
+      "bank_after": 50.94
     },
     {
       "time": "17:00",
@@ -435,19 +435,19 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Senor Cortez",
-      "stake": 0.52,
+      "stake": 0.51,
       "ret": null,
-      "bank_after": 51.97
+      "bank_after": 50.94
     }
   ],
   "outsider_score": {
     "strings": 11,
-    "settled": 5,
+    "settled": 7,
     "won": 0,
     "placed": 0,
-    "unplaced": 5,
+    "unplaced": 7,
     "nr": 1,
-    "pending": 5,
+    "pending": 3,
     "win_pct": 0,
     "place_pct": 0
   },
@@ -515,9 +515,9 @@
   },
   "bank": {
     "start": 52.87,
-    "end": 51.97,
-    "next_stake": 0.52,
+    "end": 50.94,
+    "next_stake": 0.51,
     "season_start": 10.0,
-    "season_end": 51.97
+    "season_end": 50.94
   }
 }
