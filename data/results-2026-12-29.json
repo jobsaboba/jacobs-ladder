@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated": "2026-12-29T19:30:17+00:00",
+  "generated": "2026-12-29T21:00:16+00:00",
   "score": {
     "picks": 7,
     "settled": 7,
@@ -237,9 +237,9 @@
     }
   ],
   "strings": {
-    "settled": 8,
-    "win_pct": "12%",
-    "place_pct": "25%"
+    "settled": 9,
+    "win_pct": "11%",
+    "place_pct": "22%"
   },
   "outsiders": [
     {
@@ -383,26 +383,26 @@
       "string": "1st",
       "stars": 1,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Oratorical",
       "stake": 0.65,
-      "ret": null,
-      "bank_after": 64.57
+      "ret": 0.0,
+      "bank_after": 63.92
     }
   ],
   "outsider_score": {
     "strings": 9,
-    "settled": 8,
+    "settled": 9,
     "won": 1,
     "placed": 1,
-    "unplaced": 6,
+    "unplaced": 7,
     "nr": 0,
-    "pending": 1,
-    "win_pct": 12,
-    "place_pct": 25
+    "pending": 0,
+    "win_pct": 11,
+    "place_pct": 22
   },
   "super6": [
     {
@@ -464,26 +464,26 @@
       "trainer": "D Loughnane",
       "stars": 1,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 7,
+      "res": "UNPL",
       "score": 5
     }
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 4,
+    "settled": 5,
     "won": 1,
     "placed": 1,
-    "win_pct": 25,
-    "place_pct": 50
+    "win_pct": 20,
+    "place_pct": 40
   },
   "bank": {
     "start": 50.52,
-    "end": 64.57,
-    "next_stake": 0.65,
+    "end": 63.92,
+    "next_stake": 0.64,
     "season_start": 10.0,
-    "season_end": 64.57
+    "season_end": 63.92
   }
 }
