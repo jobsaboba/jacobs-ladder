@@ -1,17 +1,17 @@
 {
   "date": "2026-12-29",
-  "generated": "2026-12-29T14:30:13+00:00",
+  "generated": "2026-12-29T15:00:11+00:00",
   "score": {
     "picks": 7,
-    "settled": 3,
-    "won": 0,
+    "settled": 4,
+    "won": 1,
     "placed": 0,
     "unplaced": 3,
     "nr": 0,
     "void": 0,
-    "pending": 4,
-    "win_pct": 0,
-    "place_pct": 0
+    "pending": 3,
+    "win_pct": 25,
+    "place_pct": 25
   },
   "trainers": [
     {
@@ -31,6 +31,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Neil Mulholland",
+      "w14": "20.8%",
+      "p14": "50.0%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -43,10 +52,10 @@
     },
     {
       "stars": 4,
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "stars": 3,
@@ -57,6 +66,13 @@
     }
   ],
   "odds": [
+    {
+      "label": "evens–2/1",
+      "n": 1,
+      "w": 1,
+      "win_pct": "100%",
+      "place_pct": "100%"
+    },
     {
       "label": "2/1–5/1",
       "n": 2,
@@ -75,10 +91,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 2,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 3,
+      "w": 1,
+      "win_pct": "33%",
+      "place_pct": "33%"
     },
     {
       "label": "mid (9–12)",
@@ -143,11 +159,11 @@
       "odds": "5/2",
       "sp": "6/4",
       "sp_dec": 2.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.48,
-      "ret": null,
-      "bank_after": 48.03
+      "ret": 2.5,
+      "bank_after": 50.05
     },
     {
       "time": "15:30",
@@ -160,9 +176,9 @@
       "sp_dec": 4.5,
       "pos": 0,
       "res": "?",
-      "stake": 0.48,
+      "stake": 0.49,
       "ret": null,
-      "bank_after": 48.03
+      "bank_after": 49.09
     },
     {
       "time": "17:00",
@@ -175,9 +191,9 @@
       "sp_dec": 9.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.48,
+      "stake": 0.49,
       "ret": null,
-      "bank_after": 48.03
+      "bank_after": 49.09
     },
     {
       "time": "19:00",
@@ -190,15 +206,15 @@
       "sp_dec": 5.0,
       "pos": 0,
       "res": "?",
-      "stake": 0.48,
+      "stake": 0.49,
       "ret": null,
-      "bank_after": 48.03
+      "bank_after": 49.09
     }
   ],
   "strings": {
-    "settled": 2,
+    "settled": 4,
     "win_pct": "0%",
-    "place_pct": "50%"
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -245,12 +261,12 @@
       "odds": "7/1",
       "sp": "5/2",
       "sp_dec": 3.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Double Powerful",
       "stake": 0.48,
-      "ret": null,
-      "bank_after": 48.03
+      "ret": 0.0,
+      "bank_after": 49.09
     },
     {
       "time": "14:22",
@@ -262,12 +278,12 @@
       "odds": "10/1",
       "sp": "11/2",
       "sp_dec": 6.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "UNPL",
       "lost_to": "Double Powerful",
       "stake": 0.48,
-      "ret": null,
-      "bank_after": 48.03
+      "ret": 0.0,
+      "bank_after": 49.57
     },
     {
       "time": "14:57",
@@ -282,9 +298,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Smokehouse",
-      "stake": 0.48,
+      "stake": 0.49,
       "ret": null,
-      "bank_after": 48.03
+      "bank_after": 49.09
     },
     {
       "time": "15:30",
@@ -299,9 +315,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Red Acres Max",
-      "stake": 0.48,
+      "stake": 0.49,
       "ret": null,
-      "bank_after": 48.03
+      "bank_after": 49.09
     },
     {
       "time": "18:00",
@@ -316,9 +332,9 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Cosmocrat",
-      "stake": 0.48,
+      "stake": 0.49,
       "ret": null,
-      "bank_after": 48.03
+      "bank_after": 49.09
     },
     {
       "time": "19:00",
@@ -347,21 +363,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Oratorical",
-      "stake": 0.48,
+      "stake": 0.49,
       "ret": null,
-      "bank_after": 48.03
+      "bank_after": 49.09
     }
   ],
   "outsider_score": {
     "strings": 9,
-    "settled": 2,
+    "settled": 4,
     "won": 0,
     "placed": 1,
-    "unplaced": 1,
+    "unplaced": 3,
     "nr": 0,
-    "pending": 7,
+    "pending": 5,
     "win_pct": 0,
-    "place_pct": 50
+    "place_pct": 25
   },
   "super6": [
     {
@@ -386,8 +402,8 @@
       "odds": "10/1",
       "sp": "11/2",
       "sp_dec": 6.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 3,
+      "res": "UNPL",
       "score": 4
     },
     {
@@ -432,17 +448,17 @@
   ],
   "super6_score": {
     "listed": 5,
-    "settled": 1,
+    "settled": 2,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 100
+    "place_pct": 50
   },
   "bank": {
     "start": 50.52,
-    "end": 48.03,
-    "next_stake": 0.48,
+    "end": 49.09,
+    "next_stake": 0.49,
     "season_start": 10.0,
-    "season_end": 48.03
+    "season_end": 49.09
   }
 }
