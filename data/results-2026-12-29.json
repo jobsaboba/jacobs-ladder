@@ -1,17 +1,17 @@
 {
   "date": "2026-12-29",
-  "generated": "2026-12-29T16:00:14+00:00",
+  "generated": "2026-12-29T17:30:15+00:00",
   "score": {
     "picks": 7,
-    "settled": 5,
+    "settled": 6,
     "won": 1,
     "placed": 0,
-    "unplaced": 4,
+    "unplaced": 5,
     "nr": 0,
     "void": 0,
-    "pending": 2,
-    "win_pct": 20,
-    "place_pct": 20
+    "pending": 1,
+    "win_pct": 17,
+    "place_pct": 17
   },
   "trainers": [
     {
@@ -40,6 +40,15 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Charlie Johnston",
+      "w14": "23.5%",
+      "p14": "64.7%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
@@ -59,7 +68,7 @@
     },
     {
       "stars": 3,
-      "n": 2,
+      "n": 3,
       "w": 0,
       "win_pct": "0%",
       "place_pct": "0%"
@@ -81,6 +90,13 @@
       "place_pct": "0%"
     },
     {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
+    },
+    {
       "label": "10/1+",
       "n": 1,
       "w": 0,
@@ -91,10 +107,10 @@
   "fields": [
     {
       "label": "small (≤8)",
-      "n": 3,
+      "n": 4,
       "w": 1,
-      "win_pct": "33%",
-      "place_pct": "33%"
+      "win_pct": "25%",
+      "place_pct": "25%"
     },
     {
       "label": "mid (9–12)",
@@ -187,13 +203,13 @@
       "trainer": "C Johnston",
       "stars": 3,
       "odds": "8/1",
-      "sp": "8/1",
-      "sp_dec": 9.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "6/1",
+      "sp_dec": 7.0,
+      "pos": 5,
+      "res": "UNPL",
       "stake": 0.6,
-      "ret": null,
-      "bank_after": 60.36
+      "ret": 0.0,
+      "bank_after": 59.76
     },
     {
       "time": "19:00",
@@ -208,7 +224,7 @@
       "res": "?",
       "stake": 0.6,
       "ret": null,
-      "bank_after": 60.36
+      "bank_after": 59.76
     }
   ],
   "strings": {
@@ -334,7 +350,7 @@
       "lost_to": "Cosmocrat",
       "stake": 0.6,
       "ret": null,
-      "bank_after": 60.36
+      "bank_after": 59.76
     },
     {
       "time": "19:00",
@@ -365,7 +381,7 @@
       "lost_to": "Oratorical",
       "stake": 0.6,
       "ret": null,
-      "bank_after": 60.36
+      "bank_after": 59.76
     }
   ],
   "outsider_score": {
@@ -456,9 +472,9 @@
   },
   "bank": {
     "start": 50.52,
-    "end": 60.36,
+    "end": 59.76,
     "next_stake": 0.6,
     "season_start": 10.0,
-    "season_end": 60.36
+    "season_end": 59.76
   }
 }
