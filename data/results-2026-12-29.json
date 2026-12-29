@@ -1,17 +1,17 @@
 {
   "date": "2026-12-29",
-  "generated": "2026-12-29T18:30:15+00:00",
+  "generated": "2026-12-29T19:30:17+00:00",
   "score": {
     "picks": 7,
-    "settled": 6,
-    "won": 1,
+    "settled": 7,
+    "won": 2,
     "placed": 0,
     "unplaced": 5,
     "nr": 0,
     "void": 0,
-    "pending": 1,
-    "win_pct": 17,
-    "place_pct": 17
+    "pending": 0,
+    "win_pct": 29,
+    "place_pct": 29
   },
   "trainers": [
     {
@@ -49,6 +49,15 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Scott Dixon",
+      "w14": "13.8%",
+      "p14": "51.7%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
@@ -68,10 +77,10 @@
     },
     {
       "stars": 3,
-      "n": 3,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 4,
+      "w": 1,
+      "win_pct": "25%",
+      "place_pct": "25%"
     }
   ],
   "odds": [
@@ -91,10 +100,10 @@
     },
     {
       "label": "5/1–10/1",
-      "n": 1,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "50%"
     },
     {
       "label": "10/1+",
@@ -114,10 +123,10 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 2,
-      "w": 0,
-      "win_pct": "0%",
-      "place_pct": "0%"
+      "n": 3,
+      "w": 1,
+      "win_pct": "33%",
+      "place_pct": "33%"
     }
   ],
   "picks": [
@@ -218,19 +227,19 @@
       "trainer": "S Dixon",
       "stars": 3,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/1",
+      "sp_dec": 6.0,
+      "pos": 1,
+      "res": "WIN",
       "stake": 0.59,
-      "ret": null,
-      "bank_after": 59.16
+      "ret": 6.0,
+      "bank_after": 64.57
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "14%",
-    "place_pct": "29%"
+    "settled": 8,
+    "win_pct": "12%",
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -360,10 +369,10 @@
       "string": "2nd",
       "stars": 3,
       "odds": "25/1",
-      "sp": "25/1",
-      "sp_dec": 26.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "50/1",
+      "sp_dec": 51.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "stablemate Hello You Ten"
     },
     {
@@ -379,21 +388,21 @@
       "pos": 0,
       "res": "?",
       "lost_to": "Oratorical",
-      "stake": 0.59,
+      "stake": 0.65,
       "ret": null,
-      "bank_after": 59.16
+      "bank_after": 64.57
     }
   ],
   "outsider_score": {
     "strings": 9,
-    "settled": 7,
+    "settled": 8,
     "won": 1,
     "placed": 1,
-    "unplaced": 5,
+    "unplaced": 6,
     "nr": 0,
-    "pending": 2,
-    "win_pct": 14,
-    "place_pct": 29
+    "pending": 1,
+    "win_pct": 12,
+    "place_pct": 25
   },
   "super6": [
     {
@@ -472,9 +481,9 @@
   },
   "bank": {
     "start": 50.52,
-    "end": 59.16,
-    "next_stake": 0.59,
+    "end": 64.57,
+    "next_stake": 0.65,
     "season_start": 10.0,
-    "season_end": 59.16
+    "season_end": 64.57
   }
 }
