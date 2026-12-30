@@ -257,7 +257,7 @@ function isBetSel(f){
 function nextRace(){
   const m = moneyMap();
   return dayRows().find(f=>{
-    if(!isBetSel(f)) return false;         // 2nd/3rd strings aren't selections
+    if(!isBetSel(f) || f.nr) return false; // 2nd/3rd strings / NRs aren't selections
     const x = m[f.time+"|"+f.horse];
     return !x || x.res==="?";
   });
@@ -323,12 +323,13 @@ function render(){
     const m = money[f.time+"|"+f.horse] || null;
     const past = m && m.res!=="?";
     const isNow = isToday && nr && nr===f;
-    const bd = resBadge(m);
+    const bd = (f.nr && !m) ? ['skip','NR'] : resBadge(m);
     const first = (f.string||"").toLowerCase().startsWith("1st");
     const str = (f.section==="watch" && !first) ? `<span class="chip watch">${f.string?esc(f.string)+" string":"string"}</span>` : "";
     let amt = "";
     const isBet = isBetSel(f);
-    if(m && isBet){
+    if(f.nr && isBet) amt = `<span class="chip">stake returned</span>`;
+    else if(m && isBet){
       if(m.res==="NR"||m.res==="VOID") amt = `<span class="chip">stake returned</span>`;
       else if(m.res!=="?" && m.stake!=null){
         const d = r2((m.ret||0) - m.stake);
