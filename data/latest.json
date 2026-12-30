@@ -373,7 +373,8 @@
       "hot_jockey": true,
       "jockey_sr": "31.8%",
       "string": "1st",
-      "lost_to": "Dalcassian Girl"
+      "lost_to": "Dalcassian Girl",
+      "nr": true
     },
     {
       "race_id": 955521,
@@ -1025,5 +1026,6 @@
     "next_stake": 0.06,
     "season_start": 10.0,
     "season_end": 5.98
-  }
+  },
+  "market_updated": "2026-12-30T10:50:21+00:00"
 }
