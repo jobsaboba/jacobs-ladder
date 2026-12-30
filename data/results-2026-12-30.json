@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T17:00:16+00:00",
+  "generated": "2026-12-30T17:30:17+00:00",
   "score": {
     "picks": 4,
     "settled": 4,
@@ -166,9 +166,9 @@
     }
   ],
   "strings": {
-    "settled": 21,
-    "win_pct": "10%",
-    "place_pct": "33%"
+    "settled": 22,
+    "win_pct": "9%",
+    "place_pct": "32%"
   },
   "outsiders": [
     {
@@ -481,7 +481,7 @@
       "odds": "7/2",
       "sp": "12/1",
       "sp_dec": 13.0,
-      "pos": 0,
+      "pos": 8,
       "res": "UNPL",
       "lost_to": "Packetofbiscuits",
       "places": 3
@@ -509,10 +509,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
+      "sp": "16/1",
+      "sp_dec": 17.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Saeculamation",
       "places": 3
     },
@@ -534,14 +534,14 @@
   ],
   "outsider_score": {
     "strings": 24,
-    "settled": 21,
+    "settled": 22,
     "won": 2,
     "placed": 5,
-    "unplaced": 14,
+    "unplaced": 15,
     "nr": 1,
-    "pending": 2,
-    "win_pct": 10,
-    "place_pct": 33
+    "pending": 1,
+    "win_pct": 9,
+    "place_pct": 32
   },
   "super6": [
     {
@@ -607,10 +607,10 @@
       "trainer": "J Mackie",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
+      "sp": "16/1",
+      "sp_dec": 17.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "places": 3,
       "score": 10
     },
@@ -631,11 +631,11 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 4,
+    "settled": 5,
     "won": 2,
     "placed": 0,
-    "win_pct": 50,
-    "place_pct": 50
+    "win_pct": 40,
+    "place_pct": 40
   },
   "bank": {
     "start": 5.98,
