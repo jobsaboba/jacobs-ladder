@@ -1,17 +1,17 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T14:00:13+00:00",
+  "generated": "2026-12-30T14:30:15+00:00",
   "score": {
     "picks": 4,
-    "settled": 1,
-    "won": 1,
+    "settled": 3,
+    "won": 2,
     "placed": 0,
-    "unplaced": 0,
+    "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 3,
-    "win_pct": 100,
-    "place_pct": 100
+    "pending": 1,
+    "win_pct": 67,
+    "place_pct": 67
   },
   "trainers": [
     {
@@ -22,27 +22,59 @@
       "p": 0,
       "u": 0,
       "n": 1
+    },
+    {
+      "name": "Dan Skelton",
+      "w14": "18.3%",
+      "p14": "52.1%",
+      "w": 1,
+      "p": 0,
+      "u": 0,
+      "n": 1
+    },
+    {
+      "name": "Nicky Richards",
+      "w14": "33.3%",
+      "p14": "88.9%",
+      "w": 0,
+      "p": 0,
+      "u": 1,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 1,
-      "w": 1,
-      "win_pct": "100%",
-      "place_pct": "100%"
+      "n": 3,
+      "w": 2,
+      "win_pct": "67%",
+      "place_pct": "67%"
     }
   ],
   "odds": [
     {
       "label": "evens–2/1",
-      "n": 1,
-      "w": 1,
+      "n": 2,
+      "w": 2,
       "win_pct": "100%",
       "place_pct": "100%"
+    },
+    {
+      "label": "5/1–10/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
+      "place_pct": "0%"
     }
   ],
   "fields": [
+    {
+      "label": "small (≤8)",
+      "n": 2,
+      "w": 1,
+      "win_pct": "50%",
+      "place_pct": "50%"
+    },
     {
       "label": "mid (9–12)",
       "n": 1,
@@ -75,14 +107,14 @@
       "trainer": "D Skelton",
       "stars": 5,
       "odds": "8/15",
-      "sp": "8/15",
-      "sp_dec": 1.5333333333333332,
-      "pos": 0,
-      "res": "?",
+      "sp": "5/4",
+      "sp_dec": 2.25,
+      "pos": 1,
+      "res": "WIN",
       "places": 2,
       "stake": 0.06,
-      "ret": null,
-      "bank_after": 6.0
+      "ret": 0.08,
+      "bank_after": 6.02
     },
     {
       "time": "14:18",
@@ -91,14 +123,14 @@
       "trainer": "N G Richards",
       "stars": 5,
       "odds": "9/4",
-      "sp": "9/4",
-      "sp_dec": 3.25,
-      "pos": 0,
-      "res": "?",
+      "sp": "13/2",
+      "sp_dec": 7.5,
+      "pos": 5,
+      "res": "UNPL",
       "places": 3,
       "stake": 0.06,
-      "ret": null,
-      "bank_after": 6.0
+      "ret": 0.0,
+      "bank_after": 5.96
     },
     {
       "time": "14:35",
@@ -114,13 +146,13 @@
       "places": 3,
       "stake": 0.06,
       "ret": null,
-      "bank_after": 6.0
+      "bank_after": 5.96
     }
   ],
   "strings": {
-    "settled": 7,
-    "win_pct": "14%",
-    "place_pct": "29%"
+    "settled": 9,
+    "win_pct": "22%",
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -236,10 +268,10 @@
       "string": "1st",
       "stars": 2,
       "odds": "100/1",
-      "sp": "100/1",
-      "sp_dec": 101.0,
+      "sp": "80/1",
+      "sp_dec": 81.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Mets Ta Ceinture",
       "places": 2
     },
@@ -251,10 +283,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "15/2",
-      "sp": "15/2",
-      "sp_dec": 8.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "President Scottie",
       "places": 3
     },
@@ -486,14 +518,14 @@
   ],
   "outsider_score": {
     "strings": 24,
-    "settled": 7,
-    "won": 1,
+    "settled": 9,
+    "won": 2,
     "placed": 1,
-    "unplaced": 5,
+    "unplaced": 6,
     "nr": 1,
-    "pending": 16,
-    "win_pct": 14,
-    "place_pct": 29
+    "pending": 14,
+    "win_pct": 22,
+    "place_pct": 33
   },
   "super6": [
     {
@@ -545,10 +577,10 @@
       "trainer": "Jamie Snowden",
       "stars": 4,
       "odds": "15/2",
-      "sp": "15/2",
-      "sp_dec": 8.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 1,
+      "res": "WIN",
       "places": 3,
       "score": 9
     },
@@ -583,17 +615,17 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 3,
-    "won": 1,
+    "settled": 4,
+    "won": 2,
     "placed": 0,
-    "win_pct": 33,
-    "place_pct": 33
+    "win_pct": 50,
+    "place_pct": 50
   },
   "bank": {
     "start": 5.98,
-    "end": 6.0,
+    "end": 5.96,
     "next_stake": 0.06,
     "season_start": 10.0,
-    "season_end": 6.0
+    "season_end": 5.96
   }
 }
