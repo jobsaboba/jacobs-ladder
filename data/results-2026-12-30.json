@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T16:00:16+00:00",
+  "generated": "2026-12-30T17:00:16+00:00",
   "score": {
     "picks": 4,
     "settled": 4,
@@ -166,9 +166,9 @@
     }
   ],
   "strings": {
-    "settled": 19,
-    "win_pct": "11%",
-    "place_pct": "32%"
+    "settled": 21,
+    "win_pct": "10%",
+    "place_pct": "33%"
   },
   "outsiders": [
     {
@@ -479,10 +479,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "7/2",
-      "sp": "7/2",
-      "sp_dec": 4.5,
+      "sp": "12/1",
+      "sp_dec": 13.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Packetofbiscuits",
       "places": 3
     },
@@ -494,10 +494,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "8/1",
+      "sp_dec": 9.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Packetofbiscuits",
       "places": 3
     },
@@ -534,14 +534,14 @@
   ],
   "outsider_score": {
     "strings": 24,
-    "settled": 19,
+    "settled": 21,
     "won": 2,
-    "placed": 4,
-    "unplaced": 13,
+    "placed": 5,
+    "unplaced": 14,
     "nr": 1,
-    "pending": 4,
-    "win_pct": 11,
-    "place_pct": 32
+    "pending": 2,
+    "win_pct": 10,
+    "place_pct": 33
   },
   "super6": [
     {
