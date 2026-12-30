@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T18:00:21+00:00",
+  "generated": "2026-12-30T18:30:16+00:00",
   "score": {
     "picks": 4,
     "settled": 4,
@@ -526,7 +526,7 @@
       "odds": "6/1",
       "sp": "12/1",
       "sp_dec": 13.0,
-      "pos": 0,
+      "pos": 8,
       "res": "UNPL",
       "lost_to": "Sanditon",
       "places": 3
@@ -623,7 +623,7 @@
       "odds": "6/1",
       "sp": "12/1",
       "sp_dec": 13.0,
-      "pos": 0,
+      "pos": 8,
       "res": "UNPL",
       "places": 3,
       "score": 10
