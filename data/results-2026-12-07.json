@@ -141,9 +141,10 @@
       "sp_dec": 1.8,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.8,
-      "ret": 1.8,
-      "bank_after": 81.42
+      "stake": 0.08,
+      "ret": 0.12,
+      "bank_after": 8.52,
+      "places": 3
     },
     {
       "time": "13:07",
@@ -156,9 +157,10 @@
       "sp_dec": 5.0,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.81,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 80.61
+      "bank_after": 8.43,
+      "places": 2
     },
     {
       "time": "17:00",
@@ -171,9 +173,10 @@
       "sp_dec": 2.2,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 77.42
+      "stake": 0.08,
+      "ret": 0.07,
+      "bank_after": 8.42,
+      "places": 3
     },
     {
       "time": "18:00",
@@ -186,9 +189,10 @@
       "sp_dec": 15.0,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.87,
-      "ret": 0.0,
-      "bank_after": 85.77
+      "stake": 0.08,
+      "ret": 0.21,
+      "bank_after": 8.55,
+      "places": 3
     },
     {
       "time": "18:30",
@@ -201,9 +205,10 @@
       "sp_dec": 4.333333333333334,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.86,
-      "ret": 4.33,
-      "bank_after": 89.24
+      "stake": 0.09,
+      "ret": 0.26,
+      "bank_after": 8.72,
+      "places": 3
     },
     {
       "time": "19:00",
@@ -216,9 +221,10 @@
       "sp_dec": 5.5,
       "pos": 8,
       "res": "UNPL",
-      "stake": 0.89,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 88.35
+      "bank_after": 8.63,
+      "places": 3
     }
   ],
   "strings": {
@@ -239,10 +245,7 @@
       "sp_dec": 11.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "That'll Be Oxo",
-      "stake": 0.82,
-      "ret": 0.0,
-      "bank_after": 81.24
+      "lost_to": "That'll Be Oxo"
     },
     {
       "time": "12:25",
@@ -256,10 +259,7 @@
       "sp_dec": 13.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "That'll Be Oxo",
-      "stake": 0.82,
-      "ret": 0.0,
-      "bank_after": 80.42
+      "lost_to": "That'll Be Oxo"
     },
     {
       "time": "13:25",
@@ -273,10 +273,7 @@
       "sp_dec": 17.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Feel No Fear",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 79.8
+      "lost_to": "Feel No Fear"
     },
     {
       "time": "13:25",
@@ -290,10 +287,7 @@
       "sp_dec": 8.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Feel No Fear",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 78.99
+      "lost_to": "Feel No Fear"
     },
     {
       "time": "13:25",
@@ -321,10 +315,7 @@
       "sp_dec": 21.0,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "Barton Pass",
-      "stake": 0.79,
-      "ret": 0.0,
-      "bank_after": 78.2
+      "lost_to": "Barton Pass"
     },
     {
       "time": "17:00",
@@ -338,10 +329,7 @@
       "sp_dec": 10.0,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Eagle Storm",
-      "stake": 0.78,
-      "ret": 10.0,
-      "bank_after": 86.64
+      "lost_to": "Eagle Storm"
     },
     {
       "time": "20:00",
@@ -355,10 +343,7 @@
       "sp_dec": 5.5,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "New Bay Star",
-      "stake": 0.88,
-      "ret": 0.0,
-      "bank_after": 87.47
+      "lost_to": "New Bay Star"
     }
   ],
   "outsider_score": {
@@ -435,10 +420,10 @@
     "place_pct": 25
   },
   "bank": {
-    "start": 82.06,
-    "end": 87.47,
-    "next_stake": 0.87,
+    "start": 8.48,
+    "end": 8.63,
+    "next_stake": 0.09,
     "season_start": 10.0,
-    "season_end": 87.47
+    "season_end": 8.63
   }
 }

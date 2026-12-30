@@ -118,9 +118,10 @@
       "sp_dec": 4.0,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 77.48
+      "stake": 0.08,
+      "ret": 0.05,
+      "bank_after": 8.08,
+      "places": 3
     },
     {
       "time": "13:20",
@@ -133,9 +134,10 @@
       "sp_dec": 26.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.74,
-      "ret": 26.0,
-      "bank_after": 99.65
+      "stake": 0.08,
+      "ret": 0.79,
+      "bank_after": 8.79,
+      "places": 3
     },
     {
       "time": "14:20",
@@ -148,9 +150,10 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "UNPL",
-      "stake": 0.97,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 95.96
+      "bank_after": 8.7,
+      "places": 3
     },
     {
       "time": "14:55",
@@ -163,9 +166,10 @@
       "sp_dec": 17.0,
       "pos": 8,
       "res": "UNPL",
-      "stake": 1.0,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 99.49
+      "bank_after": 8.61,
+      "places": 3
     },
     {
       "time": "15:30",
@@ -178,9 +182,10 @@
       "sp_dec": 6.5,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.99,
-      "ret": 0.0,
-      "bank_after": 98.5
+      "stake": 0.09,
+      "ret": 0.07,
+      "bank_after": 8.59,
+      "places": 3
     }
   ],
   "strings": {
@@ -201,10 +206,7 @@
       "sp_dec": 9.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Matiwo",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 75.92
+      "lost_to": "Matiwo"
     },
     {
       "time": "12:20",
@@ -218,10 +220,7 @@
       "sp_dec": 13.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Matiwo",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 76.7
+      "lost_to": "Matiwo"
     },
     {
       "time": "12:20",
@@ -235,10 +234,7 @@
       "sp_dec": 29.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Matiwo",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 75.14
+      "lost_to": "Matiwo"
     },
     {
       "time": "12:50",
@@ -252,10 +248,7 @@
       "sp_dec": 51.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Knight Crossing",
-      "stake": 0.75,
-      "ret": 0.0,
-      "bank_after": 74.39
+      "lost_to": "Knight Crossing"
     },
     {
       "time": "13:20",
@@ -269,10 +262,7 @@
       "sp_dec": 10.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Apollon Forlonge",
-      "stake": 0.74,
-      "ret": 0.0,
-      "bank_after": 98.91
+      "lost_to": "Apollon Forlonge"
     },
     {
       "time": "14:10",
@@ -286,10 +276,7 @@
       "sp_dec": 13.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Hudson De Grugy",
-      "stake": 0.99,
-      "ret": 0.0,
-      "bank_after": 96.93
+      "lost_to": "Hudson De Grugy"
     },
     {
       "time": "14:10",
@@ -303,10 +290,7 @@
       "sp_dec": 29.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Hudson De Grugy",
-      "stake": 0.99,
-      "ret": 0.0,
-      "bank_after": 97.92
+      "lost_to": "Hudson De Grugy"
     },
     {
       "time": "14:20",
@@ -320,10 +304,7 @@
       "sp_dec": 5.5,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Sea Warrior",
-      "stake": 0.97,
-      "ret": 5.5,
-      "bank_after": 100.49
+      "lost_to": "Sea Warrior"
     }
   ],
   "outsider_score": {
@@ -387,10 +368,10 @@
     "place_pct": 0
   },
   "bank": {
-    "start": 78.26,
-    "end": 98.5,
-    "next_stake": 0.98,
+    "start": 8.11,
+    "end": 8.59,
+    "next_stake": 0.09,
     "season_start": 10.0,
-    "season_end": 98.5
+    "season_end": 8.59
   }
 }

@@ -141,9 +141,10 @@
       "sp_dec": 2.375,
       "pos": 2,
       "res": "UNPL",
-      "stake": 0.76,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 75.02
+      "bank_after": 8.04,
+      "places": 1
     },
     {
       "time": "12:10",
@@ -156,9 +157,10 @@
       "sp_dec": 3.5,
       "pos": 0,
       "res": "UNPL",
-      "stake": 0.75,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 74.27
+      "bank_after": 7.96,
+      "places": 3
     },
     {
       "time": "12:40",
@@ -171,9 +173,10 @@
       "sp_dec": 3.0,
       "pos": 3,
       "res": "UNPL",
-      "stake": 0.74,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 73.53
+      "bank_after": 7.88,
+      "places": 1
     },
     {
       "time": "15:35",
@@ -186,9 +189,10 @@
       "sp_dec": 3.0,
       "pos": 8,
       "res": "UNPL",
-      "stake": 0.71,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 70.62
+      "bank_after": 7.8,
+      "places": 3
     },
     {
       "time": "17:15",
@@ -201,9 +205,10 @@
       "sp_dec": 3.75,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.7,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 69.21
+      "bank_after": 7.72,
+      "places": 3
     },
     {
       "time": "17:45",
@@ -216,9 +221,10 @@
       "sp_dec": 5.5,
       "pos": 3,
       "res": "UNPL",
-      "stake": 0.69,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 68.52
+      "bank_after": 7.64,
+      "places": 2
     },
     {
       "time": "18:45",
@@ -231,9 +237,10 @@
       "sp_dec": 6.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.68,
-      "ret": 0.0,
-      "bank_after": 67.15
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 7.67,
+      "places": 3
     },
     {
       "time": "19:30",
@@ -246,9 +253,10 @@
       "sp_dec": 4.0,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.66,
-      "ret": 0.0,
-      "bank_after": 65.81
+      "stake": 0.08,
+      "ret": 0.05,
+      "bank_after": 7.64,
+      "places": 3
     },
     {
       "time": "20:30",
@@ -261,9 +269,10 @@
       "sp_dec": 9.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.66,
-      "ret": 9.0,
-      "bank_after": 74.15
+      "stake": 0.08,
+      "ret": 0.36,
+      "bank_after": 7.92,
+      "places": 3
     }
   ],
   "strings": {
@@ -284,10 +293,7 @@
       "sp_dec": 251.0,
       "pos": 11,
       "res": "UNPL",
-      "lost_to": "Island Getaway",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 75.78
+      "lost_to": "Island Getaway"
     },
     {
       "time": "14:40",
@@ -301,10 +307,7 @@
       "sp_dec": 26.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Partisan Hero",
-      "stake": 0.74,
-      "ret": 0.0,
-      "bank_after": 72.05
+      "lost_to": "Partisan Hero"
     },
     {
       "time": "14:40",
@@ -318,10 +321,7 @@
       "sp_dec": 67.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Partisan Hero",
-      "stake": 0.74,
-      "ret": 0.0,
-      "bank_after": 72.79
+      "lost_to": "Partisan Hero"
     },
     {
       "time": "15:15",
@@ -335,10 +335,7 @@
       "sp_dec": 5.5,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "Spinning Wheel",
-      "stake": 0.72,
-      "ret": 0.0,
-      "bank_after": 71.33
+      "lost_to": "Spinning Wheel"
     },
     {
       "time": "16:15",
@@ -366,10 +363,7 @@
       "sp_dec": 126.0,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "Graceful Gracie",
-      "stake": 0.71,
-      "ret": 0.0,
-      "bank_after": 69.91
+      "lost_to": "Graceful Gracie"
     },
     {
       "time": "18:15",
@@ -383,10 +377,7 @@
       "sp_dec": 17.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Star Of Jupiter",
-      "stake": 0.69,
-      "ret": 0.0,
-      "bank_after": 67.83
+      "lost_to": "Star Of Jupiter"
     },
     {
       "time": "18:45",
@@ -400,10 +391,7 @@
       "sp_dec": 7.5,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "It's A Love Thing",
-      "stake": 0.68,
-      "ret": 0.0,
-      "bank_after": 66.47
+      "lost_to": "It's A Love Thing"
     }
   ],
   "outsider_score": {
@@ -467,10 +455,10 @@
     "place_pct": 50
   },
   "bank": {
-    "start": 76.55,
-    "end": 74.15,
-    "next_stake": 0.74,
+    "start": 8.12,
+    "end": 7.92,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 74.15
+    "season_end": 7.92
   }
 }

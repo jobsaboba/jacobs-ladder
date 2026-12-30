@@ -148,9 +148,10 @@
       "sp_dec": 11.0,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.73,
-      "ret": 0.0,
-      "bank_after": 71.85
+      "stake": 0.08,
+      "ret": 0.16,
+      "bank_after": 8.1,
+      "places": 3
     },
     {
       "time": "12:46",
@@ -163,9 +164,10 @@
       "sp_dec": 4.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 79.82
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 8.13,
+      "places": 2
     },
     {
       "time": "13:21",
@@ -178,9 +180,10 @@
       "sp_dec": 8.5,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.79,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 78.23
+      "bank_after": 8.05,
+      "places": 3
     },
     {
       "time": "13:56",
@@ -193,9 +196,10 @@
       "sp_dec": 11.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.78,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 77.45
+      "bank_after": 7.97,
+      "places": 3
     },
     {
       "time": "14:05",
@@ -208,9 +212,10 @@
       "sp_dec": 3.25,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 75.9
+      "stake": 0.08,
+      "ret": 0.1,
+      "bank_after": 7.99,
+      "places": 3
     },
     {
       "time": "14:57",
@@ -223,9 +228,10 @@
       "sp_dec": 1.4444444444444444,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.76,
-      "ret": 1.44,
-      "bank_after": 76.58
+      "stake": 0.08,
+      "ret": 0.1,
+      "bank_after": 8.01,
+      "places": 3
     },
     {
       "time": "17:30",
@@ -250,9 +256,10 @@
       "sp_dec": 3.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.75,
-      "ret": 3.0,
-      "bank_after": 77.3
+      "stake": 0.08,
+      "ret": 0.19,
+      "bank_after": 8.12,
+      "places": 2
     }
   ],
   "strings": {
@@ -273,10 +280,7 @@
       "sp_dec": 9.5,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Grand Scheme",
-      "stake": 0.72,
-      "ret": 9.5,
-      "bank_after": 80.63
+      "lost_to": "Grand Scheme"
     },
     {
       "time": "12:55",
@@ -290,10 +294,7 @@
       "sp_dec": 9.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "C'Est Pour Moi",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 79.02
+      "lost_to": "C'Est Pour Moi"
     },
     {
       "time": "13:56",
@@ -307,10 +308,7 @@
       "sp_dec": 34.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Maxminelli",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 76.67
+      "lost_to": "Maxminelli"
     },
     {
       "time": "15:06",
@@ -324,10 +322,7 @@
       "sp_dec": 67.0,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "Sonic Invader",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 75.81
+      "lost_to": "Sonic Invader"
     },
     {
       "time": "15:39",
@@ -341,10 +336,7 @@
       "sp_dec": 34.0,
       "pos": 11,
       "res": "UNPL",
-      "lost_to": "Nirisque",
-      "stake": 0.76,
-      "ret": 0.0,
-      "bank_after": 75.05
+      "lost_to": "Nirisque"
     },
     {
       "time": "16:30",
@@ -372,10 +364,7 @@
       "sp_dec": 8.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Dowman",
-      "stake": 0.75,
-      "ret": 0.0,
-      "bank_after": 76.55
+      "lost_to": "Dowman"
     }
   ],
   "outsider_score": {
@@ -465,10 +454,10 @@
     "place_pct": 20
   },
   "bank": {
-    "start": 72.58,
-    "end": 76.55,
-    "next_stake": 0.77,
+    "start": 8.02,
+    "end": 8.12,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 76.55
+    "season_end": 8.12
   }
 }

@@ -109,9 +109,10 @@
       "sp_dec": 3.5,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.82,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 81.04
+      "bank_after": 7.93,
+      "places": 3
     },
     {
       "time": "19:30",
@@ -124,9 +125,10 @@
       "sp_dec": 10.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.79,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 77.85
+      "bank_after": 7.85,
+      "places": 3
     },
     {
       "time": "20:00",
@@ -139,9 +141,10 @@
       "sp_dec": 4.0,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 77.07
+      "stake": 0.08,
+      "ret": 0.1,
+      "bank_after": 7.87,
+      "places": 3
     },
     {
       "time": "20:30",
@@ -154,9 +157,10 @@
       "sp_dec": 2.2,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.76,
-      "ret": 0.0,
-      "bank_after": 75.53
+      "stake": 0.08,
+      "ret": 0.07,
+      "bank_after": 7.86,
+      "places": 3
     }
   ],
   "strings": {
@@ -177,10 +181,7 @@
       "sp_dec": 4.333333333333334,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Mighty Vega",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 80.23
+      "lost_to": "Mighty Vega"
     },
     {
       "time": "18:30",
@@ -194,10 +195,7 @@
       "sp_dec": 23.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Candy Warhol",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 79.43
+      "lost_to": "Candy Warhol"
     },
     {
       "time": "19:00",
@@ -211,10 +209,7 @@
       "sp_dec": 8.0,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "On Key",
-      "stake": 0.79,
-      "ret": 0.0,
-      "bank_after": 78.64
+      "lost_to": "On Key"
     },
     {
       "time": "20:00",
@@ -228,10 +223,7 @@
       "sp_dec": 23.0,
       "pos": 12,
       "res": "UNPL",
-      "lost_to": "Book Of Life",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 76.29
+      "lost_to": "Book Of Life"
     },
     {
       "time": "20:30",
@@ -245,10 +237,7 @@
       "sp_dec": 13.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Cavalry Call",
-      "stake": 0.76,
-      "ret": 0.0,
-      "bank_after": 74.77
+      "lost_to": "Cavalry Call"
     }
   ],
   "outsider_score": {
@@ -299,10 +288,10 @@
     "place_pct": 0
   },
   "bank": {
-    "start": 81.86,
-    "end": 74.77,
-    "next_stake": 0.75,
+    "start": 8.01,
+    "end": 7.86,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 74.77
+    "season_end": 7.86
   }
 }

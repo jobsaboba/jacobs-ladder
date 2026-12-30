@@ -183,9 +183,10 @@
       "sp_dec": 1.5714285714285714,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.94,
-      "ret": 1.57,
-      "bank_after": 94.21
+      "stake": 0.1,
+      "ret": 0.13,
+      "bank_after": 10.13,
+      "places": 3
     },
     {
       "time": "14:00",
@@ -198,9 +199,10 @@
       "sp_dec": 2.375,
       "pos": 2,
       "res": "UNPL",
-      "stake": 0.92,
-      "ret": 0.0,
-      "bank_after": 91.42
+      "stake": 0.1,
+      "ret": 0.12,
+      "bank_after": 10.15,
+      "places": 2
     },
     {
       "time": "14:35",
@@ -213,9 +215,10 @@
       "sp_dec": 13.0,
       "pos": 7,
       "res": "UNPL",
-      "stake": 0.91,
+      "stake": 0.1,
       "ret": 0.0,
-      "bank_after": 90.51
+      "bank_after": 10.05,
+      "places": 3
     },
     {
       "time": "14:53",
@@ -228,9 +231,10 @@
       "sp_dec": 6.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 1.3,
-      "ret": 0.0,
-      "bank_after": 128.39
+      "stake": 0.1,
+      "ret": 0.14,
+      "bank_after": 10.09,
+      "places": 3
     },
     {
       "time": "15:20",
@@ -243,9 +247,10 @@
       "sp_dec": 17.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 1.34,
+      "stake": 0.1,
       "ret": 0.0,
-      "bank_after": 132.75
+      "bank_after": 9.99,
+      "places": 3
     },
     {
       "time": "15:43",
@@ -258,9 +263,10 @@
       "sp_dec": 2.1,
       "pos": 3,
       "res": "PLACE",
-      "stake": 1.31,
-      "ret": 0.0,
-      "bank_after": 130.11
+      "stake": 0.1,
+      "ret": 0.04,
+      "bank_after": 9.93,
+      "places": 3
     },
     {
       "time": "16:30",
@@ -273,9 +279,10 @@
       "sp_dec": 3.25,
       "pos": 3,
       "res": "UNPL",
-      "stake": 1.33,
+      "stake": 0.1,
       "ret": 0.0,
-      "bank_after": 131.27
+      "bank_after": 9.83,
+      "places": 2
     },
     {
       "time": "17:00",
@@ -288,9 +295,10 @@
       "sp_dec": 4.5,
       "pos": 1,
       "res": "WIN",
-      "stake": 1.31,
-      "ret": 4.5,
-      "bank_after": 134.46
+      "stake": 0.1,
+      "ret": 0.29,
+      "bank_after": 10.02,
+      "places": 3
     },
     {
       "time": "18:00",
@@ -303,9 +311,10 @@
       "sp_dec": 3.5,
       "pos": 1,
       "res": "WIN",
-      "stake": 1.32,
-      "ret": 3.5,
-      "bank_after": 134.0
+      "stake": 0.1,
+      "ret": 0.26,
+      "bank_after": 10.18,
+      "places": 3
     },
     {
       "time": "18:15",
@@ -318,9 +327,10 @@
       "sp_dec": 3.25,
       "pos": 8,
       "res": "UNPL",
-      "stake": 1.34,
+      "stake": 0.1,
       "ret": 0.0,
-      "bank_after": 132.66
+      "bank_after": 10.08,
+      "places": 3
     },
     {
       "time": "18:45",
@@ -333,9 +343,10 @@
       "sp_dec": 11.0,
       "pos": 6,
       "res": "UNPL",
-      "stake": 1.33,
+      "stake": 0.1,
       "ret": 0.0,
-      "bank_after": 131.33
+      "bank_after": 9.98,
+      "places": 3
     },
     {
       "time": "19:45",
@@ -348,9 +359,10 @@
       "sp_dec": 2.375,
       "pos": 7,
       "res": "UNPL",
-      "stake": 1.27,
+      "stake": 0.1,
       "ret": 0.0,
-      "bank_after": 126.11
+      "bank_after": 9.88,
+      "places": 3
     },
     {
       "time": "20:15",
@@ -363,9 +375,10 @@
       "sp_dec": 6.5,
       "pos": 6,
       "res": "UNPL",
-      "stake": 1.26,
+      "stake": 0.1,
       "ret": 0.0,
-      "bank_after": 124.85
+      "bank_after": 9.78,
+      "places": 4
     }
   ],
   "strings": {
@@ -386,10 +399,7 @@
       "sp_dec": 19.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Smokehouse",
-      "stake": 0.94,
-      "ret": 0.0,
-      "bank_after": 93.27
+      "lost_to": "Smokehouse"
     },
     {
       "time": "13:50",
@@ -403,10 +413,7 @@
       "sp_dec": 13.0,
       "pos": 3,
       "res": "UNPL",
-      "lost_to": "Bucephalus",
-      "stake": 0.93,
-      "ret": 0.0,
-      "bank_after": 92.34
+      "lost_to": "Bucephalus"
     },
     {
       "time": "14:35",
@@ -420,10 +427,7 @@
       "sp_dec": 6.5,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Donnie Azoff",
-      "stake": 0.91,
-      "ret": 0.0,
-      "bank_after": 129.69
+      "lost_to": "Donnie Azoff"
     },
     {
       "time": "14:35",
@@ -437,10 +441,7 @@
       "sp_dec": 41.0,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Donnie Azoff",
-      "stake": 0.91,
-      "ret": 41.0,
-      "bank_after": 130.6
+      "lost_to": "Donnie Azoff"
     },
     {
       "time": "14:53",
@@ -468,10 +469,7 @@
       "sp_dec": 7.0,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Stoneacre Donny",
-      "stake": 1.3,
-      "ret": 7.0,
-      "bank_after": 134.09
+      "lost_to": "Stoneacre Donny"
     },
     {
       "time": "15:20",
@@ -499,10 +497,7 @@
       "sp_dec": 9.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Marble Sands",
-      "stake": 1.33,
-      "ret": 0.0,
-      "bank_after": 131.42
+      "lost_to": "Marble Sands"
     },
     {
       "time": "15:43",
@@ -516,10 +511,7 @@
       "sp_dec": 6.5,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Winston's Oath",
-      "stake": 1.31,
-      "ret": 6.5,
-      "bank_after": 135.3
+      "lost_to": "Winston's Oath"
     },
     {
       "time": "16:00",
@@ -533,10 +525,7 @@
       "sp_dec": 15.0,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "Seadreamin",
-      "stake": 1.35,
-      "ret": 0.0,
-      "bank_after": 132.6
+      "lost_to": "Seadreamin"
     },
     {
       "time": "16:00",
@@ -550,10 +539,7 @@
       "sp_dec": 51.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Seadreamin",
-      "stake": 1.35,
-      "ret": 0.0,
-      "bank_after": 133.95
+      "lost_to": "Seadreamin"
     },
     {
       "time": "17:00",
@@ -567,10 +553,7 @@
       "sp_dec": 13.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Royal Message",
-      "stake": 1.31,
-      "ret": 0.0,
-      "bank_after": 133.15
+      "lost_to": "Royal Message"
     },
     {
       "time": "17:30",
@@ -584,10 +567,7 @@
       "sp_dec": 10.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Frantic",
-      "stake": 1.33,
-      "ret": 0.0,
-      "bank_after": 131.82
+      "lost_to": "Frantic"
     },
     {
       "time": "18:45",
@@ -629,10 +609,7 @@
       "sp_dec": 17.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Suzie Songs",
-      "stake": 1.33,
-      "ret": 0.0,
-      "bank_after": 130.0
+      "lost_to": "Suzie Songs"
     },
     {
       "time": "18:45",
@@ -646,10 +623,7 @@
       "sp_dec": 51.0,
       "pos": 13,
       "res": "UNPL",
-      "lost_to": "Suzie Songs",
-      "stake": 1.33,
-      "ret": 0.0,
-      "bank_after": 128.67
+      "lost_to": "Suzie Songs"
     },
     {
       "time": "19:15",
@@ -663,10 +637,7 @@
       "sp_dec": 6.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Naval Gazer",
-      "stake": 1.29,
-      "ret": 0.0,
-      "bank_after": 127.38
+      "lost_to": "Naval Gazer"
     }
   ],
   "outsider_score": {
@@ -681,10 +652,10 @@
     "place_pct": 39
   },
   "bank": {
-    "start": 93.58,
-    "end": 124.85,
-    "next_stake": 1.25,
+    "start": 10.1,
+    "end": 9.78,
+    "next_stake": 0.1,
     "season_start": 10.0,
-    "season_end": 124.85
+    "season_end": 9.78
   }
 }

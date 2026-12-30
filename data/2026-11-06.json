@@ -745,5 +745,11 @@
       "string_rank": 1,
       "lost_to": "Naval Gazer"
     }
-  ]
+  ],
+  "bank": {
+    "start": 10.1,
+    "next_stake": 0.1,
+    "season_start": 10.0,
+    "season_end": 10.1
+  }
 }

@@ -102,9 +102,10 @@
       "sp_dec": 3.5,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 77.58
+      "stake": 0.08,
+      "ret": 0.05,
+      "bank_after": 8.33,
+      "places": 3
     },
     {
       "time": "13:50",
@@ -117,9 +118,10 @@
       "sp_dec": 3.0,
       "pos": 3,
       "res": "UNPL",
-      "stake": 0.78,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 76.8
+      "bank_after": 8.25,
+      "places": 1
     },
     {
       "time": "15:25",
@@ -132,9 +134,10 @@
       "sp_dec": 5.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.77,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 76.03
+      "bank_after": 8.17,
+      "places": 3
     },
     {
       "time": "15:36",
@@ -147,9 +150,10 @@
       "sp_dec": 11.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.76,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 75.27
+      "bank_after": 8.09,
+      "places": 3
     },
     {
       "time": "16:15",
@@ -162,9 +166,10 @@
       "sp_dec": 19.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.75,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 74.52
+      "bank_after": 8.01,
+      "places": 2
     }
   ],
   "strings": {
@@ -199,10 +204,7 @@
       "sp_dec": 6.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Darkwing",
-      "stake": 0.75,
-      "ret": 0.0,
-      "bank_after": 73.77
+      "lost_to": "Darkwing"
     },
     {
       "time": "17:45",
@@ -216,10 +218,7 @@
       "sp_dec": 34.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Ten Sixty Six",
-      "stake": 0.74,
-      "ret": 0.0,
-      "bank_after": 73.03
+      "lost_to": "Ten Sixty Six"
     }
   ],
   "outsider_score": {
@@ -270,10 +269,10 @@
     "place_pct": 0
   },
   "bank": {
-    "start": 78.36,
-    "end": 73.03,
-    "next_stake": 0.73,
+    "start": 8.36,
+    "end": 8.01,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 73.03
+    "season_end": 8.01
   }
 }

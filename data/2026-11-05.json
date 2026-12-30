@@ -627,5 +627,11 @@
       "string_rank": 1,
       "lost_to": "Alanka"
     }
-  ]
+  ],
+  "bank": {
+    "start": 10.49,
+    "next_stake": 0.1,
+    "season_start": 10.0,
+    "season_end": 10.49
+  }
 }

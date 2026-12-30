@@ -139,9 +139,10 @@
       "sp_dec": 2.375,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.61,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 60.26
+      "bank_after": 8.06,
+      "places": 3
     },
     {
       "time": "12:37",
@@ -154,9 +155,10 @@
       "sp_dec": 2.625,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.59,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 58.46
+      "bank_after": 7.98,
+      "places": 2
     },
     {
       "time": "12:49",
@@ -169,9 +171,10 @@
       "sp_dec": 13.0,
       "pos": 7,
       "res": "UNPL",
-      "stake": 0.58,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 57.88
+      "bank_after": 7.9,
+      "places": 3
     },
     {
       "time": "14:37",
@@ -184,9 +187,10 @@
       "sp_dec": 6.5,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.57,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 56.16
+      "bank_after": 7.82,
+      "places": 3
     },
     {
       "time": "14:43",
@@ -211,9 +215,10 @@
       "sp_dec": 17.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.56,
-      "ret": 17.0,
-      "bank_after": 72.6
+      "stake": 0.08,
+      "ret": 0.58,
+      "bank_after": 8.32,
+      "places": 3
     },
     {
       "time": "15:25",
@@ -226,9 +231,10 @@
       "sp_dec": 5.5,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.73,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 71.87
+      "bank_after": 8.24,
+      "places": 3
     },
     {
       "time": "15:49",
@@ -241,9 +247,10 @@
       "sp_dec": 4.0,
       "pos": 10,
       "res": "UNPL",
-      "stake": 0.71,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 70.44
+      "bank_after": 8.16,
+      "places": 4
     }
   ],
   "strings": {
@@ -264,10 +271,7 @@
       "sp_dec": 9.5,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Arkat",
-      "stake": 0.61,
-      "ret": 0.0,
-      "bank_after": 59.65
+      "lost_to": "Arkat"
     },
     {
       "time": "12:30",
@@ -281,10 +285,7 @@
       "sp_dec": 17.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Beechwood Road",
-      "stake": 0.6,
-      "ret": 0.0,
-      "bank_after": 59.05
+      "lost_to": "Beechwood Road"
     },
     {
       "time": "13:25",
@@ -298,10 +299,7 @@
       "sp_dec": 9.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Gilet",
-      "stake": 0.58,
-      "ret": 0.0,
-      "bank_after": 57.3
+      "lost_to": "Gilet"
     },
     {
       "time": "14:13",
@@ -329,10 +327,7 @@
       "sp_dec": 13.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "I Am Lorenzo",
-      "stake": 0.57,
-      "ret": 0.0,
-      "bank_after": 56.73
+      "lost_to": "I Am Lorenzo"
     },
     {
       "time": "15:30",
@@ -346,10 +341,7 @@
       "sp_dec": 7.5,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Doctor Grimwig",
-      "stake": 0.72,
-      "ret": 0.0,
-      "bank_after": 71.15
+      "lost_to": "Doctor Grimwig"
     }
   ],
   "outsider_score": {
@@ -439,10 +431,10 @@
     "place_pct": 25
   },
   "bank": {
-    "start": 60.87,
-    "end": 70.44,
-    "next_stake": 0.7,
+    "start": 8.14,
+    "end": 8.16,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 70.44
+    "season_end": 8.16
   }
 }

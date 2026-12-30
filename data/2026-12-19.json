@@ -993,9 +993,9 @@
     }
   ],
   "bank": {
-    "start": 57.06,
-    "next_stake": 0.57,
+    "start": 6.5,
+    "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 57.06
+    "season_end": 6.5
   }
 }

@@ -143,9 +143,10 @@
       "sp_dec": 2.5,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.75,
-      "ret": 2.5,
-      "bank_after": 76.5
+      "stake": 0.08,
+      "ret": 0.16,
+      "bank_after": 8.34,
+      "places": 2
     },
     {
       "time": "13:15",
@@ -158,9 +159,10 @@
       "sp_dec": 5.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 75.73
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 8.37,
+      "places": 3
     },
     {
       "time": "13:45",
@@ -173,9 +175,10 @@
       "sp_dec": 8.0,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.76,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 74.97
+      "bank_after": 8.29,
+      "places": 2
     },
     {
       "time": "14:15",
@@ -188,9 +191,10 @@
       "sp_dec": 6.5,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.75,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 74.22
+      "bank_after": 8.21,
+      "places": 3
     },
     {
       "time": "14:45",
@@ -203,9 +207,10 @@
       "sp_dec": 8.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.73,
-      "ret": 8.0,
-      "bank_after": 80.74
+      "stake": 0.08,
+      "ret": 0.33,
+      "bank_after": 8.46,
+      "places": 3
     },
     {
       "time": "15:45",
@@ -218,9 +223,10 @@
       "sp_dec": 4.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.81,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 79.93
+      "bank_after": 8.38,
+      "places": 3
     },
     {
       "time": "19:00",
@@ -233,9 +239,10 @@
       "sp_dec": 5.0,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.76,
-      "ret": 0.0,
-      "bank_after": 75.24
+      "stake": 0.08,
+      "ret": 0.06,
+      "bank_after": 8.36,
+      "places": 3
     },
     {
       "time": "20:00",
@@ -248,9 +255,10 @@
       "sp_dec": 7.0,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.75,
-      "ret": 0.0,
-      "bank_after": 74.49
+      "stake": 0.08,
+      "ret": 0.06,
+      "bank_after": 8.34,
+      "places": 3
     },
     {
       "time": "20:30",
@@ -263,9 +271,10 @@
       "sp_dec": 2.1,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.74,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 73.0
+      "bank_after": 8.26,
+      "places": 3
     }
   ],
   "strings": {
@@ -300,10 +309,7 @@
       "sp_dec": 5.5,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Tune In A Box",
-      "stake": 0.75,
-      "ret": 0.0,
-      "bank_after": 73.47
+      "lost_to": "Tune In A Box"
     },
     {
       "time": "15:45",
@@ -317,10 +323,7 @@
       "sp_dec": 11.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Kotari",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 79.12
+      "lost_to": "Kotari"
     },
     {
       "time": "17:00",
@@ -334,10 +337,7 @@
       "sp_dec": 251.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Peacock's Way",
-      "stake": 0.79,
-      "ret": 0.0,
-      "bank_after": 78.33
+      "lost_to": "Peacock's Way"
     },
     {
       "time": "17:30",
@@ -351,10 +351,7 @@
       "sp_dec": 34.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Masai Land",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 77.55
+      "lost_to": "Masai Land"
     },
     {
       "time": "17:30",
@@ -368,10 +365,7 @@
       "sp_dec": 251.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Masai Land",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 76.77
+      "lost_to": "Masai Land"
     },
     {
       "time": "18:30",
@@ -385,10 +379,7 @@
       "sp_dec": 19.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Rosenpur",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 76.0
+      "lost_to": "Rosenpur"
     },
     {
       "time": "20:00",
@@ -402,10 +393,7 @@
       "sp_dec": 15.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Sea The Light",
-      "stake": 0.75,
-      "ret": 0.0,
-      "bank_after": 73.74
+      "lost_to": "Sea The Light"
     }
   ],
   "outsider_score": {
@@ -482,10 +470,10 @@
     "place_pct": 50
   },
   "bank": {
-    "start": 74.75,
-    "end": 73.0,
-    "next_stake": 0.73,
+    "start": 8.26,
+    "end": 8.26,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 73.0
+    "season_end": 8.26
   }
 }

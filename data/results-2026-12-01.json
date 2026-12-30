@@ -125,9 +125,10 @@
       "sp_dec": 9.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.89,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 87.91
+      "bank_after": 8.26,
+      "places": 3
     },
     {
       "time": "13:40",
@@ -140,9 +141,10 @@
       "sp_dec": 5.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.87,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 86.15
+      "bank_after": 8.18,
+      "places": 3
     },
     {
       "time": "14:09",
@@ -167,9 +169,10 @@
       "sp_dec": 6.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.84,
-      "ret": 0.0,
-      "bank_after": 83.59
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 8.21,
+      "places": 3
     },
     {
       "time": "15:54",
@@ -194,9 +197,10 @@
       "sp_dec": 7.0,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 79.48
+      "stake": 0.08,
+      "ret": 0.13,
+      "bank_after": 8.26,
+      "places": 2
     },
     {
       "time": "17:15",
@@ -209,9 +213,10 @@
       "sp_dec": 1.4,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.77,
-      "ret": 1.4,
-      "bank_after": 77.74
+      "stake": 0.08,
+      "ret": 0.1,
+      "bank_after": 8.28,
+      "places": 2
     },
     {
       "time": "17:30",
@@ -224,9 +229,10 @@
       "sp_dec": 2.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.78,
-      "ret": 2.0,
-      "bank_after": 78.96
+      "stake": 0.08,
+      "ret": 0.13,
+      "bank_after": 8.33,
+      "places": 2
     }
   ],
   "strings": {
@@ -247,10 +253,7 @@
       "sp_dec": 15.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Guchen",
-      "stake": 0.89,
-      "ret": 0.0,
-      "bank_after": 87.02
+      "lost_to": "Guchen"
     },
     {
       "time": "13:40",
@@ -264,10 +267,7 @@
       "sp_dec": 13.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Custodium",
-      "stake": 0.87,
-      "ret": 0.0,
-      "bank_after": 85.28
+      "lost_to": "Custodium"
     },
     {
       "time": "14:09",
@@ -281,10 +281,7 @@
       "sp_dec": 1.8333333333333335,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Ancient Poet",
-      "stake": 0.85,
-      "ret": 0.0,
-      "bank_after": 84.43
+      "lost_to": "Ancient Poet"
     },
     {
       "time": "14:44",
@@ -298,10 +295,7 @@
       "sp_dec": 4.333333333333334,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Tribe",
-      "stake": 0.84,
-      "ret": 0.0,
-      "bank_after": 82.75
+      "lost_to": "Tribe"
     },
     {
       "time": "14:44",
@@ -315,10 +309,7 @@
       "sp_dec": 15.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Tribe",
-      "stake": 0.84,
-      "ret": 0.0,
-      "bank_after": 81.91
+      "lost_to": "Tribe"
     },
     {
       "time": "14:50",
@@ -332,10 +323,7 @@
       "sp_dec": 13.0,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "I Spy A Diva",
-      "stake": 0.82,
-      "ret": 0.0,
-      "bank_after": 81.09
+      "lost_to": "I Spy A Diva"
     },
     {
       "time": "15:54",
@@ -349,10 +337,7 @@
       "sp_dec": 34.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Good Bye Girl",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 80.28
+      "lost_to": "Good Bye Girl"
     },
     {
       "time": "16:30",
@@ -366,10 +351,7 @@
       "sp_dec": 5.5,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Sayidah Iffraaj",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 78.68
+      "lost_to": "Sayidah Iffraaj"
     },
     {
       "time": "16:45",
@@ -383,10 +365,7 @@
       "sp_dec": 13.0,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "Ventura Power",
-      "stake": 0.79,
-      "ret": 0.0,
-      "bank_after": 77.89
+      "lost_to": "Ventura Power"
     },
     {
       "time": "17:00",
@@ -400,10 +379,7 @@
       "sp_dec": 67.0,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "Back At One",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 77.11
+      "lost_to": "Back At One"
     },
     {
       "time": "19:45",
@@ -417,10 +393,7 @@
       "sp_dec": 9.5,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Silent City",
-      "stake": 0.79,
-      "ret": 0.0,
-      "bank_after": 78.17
+      "lost_to": "Silent City"
     }
   ],
   "outsider_score": {
@@ -523,10 +496,10 @@
     "place_pct": 17
   },
   "bank": {
-    "start": 88.8,
-    "end": 78.17,
-    "next_stake": 0.78,
+    "start": 8.34,
+    "end": 8.33,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 78.17
+    "season_end": 8.33
   }
 }

@@ -1386,5 +1386,11 @@
       "string_rank": 2,
       "lost_to": "stablemate Super Hit"
     }
-  ]
+  ],
+  "bank": {
+    "start": 10.32,
+    "next_stake": 0.1,
+    "season_start": 10.0,
+    "season_end": 10.32
+  }
 }

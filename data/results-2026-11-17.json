@@ -118,9 +118,10 @@
       "sp_dec": 3.25,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.73,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 72.27
+      "bank_after": 8.18,
+      "places": 3
     },
     {
       "time": "12:10",
@@ -133,9 +134,10 @@
       "sp_dec": 3.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.72,
-      "ret": 3.0,
-      "bank_after": 73.82
+      "stake": 0.08,
+      "ret": 0.19,
+      "bank_after": 8.29,
+      "places": 3
     },
     {
       "time": "14:25",
@@ -148,9 +150,10 @@
       "sp_dec": 2.875,
       "pos": 4,
       "res": "PLACE",
-      "stake": 0.72,
-      "ret": 0.0,
-      "bank_after": 71.63
+      "stake": 0.08,
+      "ret": 0.04,
+      "bank_after": 8.25,
+      "places": 4
     },
     {
       "time": "15:50",
@@ -163,9 +166,10 @@
       "sp_dec": 2.25,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.71,
-      "ret": 0.0,
-      "bank_after": 70.2
+      "stake": 0.08,
+      "ret": 0.04,
+      "bank_after": 8.21,
+      "places": 3
     },
     {
       "time": "20:00",
@@ -178,9 +182,10 @@
       "sp_dec": 7.0,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.7,
-      "ret": 0.0,
-      "bank_after": 69.5
+      "stake": 0.08,
+      "ret": 0.13,
+      "bank_after": 8.26,
+      "places": 2
     }
   ],
   "strings": {
@@ -201,10 +206,7 @@
       "sp_dec": 101.0,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "They're Chancers",
-      "stake": 0.73,
-      "ret": 0.0,
-      "bank_after": 71.54
+      "lost_to": "They're Chancers"
     },
     {
       "time": "12:10",
@@ -232,10 +234,7 @@
       "sp_dec": 21.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Abbey Farmer",
-      "stake": 0.74,
-      "ret": 0.0,
-      "bank_after": 73.08
+      "lost_to": "Abbey Farmer"
     },
     {
       "time": "13:25",
@@ -249,10 +248,7 @@
       "sp_dec": 19.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Pedro The Poet",
-      "stake": 0.73,
-      "ret": 0.0,
-      "bank_after": 72.35
+      "lost_to": "Pedro The Poet"
     },
     {
       "time": "14:25",
@@ -266,10 +262,7 @@
       "sp_dec": 21.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Doyen Du Bar",
-      "stake": 0.72,
-      "ret": 0.0,
-      "bank_after": 70.91
+      "lost_to": "Doyen Du Bar"
     }
   ],
   "outsider_score": {
@@ -320,10 +313,10 @@
     "place_pct": 50
   },
   "bank": {
-    "start": 73.0,
-    "end": 69.5,
-    "next_stake": 0.7,
+    "start": 8.26,
+    "end": 8.26,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 69.5
+    "season_end": 8.26
   }
 }

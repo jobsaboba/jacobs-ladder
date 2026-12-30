@@ -160,9 +160,10 @@
       "sp_dec": 13.0,
       "pos": 0,
       "res": "UNPL",
-      "stake": 0.98,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 96.54
+      "bank_after": 8.5,
+      "places": 3
     },
     {
       "time": "14:20",
@@ -175,9 +176,10 @@
       "sp_dec": 6.0,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.96,
-      "ret": 0.0,
-      "bank_after": 94.6
+      "stake": 0.09,
+      "ret": 0.07,
+      "bank_after": 8.48,
+      "places": 3
     },
     {
       "time": "15:00",
@@ -202,9 +204,10 @@
       "sp_dec": 1.6153846153846154,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.94,
-      "ret": 1.62,
-      "bank_after": 94.33
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 8.51,
+      "places": 3
     },
     {
       "time": "18:00",
@@ -217,9 +220,10 @@
       "sp_dec": 2.75,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.92,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 91.54
+      "bank_after": 8.42,
+      "places": 3
     },
     {
       "time": "19:00",
@@ -244,9 +248,10 @@
       "sp_dec": 5.0,
       "pos": 7,
       "res": "UNPL",
-      "stake": 0.91,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 89.71
+      "bank_after": 8.34,
+      "places": 3
     }
   ],
   "strings": {
@@ -267,10 +272,7 @@
       "sp_dec": 51.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Orchard",
-      "stake": 0.98,
-      "ret": 0.0,
-      "bank_after": 97.52
+      "lost_to": "Orchard"
     },
     {
       "time": "13:45",
@@ -284,10 +286,7 @@
       "sp_dec": 251.0,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "Ben Cruachan",
-      "stake": 0.98,
-      "ret": 0.0,
-      "bank_after": 95.56
+      "lost_to": "Ben Cruachan"
     },
     {
       "time": "13:45",
@@ -315,10 +314,7 @@
       "sp_dec": 15.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Zo Zaal",
-      "stake": 0.95,
-      "ret": 0.0,
-      "bank_after": 93.65
+      "lost_to": "Zo Zaal"
     },
     {
       "time": "16:15",
@@ -332,10 +328,7 @@
       "sp_dec": 67.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Age Of Reason",
-      "stake": 0.94,
-      "ret": 0.0,
-      "bank_after": 93.39
+      "lost_to": "Age Of Reason"
     },
     {
       "time": "16:30",
@@ -349,10 +342,7 @@
       "sp_dec": 67.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Glamorous Wild",
-      "stake": 0.93,
-      "ret": 0.0,
-      "bank_after": 92.46
+      "lost_to": "Glamorous Wild"
     },
     {
       "time": "18:30",
@@ -366,10 +356,7 @@
       "sp_dec": 34.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Moonlight Mirage",
-      "stake": 0.92,
-      "ret": 0.0,
-      "bank_after": 90.62
+      "lost_to": "Moonlight Mirage"
     },
     {
       "time": "19:30",
@@ -383,10 +370,7 @@
       "sp_dec": 23.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Beaming Light",
-      "stake": 0.91,
-      "ret": 0.0,
-      "bank_after": 88.8
+      "lost_to": "Beaming Light"
     }
   ],
   "outsider_score": {
@@ -437,10 +421,10 @@
     "place_pct": 0
   },
   "bank": {
-    "start": 98.5,
-    "end": 88.8,
-    "next_stake": 0.89,
+    "start": 8.59,
+    "end": 8.34,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 88.8
+    "season_end": 8.34
   }
 }

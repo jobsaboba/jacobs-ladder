@@ -141,9 +141,10 @@
       "sp_dec": 11.0,
       "pos": 8,
       "res": "UNPL",
-      "stake": 0.5,
+      "stake": 0.06,
       "ret": 0.0,
-      "bank_after": 49.51
+      "bank_after": 6.01,
+      "places": 3
     },
     {
       "time": "12:43",
@@ -156,9 +157,10 @@
       "sp_dec": 3.75,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.5,
+      "stake": 0.06,
       "ret": 0.0,
-      "bank_after": 49.01
+      "bank_after": 5.95,
+      "places": 3
     },
     {
       "time": "13:50",
@@ -171,9 +173,10 @@
       "sp_dec": 4.0,
       "pos": 3,
       "res": "UNPL",
-      "stake": 0.49,
+      "stake": 0.06,
       "ret": 0.0,
-      "bank_after": 48.03
+      "bank_after": 5.89,
+      "places": 2
     },
     {
       "time": "14:22",
@@ -186,9 +189,10 @@
       "sp_dec": 2.5,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.48,
-      "ret": 2.5,
-      "bank_after": 50.05
+      "stake": 0.06,
+      "ret": 0.12,
+      "bank_after": 5.95,
+      "places": 2
     },
     {
       "time": "15:30",
@@ -201,9 +205,10 @@
       "sp_dec": 3.5,
       "pos": 11,
       "res": "UNPL",
-      "stake": 0.62,
+      "stake": 0.06,
       "ret": 0.0,
-      "bank_after": 60.98
+      "bank_after": 5.89,
+      "places": 3
     },
     {
       "time": "17:00",
@@ -216,9 +221,10 @@
       "sp_dec": 7.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.6,
+      "stake": 0.06,
       "ret": 0.0,
-      "bank_after": 59.76
+      "bank_after": 5.83,
+      "places": 2
     },
     {
       "time": "19:00",
@@ -231,9 +237,10 @@
       "sp_dec": 6.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.59,
-      "ret": 6.0,
-      "bank_after": 64.57
+      "stake": 0.06,
+      "ret": 0.21,
+      "bank_after": 5.98,
+      "places": 3
     }
   ],
   "strings": {
@@ -254,10 +261,7 @@
       "sp_dec": 29.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Deferred Interest",
-      "stake": 0.51,
-      "ret": 0.0,
-      "bank_after": 50.01
+      "lost_to": "Deferred Interest"
     },
     {
       "time": "13:15",
@@ -271,10 +275,7 @@
       "sp_dec": 12.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Light Fandango",
-      "stake": 0.49,
-      "ret": 0.0,
-      "bank_after": 48.52
+      "lost_to": "Light Fandango"
     },
     {
       "time": "14:22",
@@ -288,10 +289,7 @@
       "sp_dec": 3.5,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Double Powerful",
-      "stake": 0.48,
-      "ret": 0.0,
-      "bank_after": 49.09
+      "lost_to": "Double Powerful"
     },
     {
       "time": "14:22",
@@ -305,10 +303,7 @@
       "sp_dec": 6.5,
       "pos": 3,
       "res": "UNPL",
-      "lost_to": "Double Powerful",
-      "stake": 0.48,
-      "ret": 0.0,
-      "bank_after": 49.57
+      "lost_to": "Double Powerful"
     },
     {
       "time": "14:57",
@@ -322,10 +317,7 @@
       "sp_dec": 13.0,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Smokehouse",
-      "stake": 0.49,
-      "ret": 13.0,
-      "bank_after": 61.6
+      "lost_to": "Smokehouse"
     },
     {
       "time": "15:30",
@@ -339,10 +331,7 @@
       "sp_dec": 29.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Red Acres Max",
-      "stake": 0.62,
-      "ret": 0.0,
-      "bank_after": 60.36
+      "lost_to": "Red Acres Max"
     },
     {
       "time": "18:00",
@@ -356,10 +345,7 @@
       "sp_dec": 34.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Cosmocrat",
-      "stake": 0.6,
-      "ret": 0.0,
-      "bank_after": 59.16
+      "lost_to": "Cosmocrat"
     },
     {
       "time": "19:00",
@@ -387,10 +373,7 @@
       "sp_dec": 6.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Oratorical",
-      "stake": 0.65,
-      "ret": 0.0,
-      "bank_after": 63.92
+      "lost_to": "Oratorical"
     }
   ],
   "outsider_score": {
@@ -480,10 +463,10 @@
     "place_pct": 40
   },
   "bank": {
-    "start": 50.52,
-    "end": 63.92,
-    "next_stake": 0.64,
+    "start": 6.07,
+    "end": 5.98,
+    "next_stake": 0.06,
     "season_start": 10.0,
-    "season_end": 63.92
+    "season_end": 5.98
   }
 }

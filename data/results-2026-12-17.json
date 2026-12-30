@@ -202,9 +202,10 @@
       "sp_dec": 3.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.68,
-      "ret": 0.0,
-      "bank_after": 67.31
+      "stake": 0.07,
+      "ret": 0.08,
+      "bank_after": 7.39,
+      "places": 3
     },
     {
       "time": "12:27",
@@ -217,9 +218,10 @@
       "sp_dec": 5.5,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.67,
-      "ret": 0.0,
-      "bank_after": 65.96
+      "stake": 0.07,
+      "ret": 0.05,
+      "bank_after": 7.37,
+      "places": 3
     },
     {
       "time": "12:34",
@@ -232,9 +234,10 @@
       "sp_dec": 1.3636363636363638,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.66,
-      "ret": 0.0,
-      "bank_after": 65.3
+      "stake": 0.07,
+      "ret": 0.06,
+      "bank_after": 7.36,
+      "places": 3
     },
     {
       "time": "12:40",
@@ -247,9 +250,10 @@
       "sp_dec": 3.125,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.65,
-      "ret": 0.0,
-      "bank_after": 64.65
+      "stake": 0.07,
+      "ret": 0.09,
+      "bank_after": 7.38,
+      "places": 2
     },
     {
       "time": "12:45",
@@ -262,9 +266,10 @@
       "sp_dec": 1.8333333333333335,
       "pos": 2,
       "res": "UNPL",
-      "stake": 0.64,
+      "stake": 0.07,
       "ret": 0.0,
-      "bank_after": 63.36
+      "bank_after": 7.31,
+      "places": 1
     },
     {
       "time": "13:10",
@@ -277,9 +282,10 @@
       "sp_dec": 6.5,
       "pos": 3,
       "res": "UNPL",
-      "stake": 0.63,
+      "stake": 0.07,
       "ret": 0.0,
-      "bank_after": 62.1
+      "bank_after": 7.24,
+      "places": 2
     },
     {
       "time": "13:40",
@@ -292,9 +298,10 @@
       "sp_dec": 17.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.6,
+      "stake": 0.07,
       "ret": 0.0,
-      "bank_after": 59.63
+      "bank_after": 7.17,
+      "places": 3
     },
     {
       "time": "13:51",
@@ -307,9 +314,10 @@
       "sp_dec": 4.333333333333334,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.6,
+      "stake": 0.07,
       "ret": 0.0,
-      "bank_after": 59.03
+      "bank_after": 7.1,
+      "places": 3
     },
     {
       "time": "14:10",
@@ -322,9 +330,10 @@
       "sp_dec": 3.25,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.59,
-      "ret": 3.25,
-      "bank_after": 61.69
+      "stake": 0.07,
+      "ret": 0.18,
+      "bank_after": 7.21,
+      "places": 2
     },
     {
       "time": "15:15",
@@ -337,9 +346,10 @@
       "sp_dec": 3.75,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.75,
-      "ret": 3.75,
-      "bank_after": 78.49
+      "stake": 0.07,
+      "ret": 0.19,
+      "bank_after": 7.33,
+      "places": 1
     },
     {
       "time": "15:27",
@@ -352,9 +362,10 @@
       "sp_dec": 9.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.78,
+      "stake": 0.07,
       "ret": 0.0,
-      "bank_after": 77.71
+      "bank_after": 7.26,
+      "places": 3
     },
     {
       "time": "17:00",
@@ -367,9 +378,10 @@
       "sp_dec": 1.9090909090909092,
       "pos": 2,
       "res": "UNPL",
-      "stake": 0.78,
+      "stake": 0.07,
       "ret": 0.0,
-      "bank_after": 76.93
+      "bank_after": 7.19,
+      "places": 1
     },
     {
       "time": "17:30",
@@ -382,9 +394,10 @@
       "sp_dec": 4.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.77,
+      "stake": 0.07,
       "ret": 0.0,
-      "bank_after": 76.16
+      "bank_after": 7.12,
+      "places": 3
     },
     {
       "time": "18:30",
@@ -397,9 +410,10 @@
       "sp_dec": 4.0,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.73,
-      "ret": 0.0,
-      "bank_after": 72.38
+      "stake": 0.07,
+      "ret": 0.09,
+      "bank_after": 7.14,
+      "places": 3
     },
     {
       "time": "19:30",
@@ -412,9 +426,10 @@
       "sp_dec": 10.0,
       "pos": 7,
       "res": "UNPL",
-      "stake": 0.75,
+      "stake": 0.07,
       "ret": 0.0,
-      "bank_after": 74.4
+      "bank_after": 7.07,
+      "places": 2
     },
     {
       "time": "20:30",
@@ -427,9 +442,10 @@
       "sp_dec": 2.25,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.74,
-      "ret": 0.0,
-      "bank_after": 72.91
+      "stake": 0.07,
+      "ret": 0.06,
+      "bank_after": 7.06,
+      "places": 3
     }
   ],
   "strings": {
@@ -450,10 +466,7 @@
       "sp_dec": 34.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Clear Code",
-      "stake": 0.68,
-      "ret": 0.0,
-      "bank_after": 66.63
+      "lost_to": "Clear Code"
     },
     {
       "time": "12:40",
@@ -467,10 +480,7 @@
       "sp_dec": 23.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Yellow Mission",
-      "stake": 0.65,
-      "ret": 0.0,
-      "bank_after": 64.0
+      "lost_to": "Yellow Mission"
     },
     {
       "time": "12:51",
@@ -484,10 +494,7 @@
       "sp_dec": 151.0,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "Molly Hastings",
-      "stake": 0.63,
-      "ret": 0.0,
-      "bank_after": 62.73
+      "lost_to": "Molly Hastings"
     },
     {
       "time": "13:10",
@@ -501,10 +508,7 @@
       "sp_dec": 9.5,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Cuban Cloud",
-      "stake": 0.63,
-      "ret": 0.0,
-      "bank_after": 61.47
+      "lost_to": "Cuban Cloud"
     },
     {
       "time": "13:10",
@@ -518,10 +522,7 @@
       "sp_dec": 301.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Cuban Cloud",
-      "stake": 0.63,
-      "ret": 0.0,
-      "bank_after": 60.84
+      "lost_to": "Cuban Cloud"
     },
     {
       "time": "13:21",
@@ -535,10 +536,7 @@
       "sp_dec": 26.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Noble Fleet",
-      "stake": 0.61,
-      "ret": 0.0,
-      "bank_after": 60.23
+      "lost_to": "Noble Fleet"
     },
     {
       "time": "14:10",
@@ -552,10 +550,7 @@
       "sp_dec": 29.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Musical Soldier",
-      "stake": 0.59,
-      "ret": 0.0,
-      "bank_after": 61.1
+      "lost_to": "Musical Soldier"
     },
     {
       "time": "15:10",
@@ -569,10 +564,7 @@
       "sp_dec": 15.0,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Beach Partee",
-      "stake": 0.61,
-      "ret": 15.0,
-      "bank_after": 75.49
+      "lost_to": "Beach Partee"
     },
     {
       "time": "17:00",
@@ -600,10 +592,7 @@
       "sp_dec": 10.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Berkshire Dream",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 73.85
+      "lost_to": "Berkshire Dream"
     },
     {
       "time": "17:30",
@@ -617,10 +606,7 @@
       "sp_dec": 51.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Berkshire Dream",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 75.39
+      "lost_to": "Berkshire Dream"
     },
     {
       "time": "17:30",
@@ -634,10 +620,7 @@
       "sp_dec": 67.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Berkshire Dream",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 74.62
+      "lost_to": "Berkshire Dream"
     },
     {
       "time": "18:00",
@@ -651,10 +634,7 @@
       "sp_dec": 4.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Milky Way Kid",
-      "stake": 0.74,
-      "ret": 0.0,
-      "bank_after": 73.11
+      "lost_to": "Milky Way Kid"
     },
     {
       "time": "18:30",
@@ -668,10 +648,7 @@
       "sp_dec": 3.5,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "El Presidente",
-      "stake": 0.73,
-      "ret": 3.5,
-      "bank_after": 75.15
+      "lost_to": "El Presidente"
     },
     {
       "time": "19:30",
@@ -685,10 +662,7 @@
       "sp_dec": 51.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Alondra",
-      "stake": 0.75,
-      "ret": 0.0,
-      "bank_after": 73.65
+      "lost_to": "Alondra"
     },
     {
       "time": "20:30",
@@ -702,10 +676,7 @@
       "sp_dec": 6.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Train In Vain",
-      "stake": 0.74,
-      "ret": 0.0,
-      "bank_after": 72.17
+      "lost_to": "Train In Vain"
     },
     {
       "time": "20:30",
@@ -822,10 +793,10 @@
     "place_pct": 50
   },
   "bank": {
-    "start": 67.99,
-    "end": 72.17,
-    "next_stake": 0.72,
+    "start": 7.38,
+    "end": 7.06,
+    "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 72.17
+    "season_end": 7.06
   }
 }

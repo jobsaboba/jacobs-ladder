@@ -419,5 +419,11 @@
       "jockey_sr": "",
       "lost_to": "Port Station"
     }
-  ]
+  ],
+  "bank": {
+    "start": 8.98,
+    "next_stake": 0.09,
+    "season_start": 10.0,
+    "season_end": 8.98
+  }
 }

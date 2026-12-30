@@ -437,5 +437,11 @@
       "string_rank": 1,
       "lost_to": "Yes I'm Mali"
     }
-  ]
+  ],
+  "bank": {
+    "start": 9.82,
+    "next_stake": 0.1,
+    "season_start": 10.0,
+    "season_end": 9.82
+  }
 }

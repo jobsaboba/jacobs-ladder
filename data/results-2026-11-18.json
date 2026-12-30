@@ -157,9 +157,10 @@
       "sp_dec": 6.0,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.69,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 68.11
+      "bank_after": 8.18,
+      "places": 3
     },
     {
       "time": "13:03",
@@ -172,9 +173,10 @@
       "sp_dec": 2.25,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.68,
-      "ret": 2.25,
-      "bank_after": 69.68
+      "stake": 0.08,
+      "ret": 0.14,
+      "bank_after": 8.24,
+      "places": 1
     },
     {
       "time": "14:18",
@@ -187,9 +189,10 @@
       "sp_dec": 3.75,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.68,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 67.61
+      "bank_after": 8.16,
+      "places": 3
     },
     {
       "time": "14:38",
@@ -202,9 +205,10 @@
       "sp_dec": 3.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.66,
-      "ret": 0.0,
-      "bank_after": 65.59
+      "stake": 0.08,
+      "ret": 0.1,
+      "bank_after": 8.18,
+      "places": 2
     },
     {
       "time": "14:48",
@@ -229,9 +233,10 @@
       "sp_dec": 8.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.68,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 67.43
+      "bank_after": 8.1,
+      "places": 3
     },
     {
       "time": "15:18",
@@ -244,9 +249,10 @@
       "sp_dec": 15.0,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.67,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 66.76
+      "bank_after": 8.02,
+      "places": 3
     },
     {
       "time": "15:48",
@@ -259,9 +265,10 @@
       "sp_dec": 9.0,
       "pos": 8,
       "res": "UNPL",
-      "stake": 0.66,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 65.43
+      "bank_after": 7.94,
+      "places": 3
     },
     {
       "time": "18:00",
@@ -274,9 +281,10 @@
       "sp_dec": 2.5,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.64,
-      "ret": 2.5,
-      "bank_after": 65.99
+      "stake": 0.08,
+      "ret": 0.16,
+      "bank_after": 8.02,
+      "places": 3
     },
     {
       "time": "19:00",
@@ -289,9 +297,10 @@
       "sp_dec": 2.625,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.65,
-      "ret": 0.0,
-      "bank_after": 64.7
+      "stake": 0.08,
+      "ret": 0.08,
+      "bank_after": 8.02,
+      "places": 3
     },
     {
       "time": "20:30",
@@ -304,9 +313,10 @@
       "sp_dec": 4.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.67,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 66.26
+      "bank_after": 7.94,
+      "places": 3
     }
   ],
   "strings": {
@@ -327,10 +337,7 @@
       "sp_dec": 17.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Order Driven",
-      "stake": 0.7,
-      "ret": 0.0,
-      "bank_after": 68.8
+      "lost_to": "Order Driven"
     },
     {
       "time": "13:33",
@@ -344,10 +351,7 @@
       "sp_dec": 7.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Wind Your Neck In",
-      "stake": 0.7,
-      "ret": 0.0,
-      "bank_after": 68.98
+      "lost_to": "Wind Your Neck In"
     },
     {
       "time": "13:48",
@@ -375,10 +379,7 @@
       "sp_dec": 26.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Bella Cheval",
-      "stake": 0.69,
-      "ret": 0.0,
-      "bank_after": 68.29
+      "lost_to": "Bella Cheval"
     },
     {
       "time": "14:18",
@@ -392,10 +393,7 @@
       "sp_dec": 13.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Wannabe",
-      "stake": 0.68,
-      "ret": 0.0,
-      "bank_after": 66.93
+      "lost_to": "Wannabe"
     },
     {
       "time": "14:18",
@@ -409,10 +407,7 @@
       "sp_dec": 26.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Wannabe",
-      "stake": 0.68,
-      "ret": 0.0,
-      "bank_after": 66.25
+      "lost_to": "Wannabe"
     },
     {
       "time": "14:38",
@@ -426,10 +421,7 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "Wal Buck's",
-      "stake": 0.66,
-      "ret": 0.0,
-      "bank_after": 64.93
+      "lost_to": "Wal Buck's"
     },
     {
       "time": "14:38",
@@ -443,10 +435,7 @@
       "sp_dec": 4.5,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Wal Buck's",
-      "stake": 0.66,
-      "ret": 4.5,
-      "bank_after": 68.11
+      "lost_to": "Wal Buck's"
     },
     {
       "time": "14:38",
@@ -460,10 +449,7 @@
       "sp_dec": 4.0,
       "pos": 3,
       "res": "UNPL",
-      "lost_to": "Wal Buck's",
-      "stake": 0.66,
-      "ret": 0.0,
-      "bank_after": 64.27
+      "lost_to": "Wal Buck's"
     },
     {
       "time": "14:38",
@@ -491,10 +477,7 @@
       "sp_dec": 1.6666666666666665,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Wispit Twob",
-      "stake": 0.67,
-      "ret": 0.0,
-      "bank_after": 66.09
+      "lost_to": "Wispit Twob"
     },
     {
       "time": "15:18",
@@ -522,10 +505,7 @@
       "sp_dec": 17.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Manssoor",
-      "stake": 0.65,
-      "ret": 0.0,
-      "bank_after": 64.78
+      "lost_to": "Manssoor"
     },
     {
       "time": "17:30",
@@ -539,10 +519,7 @@
       "sp_dec": 5.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Conciliate",
-      "stake": 0.65,
-      "ret": 0.0,
-      "bank_after": 64.13
+      "lost_to": "Conciliate"
     },
     {
       "time": "18:00",
@@ -556,10 +533,7 @@
       "sp_dec": 11.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Divine Rhythm",
-      "stake": 0.64,
-      "ret": 0.0,
-      "bank_after": 65.35
+      "lost_to": "Divine Rhythm"
     },
     {
       "time": "19:00",
@@ -573,10 +547,7 @@
       "sp_dec": 2.875,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Palladas",
-      "stake": 0.65,
-      "ret": 2.88,
-      "bank_after": 66.93
+      "lost_to": "Palladas"
     }
   ],
   "outsider_score": {
@@ -679,10 +650,10 @@
     "place_pct": 50
   },
   "bank": {
-    "start": 69.5,
-    "end": 66.26,
-    "next_stake": 0.66,
+    "start": 8.26,
+    "end": 7.94,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 66.26
+    "season_end": 7.94
   }
 }

@@ -129,9 +129,10 @@
       "sp_dec": 5.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.82,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 81.27
+      "bank_after": 8.37,
+      "places": 3
     },
     {
       "time": "12:30",
@@ -144,9 +145,10 @@
       "sp_dec": 3.0,
       "pos": 2,
       "res": "UNPL",
-      "stake": 0.8,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 79.66
+      "bank_after": 8.29,
+      "places": 1
     },
     {
       "time": "12:41",
@@ -159,9 +161,10 @@
       "sp_dec": 5.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.79,
-      "ret": 0.0,
-      "bank_after": 78.07
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 8.32,
+      "places": 3
     },
     {
       "time": "13:16",
@@ -174,9 +177,10 @@
       "sp_dec": 2.625,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.77,
-      "ret": 2.62,
-      "bank_after": 79.14
+      "stake": 0.08,
+      "ret": 0.16,
+      "bank_after": 8.4,
+      "places": 2
     },
     {
       "time": "14:50",
@@ -189,9 +193,10 @@
       "sp_dec": 1.6153846153846154,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.77,
-      "ret": 1.62,
-      "bank_after": 77.68
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 8.43,
+      "places": 3
     },
     {
       "time": "15:01",
@@ -204,9 +209,10 @@
       "sp_dec": 5.5,
       "pos": 8,
       "res": "UNPL",
-      "stake": 0.78,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 76.9
+      "bank_after": 8.35,
+      "places": 3
     },
     {
       "time": "15:36",
@@ -219,9 +225,10 @@
       "sp_dec": 3.125,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.95,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 94.18
+      "bank_after": 8.27,
+      "places": 2
     }
   ],
   "strings": {
@@ -242,10 +249,7 @@
       "sp_dec": 41.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Yafaarr",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 80.46
+      "lost_to": "Yafaarr"
     },
     {
       "time": "12:30",
@@ -259,10 +263,7 @@
       "sp_dec": 13.0,
       "pos": 3,
       "res": "UNPL",
-      "lost_to": "Princess Of Habo",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 78.86
+      "lost_to": "Princess Of Habo"
     },
     {
       "time": "13:05",
@@ -276,10 +277,7 @@
       "sp_dec": 8.5,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Thetype Istitle",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 77.29
+      "lost_to": "Thetype Istitle"
     },
     {
       "time": "13:16",
@@ -293,10 +291,7 @@
       "sp_dec": 4.5,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Tell The Tale",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 77.6
+      "lost_to": "Tell The Tale"
     },
     {
       "time": "13:16",
@@ -310,10 +305,7 @@
       "sp_dec": 9.5,
       "pos": 3,
       "res": "UNPL",
-      "lost_to": "Tell The Tale",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 78.37
+      "lost_to": "Tell The Tale"
     },
     {
       "time": "13:16",
@@ -327,10 +319,7 @@
       "sp_dec": 4.5,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "Tell The Tale",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 76.83
+      "lost_to": "Tell The Tale"
     },
     {
       "time": "15:15",
@@ -344,10 +333,7 @@
       "sp_dec": 19.0,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Duke Otto",
-      "stake": 0.77,
-      "ret": 19.0,
-      "bank_after": 95.13
+      "lost_to": "Duke Otto"
     }
   ],
   "outsider_score": {
@@ -424,10 +410,10 @@
     "place_pct": 50
   },
   "bank": {
-    "start": 82.09,
-    "end": 94.18,
-    "next_stake": 0.94,
+    "start": 8.45,
+    "end": 8.27,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 94.18
+    "season_end": 8.27
   }
 }

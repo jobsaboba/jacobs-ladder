@@ -139,9 +139,10 @@
       "sp_dec": 4.0,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.99,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 97.61
+      "bank_after": 8.32,
+      "places": 3
     },
     {
       "time": "13:35",
@@ -154,9 +155,10 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "UNPL",
-      "stake": 0.98,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 96.63
+      "bank_after": 8.24,
+      "places": 3
     },
     {
       "time": "14:00",
@@ -169,9 +171,10 @@
       "sp_dec": 17.0,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.96,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 94.69
+      "bank_after": 8.16,
+      "places": 2
     },
     {
       "time": "17:00",
@@ -184,9 +187,10 @@
       "sp_dec": 12.0,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.94,
-      "ret": 0.0,
-      "bank_after": 92.8
+      "stake": 0.08,
+      "ret": 0.17,
+      "bank_after": 8.25,
+      "places": 3
     },
     {
       "time": "18:30",
@@ -211,9 +215,10 @@
       "sp_dec": 6.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.9,
-      "ret": 6.0,
-      "bank_after": 95.12
+      "stake": 0.08,
+      "ret": 0.28,
+      "bank_after": 8.45,
+      "places": 3
     },
     {
       "time": "19:15",
@@ -226,9 +231,10 @@
       "sp_dec": 4.333333333333334,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.95,
-      "ret": 0.0,
-      "bank_after": 94.17
+      "stake": 0.08,
+      "ret": 0.1,
+      "bank_after": 8.47,
+      "places": 3
     },
     {
       "time": "20:00",
@@ -241,9 +247,10 @@
       "sp_dec": 2.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.93,
-      "ret": 2.0,
-      "bank_after": 94.3
+      "stake": 0.08,
+      "ret": 0.13,
+      "bank_after": 8.52,
+      "places": 1
     }
   ],
   "strings": {
@@ -264,10 +271,7 @@
       "sp_dec": 34.0,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "Big City Roller",
-      "stake": 0.98,
-      "ret": 0.0,
-      "bank_after": 95.65
+      "lost_to": "Big City Roller"
     },
     {
       "time": "14:45",
@@ -281,10 +285,7 @@
       "sp_dec": 81.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Tradecraft",
-      "stake": 0.95,
-      "ret": 0.0,
-      "bank_after": 93.74
+      "lost_to": "Tradecraft"
     },
     {
       "time": "17:00",
@@ -298,10 +299,7 @@
       "sp_dec": 26.0,
       "pos": 12,
       "res": "UNPL",
-      "lost_to": "Starsong",
-      "stake": 0.94,
-      "ret": 0.0,
-      "bank_after": 91.86
+      "lost_to": "Starsong"
     },
     {
       "time": "18:30",
@@ -315,10 +313,7 @@
       "sp_dec": 23.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Mythical Isle",
-      "stake": 0.92,
-      "ret": 0.0,
-      "bank_after": 90.94
+      "lost_to": "Mythical Isle"
     },
     {
       "time": "18:30",
@@ -332,10 +327,7 @@
       "sp_dec": 13.0,
       "pos": 8,
       "res": "UNPL",
-      "lost_to": "Mythical Isle",
-      "stake": 0.92,
-      "ret": 0.0,
-      "bank_after": 90.02
+      "lost_to": "Mythical Isle"
     },
     {
       "time": "19:30",
@@ -349,10 +341,7 @@
       "sp_dec": 11.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Feel The Need",
-      "stake": 0.94,
-      "ret": 0.0,
-      "bank_after": 93.23
+      "lost_to": "Feel The Need"
     },
     {
       "time": "19:30",
@@ -394,10 +383,7 @@
       "sp_dec": 34.0,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "Beatrice Briannie",
-      "stake": 0.94,
-      "ret": 0.0,
-      "bank_after": 93.36
+      "lost_to": "Beatrice Briannie"
     },
     {
       "time": "20:30",
@@ -411,10 +397,7 @@
       "sp_dec": 5.0,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Beatrice Briannie",
-      "stake": 0.94,
-      "ret": 5.0,
-      "bank_after": 97.42
+      "lost_to": "Beatrice Briannie"
     }
   ],
   "outsider_score": {
@@ -504,10 +487,10 @@
     "place_pct": 40
   },
   "bank": {
-    "start": 98.6,
-    "end": 97.42,
-    "next_stake": 0.97,
+    "start": 8.4,
+    "end": 8.52,
+    "next_stake": 0.09,
     "season_start": 10.0,
-    "season_end": 97.42
+    "season_end": 8.52
   }
 }

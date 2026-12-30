@@ -168,9 +168,10 @@
       "sp_dec": 2.5,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.74,
-      "ret": 2.5,
-      "bank_after": 75.91
+      "stake": 0.08,
+      "ret": 0.16,
+      "bank_after": 8.0,
+      "places": 2
     },
     {
       "time": "12:35",
@@ -183,9 +184,10 @@
       "sp_dec": 2.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.76,
-      "ret": 0.0,
-      "bank_after": 75.15
+      "stake": 0.08,
+      "ret": 0.08,
+      "bank_after": 8.0,
+      "places": 3
     },
     {
       "time": "13:00",
@@ -198,9 +200,10 @@
       "sp_dec": 1.6666666666666665,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.75,
-      "ret": 1.67,
-      "bank_after": 76.07
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 8.03,
+      "places": 3
     },
     {
       "time": "13:10",
@@ -213,9 +216,10 @@
       "sp_dec": 4.5,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.76,
-      "ret": 4.5,
-      "bank_after": 79.81
+      "stake": 0.08,
+      "ret": 0.23,
+      "bank_after": 8.18,
+      "places": 4
     },
     {
       "time": "13:18",
@@ -228,9 +232,10 @@
       "sp_dec": 4.0,
       "pos": 3,
       "res": "UNPL",
-      "stake": 0.8,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 79.01
+      "bank_after": 8.1,
+      "places": 2
     },
     {
       "time": "13:25",
@@ -243,9 +248,10 @@
       "sp_dec": 5.5,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.79,
-      "ret": 5.5,
-      "bank_after": 83.72
+      "stake": 0.08,
+      "ret": 0.26,
+      "bank_after": 8.28,
+      "places": 3
     },
     {
       "time": "14:00",
@@ -258,9 +264,10 @@
       "sp_dec": 2.0,
       "pos": 1,
       "res": "WIN",
-      "stake": 0.84,
-      "ret": 2.0,
-      "bank_after": 84.88
+      "stake": 0.08,
+      "ret": 0.13,
+      "bank_after": 8.33,
+      "places": 2
     },
     {
       "time": "14:05",
@@ -273,9 +280,10 @@
       "sp_dec": 29.0,
       "pos": 8,
       "res": "UNPL",
-      "stake": 0.85,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 84.03
+      "bank_after": 8.25,
+      "places": 3
     },
     {
       "time": "15:18",
@@ -288,9 +296,10 @@
       "sp_dec": 15.0,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.82,
-      "ret": 0.0,
-      "bank_after": 81.54
+      "stake": 0.08,
+      "ret": 0.1,
+      "bank_after": 8.27,
+      "places": 3
     },
     {
       "time": "17:00",
@@ -303,9 +312,10 @@
       "sp_dec": 4.0,
       "pos": 9,
       "res": "UNPL",
-      "stake": 0.8,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 79.11
+      "bank_after": 8.19,
+      "places": 3
     },
     {
       "time": "18:30",
@@ -318,9 +328,10 @@
       "sp_dec": 2.625,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 76.75
+      "stake": 0.08,
+      "ret": 0.08,
+      "bank_after": 8.19,
+      "places": 3
     },
     {
       "time": "19:00",
@@ -333,9 +344,10 @@
       "sp_dec": 4.0,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.77,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 75.98
+      "bank_after": 8.11,
+      "places": 3
     }
   ],
   "strings": {
@@ -356,10 +368,7 @@
       "sp_dec": 10.0,
       "pos": 2,
       "res": "PLACE",
-      "lost_to": "White Noise",
-      "stake": 0.84,
-      "ret": 0.0,
-      "bank_after": 83.19
+      "lost_to": "White Noise"
     },
     {
       "time": "15:13",
@@ -373,10 +382,7 @@
       "sp_dec": 15.0,
       "pos": 11,
       "res": "UNPL",
-      "lost_to": "Harwa",
-      "stake": 0.83,
-      "ret": 0.0,
-      "bank_after": 82.36
+      "lost_to": "Harwa"
     },
     {
       "time": "15:25",
@@ -390,10 +396,7 @@
       "sp_dec": 6.5,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "Laganhill",
-      "stake": 0.82,
-      "ret": 0.0,
-      "bank_after": 80.72
+      "lost_to": "Laganhill"
     },
     {
       "time": "15:38",
@@ -407,10 +410,7 @@
       "sp_dec": 19.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "Jour D'Evasion",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 79.91
+      "lost_to": "Jour D'Evasion"
     },
     {
       "time": "17:00",
@@ -438,10 +438,7 @@
       "sp_dec": 51.0,
       "pos": 12,
       "res": "UNPL",
-      "lost_to": "Arthur Carrot",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 78.31
+      "lost_to": "Arthur Carrot"
     },
     {
       "time": "17:30",
@@ -455,10 +452,7 @@
       "sp_dec": 29.0,
       "pos": 7,
       "res": "UNPL",
-      "lost_to": "Electric Avenue",
-      "stake": 0.78,
-      "ret": 0.0,
-      "bank_after": 77.53
+      "lost_to": "Electric Avenue"
     },
     {
       "time": "19:00",
@@ -472,10 +466,7 @@
       "sp_dec": 2.875,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Palms Oasis",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 80.67
+      "lost_to": "Palms Oasis"
     },
     {
       "time": "19:00",
@@ -489,10 +480,7 @@
       "sp_dec": 7.0,
       "pos": 1,
       "res": "WIN",
-      "lost_to": "Palms Oasis",
-      "stake": 0.77,
-      "ret": 7.0,
-      "bank_after": 81.44
+      "lost_to": "Palms Oasis"
     },
     {
       "time": "19:00",
@@ -506,10 +494,7 @@
       "sp_dec": 29.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Palms Oasis",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 75.21
+      "lost_to": "Palms Oasis"
     },
     {
       "time": "20:00",
@@ -523,10 +508,7 @@
       "sp_dec": 10.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Alligator Alley",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 79.86
+      "lost_to": "Alligator Alley"
     },
     {
       "time": "20:30",
@@ -540,10 +522,7 @@
       "sp_dec": 17.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "Orchard Keeper",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 78.26
+      "lost_to": "Orchard Keeper"
     },
     {
       "time": "20:30",
@@ -557,10 +536,7 @@
       "sp_dec": 21.0,
       "pos": 6,
       "res": "UNPL",
-      "lost_to": "Orchard Keeper",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 79.06
+      "lost_to": "Orchard Keeper"
     }
   ],
   "outsider_score": {
@@ -650,10 +626,10 @@
     "place_pct": 20
   },
   "bank": {
-    "start": 74.15,
-    "end": 78.26,
-    "next_stake": 0.78,
+    "start": 7.92,
+    "end": 8.11,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 78.26
+    "season_end": 8.11
   }
 }

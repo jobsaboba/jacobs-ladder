@@ -141,9 +141,10 @@
       "sp_dec": 1.6666666666666665,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.88,
-      "ret": 0.0,
-      "bank_after": 87.17
+      "stake": 0.09,
+      "ret": 0.07,
+      "bank_after": 8.59,
+      "places": 3
     },
     {
       "time": "13:18",
@@ -156,9 +157,10 @@
       "sp_dec": 6.0,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.87,
-      "ret": 0.0,
-      "bank_after": 86.3
+      "stake": 0.09,
+      "ret": 0.07,
+      "bank_after": 8.57,
+      "places": 3
     },
     {
       "time": "14:20",
@@ -171,9 +173,10 @@
       "sp_dec": 3.75,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.85,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 84.59
+      "bank_after": 8.48,
+      "places": 2
     },
     {
       "time": "15:00",
@@ -186,9 +189,10 @@
       "sp_dec": 5.0,
       "pos": 6,
       "res": "UNPL",
-      "stake": 0.85,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 83.74
+      "bank_after": 8.4,
+      "places": 2
     },
     {
       "time": "15:15",
@@ -201,9 +205,10 @@
       "sp_dec": 11.0,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.83,
-      "ret": 0.0,
-      "bank_after": 82.06
+      "stake": 0.08,
+      "ret": 0.16,
+      "bank_after": 8.48,
+      "places": 3
     }
   ],
   "strings": {
@@ -224,10 +229,7 @@
       "sp_dec": 8.5,
       "pos": 10,
       "res": "UNPL",
-      "lost_to": "Handlethekettle",
-      "stake": 0.86,
-      "ret": 0.0,
-      "bank_after": 85.44
+      "lost_to": "Handlethekettle"
     },
     {
       "time": "14:20",
@@ -255,10 +257,7 @@
       "sp_dec": 41.0,
       "pos": 4,
       "res": "UNPL",
-      "lost_to": "JPR One",
-      "stake": 0.85,
-      "ret": 0.0,
-      "bank_after": 82.89
+      "lost_to": "JPR One"
     }
   ],
   "outsider_score": {
@@ -309,10 +308,10 @@
     "place_pct": 0
   },
   "bank": {
-    "start": 88.05,
-    "end": 82.06,
-    "next_stake": 0.82,
+    "start": 8.61,
+    "end": 8.48,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 82.06
+    "season_end": 8.48
   }
 }

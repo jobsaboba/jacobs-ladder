@@ -134,9 +134,10 @@
       "sp_dec": 9.5,
       "pos": 5,
       "res": "UNPL",
-      "stake": 0.84,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 83.5
+      "bank_after": 8.51,
+      "places": 3
     },
     {
       "time": "12:50",
@@ -149,9 +150,10 @@
       "sp_dec": 4.5,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.83,
+      "stake": 0.09,
       "ret": 0.0,
-      "bank_after": 82.67
+      "bank_after": 8.42,
+      "places": 3
     },
     {
       "time": "13:25",
@@ -164,9 +166,10 @@
       "sp_dec": 9.5,
       "pos": 0,
       "res": "UNPL",
-      "stake": 0.82,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 81.02
+      "bank_after": 8.34,
+      "places": 3
     },
     {
       "time": "13:43",
@@ -179,9 +182,10 @@
       "sp_dec": 4.5,
       "pos": 3,
       "res": "PLACE",
-      "stake": 0.81,
-      "ret": 0.0,
-      "bank_after": 80.21
+      "stake": 0.08,
+      "ret": 0.05,
+      "bank_after": 8.31,
+      "places": 3
     },
     {
       "time": "14:20",
@@ -194,9 +198,10 @@
       "sp_dec": 2.75,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.79,
-      "ret": 0.0,
-      "bank_after": 78.62
+      "stake": 0.08,
+      "ret": 0.08,
+      "bank_after": 8.31,
+      "places": 3
     },
     {
       "time": "14:35",
@@ -209,9 +214,10 @@
       "sp_dec": 6.5,
       "pos": 4,
       "res": "UNPL",
-      "stake": 0.79,
+      "stake": 0.08,
       "ret": 0.0,
-      "bank_after": 77.83
+      "bank_after": 8.23,
+      "places": 3
     },
     {
       "time": "15:45",
@@ -224,9 +230,10 @@
       "sp_dec": 5.5,
       "pos": 2,
       "res": "PLACE",
-      "stake": 0.76,
-      "ret": 0.0,
-      "bank_after": 75.51
+      "stake": 0.08,
+      "ret": 0.11,
+      "bank_after": 8.26,
+      "places": 3
     }
   ],
   "strings": {
@@ -247,10 +254,7 @@
       "sp_dec": 67.0,
       "pos": 11,
       "res": "UNPL",
-      "lost_to": "Darby Hill",
-      "stake": 0.85,
-      "ret": 0.0,
-      "bank_after": 84.34
+      "lost_to": "Darby Hill"
     },
     {
       "time": "12:50",
@@ -278,10 +282,7 @@
       "sp_dec": 126.0,
       "pos": 9,
       "res": "UNPL",
-      "lost_to": "Mourne Crystal",
-      "stake": 0.83,
-      "ret": 0.0,
-      "bank_after": 81.84
+      "lost_to": "Mourne Crystal"
     },
     {
       "time": "13:25",
@@ -323,10 +324,7 @@
       "sp_dec": 34.0,
       "pos": 12,
       "res": "UNPL",
-      "lost_to": "Park Of Kings",
-      "stake": 0.8,
-      "ret": 0.0,
-      "bank_after": 79.41
+      "lost_to": "Park Of Kings"
     },
     {
       "time": "14:35",
@@ -340,10 +338,7 @@
       "sp_dec": 3.0,
       "pos": 3,
       "res": "PLACE",
-      "lost_to": "King Of Answers",
-      "stake": 0.79,
-      "ret": 0.0,
-      "bank_after": 77.04
+      "lost_to": "King Of Answers"
     },
     {
       "time": "15:00",
@@ -357,10 +352,7 @@
       "sp_dec": 13.0,
       "pos": 0,
       "res": "UNPL",
-      "lost_to": "Sportinthepark",
-      "stake": 0.77,
-      "ret": 0.0,
-      "bank_after": 76.27
+      "lost_to": "Sportinthepark"
     },
     {
       "time": "15:25",
@@ -388,10 +380,7 @@
       "sp_dec": 51.0,
       "pos": 5,
       "res": "UNPL",
-      "lost_to": "Cameron De Fiacre",
-      "stake": 0.76,
-      "ret": 0.0,
-      "bank_after": 74.75
+      "lost_to": "Cameron De Fiacre"
     }
   ],
   "outsider_score": {
@@ -455,10 +444,10 @@
     "place_pct": 33
   },
   "bank": {
-    "start": 85.19,
-    "end": 74.75,
-    "next_stake": 0.75,
+    "start": 8.6,
+    "end": 8.26,
+    "next_stake": 0.08,
     "season_start": 10.0,
-    "season_end": 74.75
+    "season_end": 8.26
   }
 }

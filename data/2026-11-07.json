@@ -1580,5 +1580,11 @@
       "jockey_sr": "",
       "lost_to": "stablemate Brighton Boy"
     }
-  ]
+  ],
+  "bank": {
+    "start": 9.78,
+    "next_stake": 0.1,
+    "season_start": 10.0,
+    "season_end": 9.78
+  }
 }

@@ -87,9 +87,9 @@
   ],
   "dropped": [],
   "bank": {
-    "start": 71.46,
-    "next_stake": 0.71,
+    "start": 6.63,
+    "next_stake": 0.07,
     "season_start": 10.0,
-    "season_end": 71.46
+    "season_end": 6.63
   }
 }
