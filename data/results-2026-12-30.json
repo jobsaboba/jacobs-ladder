@@ -1,17 +1,17 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T14:30:15+00:00",
+  "generated": "2026-12-30T15:00:14+00:00",
   "score": {
     "picks": 4,
-    "settled": 3,
+    "settled": 4,
     "won": 2,
-    "placed": 0,
+    "placed": 1,
     "unplaced": 1,
     "nr": 0,
     "void": 0,
-    "pending": 1,
-    "win_pct": 67,
-    "place_pct": 67
+    "pending": 0,
+    "win_pct": 50,
+    "place_pct": 75
   },
   "trainers": [
     {
@@ -40,15 +40,24 @@
       "p": 0,
       "u": 1,
       "n": 1
+    },
+    {
+      "name": "Chris Honour",
+      "w14": "50.0%",
+      "p14": "50.0%",
+      "w": 0,
+      "p": 1,
+      "u": 0,
+      "n": 1
     }
   ],
   "stars": [
     {
       "stars": 5,
-      "n": 3,
+      "n": 4,
       "w": 2,
-      "win_pct": "67%",
-      "place_pct": "67%"
+      "win_pct": "50%",
+      "place_pct": "75%"
     }
   ],
   "odds": [
@@ -57,6 +66,13 @@
       "n": 2,
       "w": 2,
       "win_pct": "100%",
+      "place_pct": "100%"
+    },
+    {
+      "label": "2/1–5/1",
+      "n": 1,
+      "w": 0,
+      "win_pct": "0%",
       "place_pct": "100%"
     },
     {
@@ -77,9 +93,9 @@
     },
     {
       "label": "mid (9–12)",
-      "n": 1,
+      "n": 2,
       "w": 1,
-      "win_pct": "100%",
+      "win_pct": "50%",
       "place_pct": "100%"
     }
   ],
@@ -139,20 +155,20 @@
       "trainer": "C Honour",
       "stars": 5,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/4",
+      "sp_dec": 3.25,
+      "pos": 3,
+      "res": "PLACE",
       "places": 3,
       "stake": 0.06,
-      "ret": null,
-      "bank_after": 5.96
+      "ret": 0.05,
+      "bank_after": 5.95
     }
   ],
   "strings": {
-    "settled": 9,
-    "win_pct": "22%",
-    "place_pct": "33%"
+    "settled": 10,
+    "win_pct": "20%",
+    "place_pct": "30%"
   },
   "outsiders": [
     {
@@ -298,10 +314,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "18/1",
+      "sp_dec": 19.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Dalcassian Girl",
       "places": 3
     },
@@ -328,8 +344,8 @@
       "string": "1st",
       "stars": 3,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
+      "sp": "9/2",
+      "sp_dec": 5.5,
       "pos": 0,
       "res": "?",
       "lost_to": "Jupiter Des Bordes",
@@ -343,8 +359,8 @@
       "string": "1st",
       "stars": 3,
       "odds": "11/2",
-      "sp": "11/2",
-      "sp_dec": 6.5,
+      "sp": "25/1",
+      "sp_dec": 26.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Jupiter Des Bordes",
@@ -358,8 +374,8 @@
       "string": "1st",
       "stars": 3,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
+      "sp": "5/1",
+      "sp_dec": 6.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Jupiter Des Bordes",
@@ -373,8 +389,8 @@
       "string": "2nd",
       "stars": 3,
       "odds": "33/1",
-      "sp": "33/1",
-      "sp_dec": 34.0,
+      "sp": "14/1",
+      "sp_dec": 15.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Jupiter Des Bordes",
@@ -388,8 +404,8 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "16/1",
+      "sp_dec": 17.0,
       "pos": 0,
       "res": "?",
       "lost_to": "Jupiter Des Bordes",
@@ -518,14 +534,14 @@
   ],
   "outsider_score": {
     "strings": 24,
-    "settled": 9,
+    "settled": 10,
     "won": 2,
     "placed": 1,
-    "unplaced": 6,
+    "unplaced": 7,
     "nr": 1,
-    "pending": 14,
-    "win_pct": 22,
-    "place_pct": 33
+    "pending": 13,
+    "win_pct": 20,
+    "place_pct": 30
   },
   "super6": [
     {
@@ -623,9 +639,9 @@
   },
   "bank": {
     "start": 5.98,
-    "end": 5.96,
+    "end": 5.95,
     "next_stake": 0.06,
     "season_start": 10.0,
-    "season_end": 5.96
+    "season_end": 5.95
   }
 }
