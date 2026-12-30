@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated": "2026-12-30T17:30:17+00:00",
+  "generated": "2026-12-30T18:00:21+00:00",
   "score": {
     "picks": 4,
     "settled": 4,
@@ -166,9 +166,9 @@
     }
   ],
   "strings": {
-    "settled": 22,
+    "settled": 23,
     "win_pct": "9%",
-    "place_pct": "32%"
+    "place_pct": "30%"
   },
   "outsiders": [
     {
@@ -511,7 +511,7 @@
       "odds": "3/1",
       "sp": "16/1",
       "sp_dec": 17.0,
-      "pos": 0,
+      "pos": 5,
       "res": "UNPL",
       "lost_to": "Saeculamation",
       "places": 3
@@ -524,24 +524,24 @@
       "string": "1st",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
+      "sp": "12/1",
+      "sp_dec": 13.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Sanditon",
       "places": 3
     }
   ],
   "outsider_score": {
     "strings": 24,
-    "settled": 22,
+    "settled": 23,
     "won": 2,
     "placed": 5,
-    "unplaced": 15,
+    "unplaced": 16,
     "nr": 1,
-    "pending": 1,
+    "pending": 0,
     "win_pct": 9,
-    "place_pct": 32
+    "place_pct": 30
   },
   "super6": [
     {
@@ -609,7 +609,7 @@
       "odds": "3/1",
       "sp": "16/1",
       "sp_dec": 17.0,
-      "pos": 0,
+      "pos": 5,
       "res": "UNPL",
       "places": 3,
       "score": 10
@@ -621,21 +621,21 @@
       "trainer": "C Johnston",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
+      "sp": "12/1",
+      "sp_dec": 13.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "places": 3,
       "score": 10
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 5,
+    "settled": 6,
     "won": 2,
     "placed": 0,
-    "win_pct": 40,
-    "place_pct": 40
+    "win_pct": 33,
+    "place_pct": 33
   },
   "bank": {
     "start": 5.98,
