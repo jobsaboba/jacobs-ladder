@@ -51,6 +51,7 @@
   .chip.hot{background:#052e1c; border-color:#10653f; color:var(--em); font-weight:700}
   .chip.watch{background:#2d2410; border-color:#6b5312; color:#fcd34d}
   .chip.money{background:#0a2740; border-color:#1d4d7a; color:var(--sky); font-weight:700}
+  .chip.drift{background:#3a2208; border-color:#b45309; color:#fbbf24; font-weight:700}
   .stars{color:var(--amber); letter-spacing:2px; font-size:.8rem}
   .btn{border:none; border-radius:12px; padding:13px; font-weight:800; font-size:.95rem; cursor:pointer; width:100%}
   .btn.ghost{background:var(--panel2); color:var(--dim); border:1px solid var(--line); font-weight:600}
@@ -123,15 +124,17 @@
 <footer class="actions">
   <button class="btn ghost" id="fetchBtn" onclick="refreshDay(false)">⟳ Refresh this day</button>
   <div class="hint">Tap a day along the top — every published day with its odds, stakes, returns and the rolling bank.<br>
-  £10 start · every selection stakes <b>1% of the rolling bank</b> — the day's picks and every 1st string · win-only at SP — a WIN pays the price, anything else costs the stake, non-runners and void races refunded.<br>
-  🔥 = jockey 20%+ strike rate, last 30 days (horseracing.net) · © Dave Court · v20</div>
+  £10 start · every <b>pick</b> stakes <b>1% of the rolling bank</b> · Position Payout returns at SP (places paid) · non-runners and void races refunded. Strings are reference only, not bets.<br>
+  Selections: in-form yards (3+ wins &amp; in profit, 14 days) · <b>5★+ Timeform</b> · 9/1 or shorter · one per race.<br>
+  ⚠ drifted = live price 20%+ longer than the morning price — consider skipping.<br>
+  🔥 = jockey 20%+ strike rate, last 30 days (horseracing.net) · © Dave Court · v21</div>
 </footer>
 
 <div class="toast" id="toast"></div>
 
 <script>
 "use strict";
-/* Jacob's Ladder v20 — pure viewer. Day tabs (like the Holy Grail):
+/* Jacob's Ladder v21 — pure viewer. Day tabs (like the Holy Grail):
    every published day's selections, odds, results, stakes and the
    rolling bank. The laptop computes and publishes all of it. */
 
@@ -180,7 +183,7 @@ async function loadDay(d, quiet){
   if(!day && !results){
     if(d === todayStr()){
       day = null; results = null; SEL = d; render();
-      banner("Nothing published for today yet — the 07:15 morning publish lands the shortlist here.", false);
+      banner("Nothing published for today yet — the morning publish lands the shortlist here.", false);
     } else {
       toast("No data for " + d);
       DAYS = DAYS.filter(x=>x!==d); render(); SEL = DAYS[0] || todayStr(); loadDay(SEL, true);
@@ -252,12 +255,12 @@ function dayRows(){
 }
 function mainRows(){ return dayRows().filter(f=>f.section==="main"); }
 function isBetSel(f){
-  return f.section!=="watch" || (f.string||"").toLowerCase().startsWith("1st");
+  return f.section!=="watch";                 // picks only — strings are reference
 }
 function nextRace(){
   const m = moneyMap();
   return dayRows().find(f=>{
-    if(!isBetSel(f) || f.nr) return false; // 2nd/3rd strings / NRs aren't selections
+    if(!isBetSel(f) || f.nr) return false;    // strings / NRs aren't selections
     const x = m[f.time+"|"+f.horse];
     return !x || x.res==="?";
   });
@@ -293,8 +296,7 @@ function render(){
   } else {
     bankV.textContent="—"; plV.textContent="—"; plV.className="v"; nsC.textContent="";
   }
-  const bets = [...((results&&results.picks)||[]),
-    ...(((results&&results.outsiders)||[]).filter(o=>String(o.string||"").toLowerCase().startsWith("1st")))]
+  const bets = (((results&&results.picks)||[]))
     .filter(p=>p.res==="WIN"||p.res==="PLACE"||p.res==="UNPL");
   if(bets.length){
     const w=bets.filter(p=>p.res==="WIN").length,
@@ -315,7 +317,7 @@ function render(){
   const tl=document.getElementById("timeline");
   if(!rows.length){
     tl.innerHTML = isToday
-      ? `<div class="card" style="font-size:.82rem;color:var(--dim)">No selections published yet — tap ⟳ below; they land after the 07:15 morning build.</div>`
+      ? `<div class="card" style="font-size:.82rem;color:var(--dim)">No selections published yet — tap ⟳ below; they land after the morning build.</div>`
       : `<div class="card" style="font-size:.82rem;color:var(--dim)">No data for ${esc(SEL)}.</div>`;
     return;
   }
@@ -324,8 +326,10 @@ function render(){
     const past = m && m.res!=="?";
     const isNow = isToday && nr && nr===f;
     const bd = (f.nr && !m) ? ['skip','NR'] : resBadge(m);
-    const first = (f.string||"").toLowerCase().startsWith("1st");
-    const str = (f.section==="watch" && !first) ? `<span class="chip watch">${f.string?esc(f.string)+" string":"string"}</span>` : "";
+    const str = (f.section==="watch") ? `<span class="chip watch">${f.string?esc(f.string)+" string":"string"}</span>` : "";
+    const drift = f.drift_flag
+      ? `<div class="r" style="margin-top:3px"><span class="chip drift">⚠ drifted ${f.drift_pct>0?"+":""}${esc(f.drift_pct)}% · now ${esc(f.live_odds||"?")} (morning ${esc(f.morning_odds||f.odds||"?")}) — consider skipping</span></div>`
+      : "";
     let amt = "";
     const isBet = isBetSel(f);
     if(f.nr && isBet) amt = `<span class="chip">stake returned</span>`;
@@ -340,6 +344,7 @@ function render(){
       <div class="t">${esc(f.time)}<small>${esc(f.course)}</small></div>
       <div class="mid"><div class="h">${esc(f.horse)} <span class="stars">${"★".repeat(f.stars||0)}</span>${str}</div>
         <div class="r">${esc(f.trainer)}${f.jockey?` / ${f.hot_jockey?"🔥 ":""}${esc(f.jockey)}`:""} · ${esc(f.odds||"")}</div>
+        ${drift}
         ${amt?`<div class="r" style="margin-top:3px">${amt}</div>`:""}</div>
       ${bd?`<div class="badge ${bd[0]}">${bd[1]}</div>`:""}</div>`;
   }).join("");
