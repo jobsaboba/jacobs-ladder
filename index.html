@@ -87,6 +87,9 @@
     border:1px solid var(--line); padding:10px 16px; border-radius:999px; font-size:.82rem; z-index:50; opacity:0; transition:opacity .25s}
   .toast.show{opacity:1}
   h3.sec{font-size:.68rem; text-transform:uppercase; letter-spacing:1.5px; color:var(--dim); margin:18px 2px 8px}
+  .secrow{display:flex; justify-content:space-between; align-items:center; gap:8px; margin:18px 2px 8px}
+  .secrow h3.sec{margin:0}
+  .strbtn{background:var(--panel); border:1px solid var(--line); color:var(--dim); border-radius:999px; padding:4px 10px; font-size:.64rem; cursor:pointer; white-space:nowrap}
 </style>
 </head>
 <body>
@@ -118,16 +121,19 @@
   </div>
 </div>
 
-<h3 class="sec">Selections · stakes · returns</h3>
+<div class="secrow">
+  <h3 class="sec">Selections · stakes · returns</h3>
+  <button class="strbtn" id="strBtn" onclick="toggleStrings()" style="display:none"></button>
+</div>
 <div id="timeline"></div>
 
 <footer class="actions">
   <button class="btn ghost" id="fetchBtn" onclick="refreshDay(false)">⟳ Refresh this day</button>
   <div class="hint">Tap a day along the top — every published day with its odds, stakes, returns and the rolling bank.<br>
-  £10 start · every <b>pick</b> stakes <b>1% of the rolling bank</b> · Position Payout returns at SP (places paid) · non-runners and void races refunded. Strings are reference only, not bets.<br>
+  £10 start · every <b>pick</b> stakes <b>1% of the rolling bank</b> · Position Payout returns at SP (places paid) · non-runners and void races refunded. Reference strings are hidden — use the button above the list to show them.<br>
   Selections: in-form yards (3+ wins &amp; in profit, 14 days) · <b>5★+ Timeform</b> · 9/1 or shorter · one per race.<br>
   ⚠ drifted = live price 20%+ longer than the morning price — consider skipping.<br>
-  🔥 = jockey 20%+ strike rate, last 30 days (horseracing.net) · © Dave Court · v21</div>
+  🔥 = jockey 20%+ strike rate, last 30 days (horseracing.net) · © Dave Court · v22</div>
 </footer>
 
 <div class="toast" id="toast"></div>
@@ -144,6 +150,7 @@ let day = null;            // data/<SEL>.json (finals + morning bank hint)
 let results = null;        // data/results-<SEL>.json (badges + walked money)
 const loaded = new Map();  // date → {day, results} — switch tabs without refetch
 let deferredPrompt = null, lastSeenDay = todayStr();
+let showStrings = false;   // reference strings hidden by default
 
 function todayStr(){ const d=new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
 function r2(n){ return Math.round(n*100)/100; }
@@ -236,7 +243,7 @@ function moneyMap(){
   if(results && results.outsiders) results.outsiders.forEach(p=>{ m[p.time+"|"+p.horse]=p; });
   return m;
 }
-function dayRows(){
+function allDayRows(){
   const rows = [];
   if(day && Array.isArray(day.finals)){
     for(const f of day.finals) rows.push(f);
@@ -253,6 +260,9 @@ function dayRows(){
                       || (a.section==="main"?0:1));
   return rows;
 }
+function dayRows(){ return allDayRows().filter(f=>f.section!=="watch"); }
+function refRows(){ return allDayRows().filter(f=>f.section==="watch"); }
+function toggleStrings(){ showStrings = !showStrings; render(); }
 function mainRows(){ return dayRows().filter(f=>f.section==="main"); }
 function isBetSel(f){
   return f.section!=="watch";                 // picks only — strings are reference
@@ -311,9 +321,15 @@ function render(){
   /* next pending race — highlights its row in today's list */
   const nr = isToday ? nextRace() : null;
 
-  /* ---- timeline: picks and strings, race order ---- */
+  /* ---- timeline: picks by default; reference strings behind the toggle ---- */
   const money = moneyMap();
-  const rows = dayRows();
+  const refs = refRows();
+  const strBtn = document.getElementById("strBtn");
+  if(strBtn){
+    strBtn.style.display = refs.length ? "" : "none";
+    strBtn.textContent = `${showStrings ? "Hide" : "Show"} reference strings (${refs.length})`;
+  }
+  const rows = showStrings ? allDayRows() : dayRows();
   const tl=document.getElementById("timeline");
   if(!rows.length){
     tl.innerHTML = isToday
