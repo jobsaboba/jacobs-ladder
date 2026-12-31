@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated": "2026-12-31T14:30:20+00:00",
+  "generated": "2026-12-31T15:00:26+00:00",
   "score": {
     "picks": 2,
     "settled": 2,
@@ -102,9 +102,9 @@
     }
   ],
   "strings": {
-    "settled": 16,
+    "settled": 20,
     "win_pct": "0%",
-    "place_pct": "25%"
+    "place_pct": "20%"
   },
   "outsiders": [
     {
@@ -357,8 +357,8 @@
       "odds": "14/1",
       "sp": "13/2",
       "sp_dec": 7.5,
-      "pos": 0,
-      "res": "?",
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Jonny Setaside",
       "places": 3
     },
@@ -370,10 +370,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "11/4",
-      "sp": "11/4",
-      "sp_dec": 3.75,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 3,
+      "res": "UNPL",
       "lost_to": "Reciprocated",
       "places": 2
     },
@@ -385,10 +385,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "16/1",
+      "sp_dec": 17.0,
+      "pos": 4,
+      "res": "UNPL",
       "lost_to": "Reciprocated",
       "places": 2
     },
@@ -400,10 +400,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "10/1",
+      "sp_dec": 11.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Maxios Prime",
       "places": 3
     },
@@ -515,14 +515,14 @@
   ],
   "outsider_score": {
     "strings": 27,
-    "settled": 16,
+    "settled": 20,
     "won": 0,
     "placed": 4,
-    "unplaced": 12,
+    "unplaced": 16,
     "nr": 1,
-    "pending": 10,
+    "pending": 6,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 20
   },
   "super6": [
     {
@@ -588,10 +588,10 @@
       "trainer": "D Loughnane",
       "stars": 4,
       "odds": "11/4",
-      "sp": "11/4",
-      "sp_dec": 3.75,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 3,
+      "res": "UNPL",
       "places": 2,
       "score": 11
     },
@@ -612,7 +612,7 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
