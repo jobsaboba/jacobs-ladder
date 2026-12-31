@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated": "2026-12-31T15:00:26+00:00",
+  "generated": "2026-12-31T15:30:21+00:00",
   "score": {
     "picks": 2,
     "settled": 2,
@@ -102,9 +102,9 @@
     }
   ],
   "strings": {
-    "settled": 20,
+    "settled": 24,
     "win_pct": "0%",
-    "place_pct": "20%"
+    "place_pct": "21%"
   },
   "outsiders": [
     {
@@ -415,10 +415,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "33/1",
-      "sp": "33/1",
-      "sp_dec": 34.0,
+      "sp": "12/1",
+      "sp_dec": 13.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Moorefields",
       "places": 3
     },
@@ -430,10 +430,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "9/2",
-      "sp": "9/2",
-      "sp_dec": 5.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Suddenly I See",
       "places": 2
     },
@@ -445,10 +445,10 @@
       "string": "1st",
       "stars": 2,
       "odds": "5/1",
-      "sp": "5/1",
-      "sp_dec": 6.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "66/1",
+      "sp_dec": 67.0,
+      "pos": 7,
+      "res": "UNPL",
       "lost_to": "Suddenly I See",
       "places": 2
     },
@@ -460,10 +460,10 @@
       "string": "1st",
       "stars": 2,
       "odds": "12/1",
-      "sp": "12/1",
-      "sp_dec": 13.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "13/2",
+      "sp_dec": 7.5,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Speakasyoufind",
       "places": 4
     },
@@ -515,14 +515,14 @@
   ],
   "outsider_score": {
     "strings": 27,
-    "settled": 20,
+    "settled": 24,
     "won": 0,
-    "placed": 4,
-    "unplaced": 16,
+    "placed": 5,
+    "unplaced": 19,
     "nr": 1,
-    "pending": 6,
+    "pending": 2,
     "win_pct": 0,
-    "place_pct": 20
+    "place_pct": 21
   },
   "super6": [
     {
@@ -602,21 +602,21 @@
       "trainer": "C Johnston",
       "stars": 4,
       "odds": "9/2",
-      "sp": "9/2",
-      "sp_dec": 5.5,
-      "pos": 0,
-      "res": "?",
+      "sp": "4/1",
+      "sp_dec": 5.0,
+      "pos": 2,
+      "res": "PLACE",
       "places": 2,
       "score": 10
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 5,
+    "settled": 6,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 17
   },
   "bank": {
     "start": 5.95,
