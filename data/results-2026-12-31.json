@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated": "2026-12-31T14:00:20+00:00",
+  "generated": "2026-12-31T14:30:20+00:00",
   "score": {
     "picks": 2,
     "settled": 2,
@@ -102,9 +102,9 @@
     }
   ],
   "strings": {
-    "settled": 14,
+    "settled": 16,
     "win_pct": "0%",
-    "place_pct": "21%"
+    "place_pct": "25%"
   },
   "outsiders": [
     {
@@ -325,10 +325,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "10/1",
-      "sp": "10/1",
-      "sp_dec": 11.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "12/1",
+      "sp_dec": 13.0,
+      "pos": 2,
+      "res": "PLACE",
       "lost_to": "Speed Basilica",
       "places": 3
     },
@@ -340,10 +340,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "6/1",
+      "sp_dec": 7.0,
+      "pos": 5,
+      "res": "UNPL",
       "lost_to": "Little Venice",
       "places": 3
     },
@@ -355,8 +355,8 @@
       "string": "1st",
       "stars": 2,
       "odds": "14/1",
-      "sp": "14/1",
-      "sp_dec": 15.0,
+      "sp": "13/2",
+      "sp_dec": 7.5,
       "pos": 0,
       "res": "?",
       "lost_to": "Jonny Setaside",
@@ -515,14 +515,14 @@
   ],
   "outsider_score": {
     "strings": 27,
-    "settled": 14,
+    "settled": 16,
     "won": 0,
-    "placed": 3,
-    "unplaced": 11,
+    "placed": 4,
+    "unplaced": 12,
     "nr": 1,
-    "pending": 12,
+    "pending": 10,
     "win_pct": 0,
-    "place_pct": 21
+    "place_pct": 25
   },
   "super6": [
     {
@@ -574,10 +574,10 @@
       "trainer": "N P Mulholland",
       "stars": 4,
       "odds": "7/1",
-      "sp": "7/1",
-      "sp_dec": 8.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "6/1",
+      "sp_dec": 7.0,
+      "pos": 5,
+      "res": "UNPL",
       "places": 3,
       "score": 10
     },
@@ -612,7 +612,7 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
