@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T15:30:26+00:00",
+  "generated": "2027-01-01T16:00:20+00:00",
   "score": {
     "picks": 3,
     "settled": 0,
@@ -59,9 +59,9 @@
     }
   ],
   "strings": {
-    "settled": 13,
-    "win_pct": "8%",
-    "place_pct": "31%"
+    "settled": 15,
+    "win_pct": "7%",
+    "place_pct": "27%"
   },
   "outsiders": [
     {
@@ -357,10 +357,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "15/2",
-      "sp": "15/2",
-      "sp_dec": 8.5,
+      "sp": "33/1",
+      "sp_dec": 34.0,
       "pos": 0,
-      "res": "?",
+      "res": "UNPL",
       "lost_to": "Kyle Valley",
       "places": 3
     },
@@ -387,10 +387,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/4",
+      "sp_dec": 3.25,
+      "pos": 9,
+      "res": "UNPL",
       "lost_to": "The Watcher",
       "places": 3
     },
@@ -442,14 +442,14 @@
   ],
   "outsider_score": {
     "strings": 25,
-    "settled": 13,
+    "settled": 15,
     "won": 1,
     "placed": 3,
-    "unplaced": 9,
+    "unplaced": 11,
     "nr": 2,
-    "pending": 10,
-    "win_pct": 8,
-    "place_pct": 31
+    "pending": 8,
+    "win_pct": 7,
+    "place_pct": 27
   },
   "super6": [
     {
@@ -515,10 +515,10 @@
       "trainer": "K R Burke",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/4",
+      "sp_dec": 3.25,
+      "pos": 9,
+      "res": "UNPL",
       "places": 3,
       "score": 10
     },
@@ -539,11 +539,11 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 4,
+    "settled": 5,
     "won": 0,
     "placed": 1,
     "win_pct": 0,
-    "place_pct": 25
+    "place_pct": 20
   },
   "bank": {
     "start": 6.19,
