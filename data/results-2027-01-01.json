@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T15:00:18+00:00",
+  "generated": "2027-01-01T15:30:26+00:00",
   "score": {
     "picks": 3,
     "settled": 0,
@@ -59,9 +59,9 @@
     }
   ],
   "strings": {
-    "settled": 11,
-    "win_pct": "9%",
-    "place_pct": "27%"
+    "settled": 13,
+    "win_pct": "8%",
+    "place_pct": "31%"
   },
   "outsiders": [
     {
@@ -312,10 +312,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/2",
+      "sp_dec": 4.5,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Roxy Russet",
       "places": 3
     },
@@ -327,10 +327,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/1",
+      "sp_dec": 8.0,
+      "pos": 6,
+      "res": "UNPL",
       "lost_to": "Roxy Russet",
       "places": 3
     },
@@ -442,14 +442,14 @@
   ],
   "outsider_score": {
     "strings": 25,
-    "settled": 11,
+    "settled": 13,
     "won": 1,
-    "placed": 2,
-    "unplaced": 8,
+    "placed": 3,
+    "unplaced": 9,
     "nr": 2,
-    "pending": 12,
-    "win_pct": 9,
-    "place_pct": 27
+    "pending": 10,
+    "win_pct": 8,
+    "place_pct": 31
   },
   "super6": [
     {
@@ -501,10 +501,10 @@
       "trainer": "C E Longsdon",
       "stars": 4,
       "odds": "4/1",
-      "sp": "4/1",
-      "sp_dec": 5.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/2",
+      "sp_dec": 4.5,
+      "pos": 3,
+      "res": "PLACE",
       "places": 3,
       "score": 11
     },
@@ -539,11 +539,11 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 3,
+    "settled": 4,
     "won": 0,
-    "placed": 0,
+    "placed": 1,
     "win_pct": 0,
-    "place_pct": 0
+    "place_pct": 25
   },
   "bank": {
     "start": 6.19,
