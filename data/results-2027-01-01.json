@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T16:00:20+00:00",
+  "generated": "2027-01-01T17:00:20+00:00",
   "score": {
     "picks": 3,
     "settled": 0,
@@ -59,9 +59,9 @@
     }
   ],
   "strings": {
-    "settled": 15,
-    "win_pct": "7%",
-    "place_pct": "27%"
+    "settled": 18,
+    "win_pct": "11%",
+    "place_pct": "39%"
   },
   "outsiders": [
     {
@@ -402,10 +402,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "20/1",
-      "sp": "20/1",
-      "sp_dec": 21.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "17/2",
+      "sp_dec": 9.5,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Union Island",
       "places": 3
     },
@@ -417,10 +417,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/4",
+      "sp_dec": 3.75,
+      "pos": 1,
+      "res": "WIN",
       "lost_to": "Kylian",
       "places": 3
     },
@@ -432,24 +432,24 @@
       "string": "2nd",
       "stars": 2,
       "odds": "16/1",
-      "sp": "16/1",
-      "sp_dec": 17.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "20/1",
+      "sp_dec": 21.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Kylian",
       "places": 3
     }
   ],
   "outsider_score": {
     "strings": 25,
-    "settled": 15,
-    "won": 1,
-    "placed": 3,
+    "settled": 18,
+    "won": 2,
+    "placed": 5,
     "unplaced": 11,
     "nr": 2,
-    "pending": 8,
-    "win_pct": 7,
-    "place_pct": 27
+    "pending": 5,
+    "win_pct": 11,
+    "place_pct": 39
   },
   "super6": [
     {
@@ -529,21 +529,21 @@
       "trainer": "R M H Cowell",
       "stars": 4,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/4",
+      "sp_dec": 3.75,
+      "pos": 1,
+      "res": "WIN",
       "places": 3,
       "score": 11
     }
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 5,
-    "won": 0,
+    "settled": 6,
+    "won": 1,
     "placed": 1,
-    "win_pct": 0,
-    "place_pct": 20
+    "win_pct": 17,
+    "place_pct": 33
   },
   "bank": {
     "start": 6.19,
