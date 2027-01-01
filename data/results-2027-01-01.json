@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated": "2027-01-01T13:00:17+00:00",
+  "generated": "2027-01-01T14:00:17+00:00",
   "score": {
     "picks": 3,
     "settled": 0,
@@ -59,9 +59,9 @@
     }
   ],
   "strings": {
-    "settled": 6,
-    "win_pct": "17%",
-    "place_pct": "17%"
+    "settled": 9,
+    "win_pct": "11%",
+    "place_pct": "22%"
   },
   "outsiders": [
     {
@@ -207,10 +207,10 @@
       "string": "1st",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 3,
+      "res": "UNPL",
       "lost_to": "Badbury Rings",
       "places": 2
     },
@@ -222,10 +222,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "11/1",
+      "sp_dec": 12.0,
+      "pos": 10,
+      "res": "UNPL",
       "lost_to": "Deep Warrior",
       "places": 3
     },
@@ -237,10 +237,10 @@
       "string": "1st",
       "stars": 3,
       "odds": "6/1",
-      "sp": "6/1",
-      "sp_dec": 7.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "7/1",
+      "sp_dec": 8.0,
+      "pos": 3,
+      "res": "PLACE",
       "lost_to": "Deep Warrior",
       "places": 3
     },
@@ -442,14 +442,14 @@
   ],
   "outsider_score": {
     "strings": 25,
-    "settled": 6,
+    "settled": 9,
     "won": 1,
-    "placed": 0,
-    "unplaced": 5,
+    "placed": 1,
+    "unplaced": 7,
     "nr": 1,
-    "pending": 18,
-    "win_pct": 17,
-    "place_pct": 17
+    "pending": 15,
+    "win_pct": 11,
+    "place_pct": 22
   },
   "super6": [
     {
@@ -487,10 +487,10 @@
       "trainer": "N P Mulholland",
       "stars": 4,
       "odds": "3/1",
-      "sp": "3/1",
-      "sp_dec": 4.0,
-      "pos": 0,
-      "res": "?",
+      "sp": "9/2",
+      "sp_dec": 5.5,
+      "pos": 3,
+      "res": "UNPL",
       "places": 2,
       "score": 10
     },
@@ -539,7 +539,7 @@
   ],
   "super6_score": {
     "listed": 6,
-    "settled": 2,
+    "settled": 3,
     "won": 0,
     "placed": 0,
     "win_pct": 0,
